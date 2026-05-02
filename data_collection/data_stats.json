@@ -1,0 +1,50 @@
+{
+  "total_documents": 870,
+  "faculty": {
+    "count": 65,
+    "with_email": 65,
+    "with_research": 64,
+    "with_office": 62,
+    "with_phone": 55,
+    "with_education": 0,
+    "with_phd": 0
+  },
+  "pages": {
+    "count": 340,
+    "total_chars": 633015
+  },
+  "courses": {
+    "count": 14,
+    "total_tables": 4,
+    "total_items": 80
+  },
+  "research": {
+    "count": 30
+  },
+  "pdfs": {
+    "count": 421,
+    "total_chars": 20396075
+  },
+  "top_research_areas": {
+    "Computer science education": 7,
+    "machine learning": 6,
+    "mobile computing": 3,
+    "Computer vision": 3,
+    "pattern recognition": 3,
+    "computer vision": 3,
+    "software engineering": 2,
+    "computational biology": 2,
+    "networking": 2,
+    "distributed systems": 2,
+    "large-scale visual search and mining": 2,
+    "big data analytics": 2,
+    "artificial intelligence": 2,
+    "programming languages": 2,
+    "human-computer interaction": 2,
+    "language-based security": 2,
+    "Curriculum and Instruction": 2,
+    "data-intensive computing": 2,
+    "deep learning": 2,
+    "Computer architecture": 2
+  }
+}

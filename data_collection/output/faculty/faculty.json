@@ -1,0 +1,1794 @@
+[
+  {
+    "name": "PhDPhD Adekunle Afolabi",
+    "name_raw": "Adekunle Afolabi,PhDPhD, University of Eastern Finland",
+    "title": "",
+    "email": "aafolabi@buffalo.edu",
+    "department": "University of Eastern Finland",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/afolabi-adekunle.detail.html",
+    "research_interests": [
+      "Research TopicsArtificial Intelligence, Health Informatics, recommender systems, software engineering, digital storytelling"
+    ],
+    "courses_taught": [],
+    "office": "Contact Information353 Davis HallBuffalo NY, 14260-2500aafolabi@buffalo.eduRelated LinksCurriculum VitaeProf. Afolabi's Google Scholar Page",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Nasrin Akhter",
+    "name_raw": "Nasrin Akhter,PhDPhD, George Mason University",
+    "title": "",
+    "email": "nasrinak@buffalo.edu",
+    "department": "George Mason University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/akhter-nasrin.detail.html",
+    "research_interests": [
+      "Research TopicsMachine learning",
+      "computational biology"
+    ],
+    "courses_taught": [
+      "CSE 191—Introduction to Discrete Structures (Fall 2026, Summer 2026, Spring 2026, Fall 2025, Summer 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Summer 2023, Spring 2023, Fall 2022, Summer 2022, Spring 2022, Fall 2021, Summer 2021)",
+      "CSE 199—UB Seminar (Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 331—Algorithms and Complexity (Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 435—Information Retrieval (Fall 2026, Fall 2025, Fall 2024)",
+      "CSE 469—Introduction to Data Mining (Spring 2025, Fall 2021)",
+      "CSE 535—Information Retrieval (Fall 2026, Fall 2025, Fall 2024)"
+    ],
+    "office": "Contact Information303 Davis HallBuffalo NY, 14260Phone: (716) 645-4740nasrinak@buffalo.eduRelated LinksDr. Akhter's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~nasrinak"
+    ]
+  },
+  {
+    "name": "PhDPhD Bakr Albahri",
+    "name_raw": "Bakr Albahri,PhDPhD, University of Illinois at Chicago",
+    "title": "",
+    "email": "bakeralb@buffalo.edu",
+    "department": "University of Illinois at Chicago",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/albahri-bakr.detail.html",
+    "research_interests": [
+      "Research TopicsComputer architecture, Embedded systems, Digital systems",
+      "Microcontrollers",
+      "VHDL, Deep learning, Machine learning"
+    ],
+    "courses_taught": [
+      "CSE 321—Real -Time and Embedded Operating Systems (Fall 2026)",
+      "CSE 341—Computer Organization (Fall 2026, Summer 2026, Spring 2026, Fall 2025, Summer 2025, Spring 2025, Fall 2024)",
+      "CSE 410—Special Topics (Spring 2026, Spring 2025)",
+      "CSE 474—Introduction to Machine Learning (Summer 2026, Fall 2025, Fall 2024)",
+      "CSE 574—Introduction to Machine Learning (Summer 2026)"
+    ],
+    "office": "Contact Information347 Davis HallBuffalo NY, 14260bakeralb@buffalo.eduRelated LinksCurriculum Vitae",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Carl Alphonce",
+    "name_raw": "Carl Alphonce,PhDPhD, University of British Columbia",
+    "title": "",
+    "email": "alphonce@buffalo.edu",
+    "department": "University of British Columbia",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/alphonce-carl.detail.html",
+    "research_interests": [
+      "Research TopicsComputer science education"
+    ],
+    "courses_taught": [
+      "CSE 115—Introduction to Computer Science I (Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 220—Systems Programming (Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022)",
+      "CSE 306—Software Quality in Practice (Fall 2025, Fall 2024, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 443—Compilers (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 503—Computer Science for Non Majors (Fall 2021)"
+    ],
+    "office": "Contact Information343 Davis HallBuffalo NY, 14260Phone: (716) 645-4739alphonce@buffalo.eduRelated LinksDr. Alphonce's Website",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Roshan Ayyalasomayajula",
+    "name_raw": "Roshan Ayyalasomayajula,PhDPhD, University of California San Diego",
+    "title": "",
+    "email": "roshana@buffalo.edu",
+    "department": "University of California San Diego",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ayyalasomayajula-roshan.detail.html",
+    "research_interests": [
+      "Research TopicsWireless systems",
+      "mobile computing",
+      "Internet of Things (IoT)",
+      "wireless sensing",
+      "machine learning"
+    ],
+    "courses_taught": [
+      "CSE 410—Special Topics (Spring 2025, Spring 2024)",
+      "CSE 489—Modern Networking Concepts (Fall 2025, Fall 2024, Fall 2023)",
+      "CSE 510—Special Topics (Spring 2025, Spring 2024)",
+      "CSE 589—Modern Network Concepts (Fall 2025, Fall 2024, Fall 2023)",
+      "CSE 646—Wireless Ntwkg & Mob Comp (Fall 2026)",
+      "CSE 711—Seminars (Spring 2026)"
+    ],
+    "office": "Contact Information113I Davis HallBuffalo NY, 14260-2500Phone: (716) 645-1590roshana@buffalo.eduRelated LinksCurriculum VitaeDr. Roshan's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Ethan Blanton",
+    "name_raw": "Ethan Blanton,PhDPhD, Purdue University",
+    "title": "",
+    "email": "eblanton@buffalo.edu",
+    "department": "Purdue University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/blanton-ethan.detail.html",
+    "research_interests": [
+      "Research TopicsOperating systems",
+      "networking",
+      "compilers and runtimes"
+    ],
+    "courses_taught": [
+      "CSE 220—Systems Programming (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 410—Special Topics (Spring 2025)",
+      "CSE 486—Distributed Systems (Spring 2026, Spring 2025, Spring 2024, Spring 2023)",
+      "CSE 510—Special Topics (Spring 2025)",
+      "CSE 586—Distributed Systems (Spring 2026, Spring 2025, Spring 2024, Spring 2023)"
+    ],
+    "office": "Contact Information334 Davis HallBuffalo NY, 14260Phone: (716) 645-4766eblanton@buffalo.eduRelated LinksDr. Blanton's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~eblanton/"
+    ]
+  },
+  {
+    "name": "PhDPhD Marina Blanton",
+    "name_raw": "Marina Blanton,PhDPhD, Purdue University",
+    "title": "",
+    "email": "mblanton@buffalo.edu",
+    "department": "Purdue University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/blanton-marina.detail.html",
+    "research_interests": [
+      "Research TopicsApplied cryptography",
+      "information security",
+      "privacy-preserving computation and outsourcing"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2025, Fall 2022, Fall 2021)",
+      "CSE 410—Special Topics (Spring 2026, Spring 2025, Spring 2022)",
+      "CSE 565—Computer Security (Spring 2022)",
+      "CSE 664—Applied Cryptography and Computer Security (Fall 2026)",
+      "CSE 708—Seminars (Fall 2021)",
+      "CSE 715—Seminars (Fall 2025)"
+    ],
+    "office": "Contact Information333 Davis HallBuffalo NY, 14260Phone: (716) 645-4752mblanton@buffalo.eduRelated LinksCurriculum VitaeDr. Blanton's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Yorah Bosse",
+    "name_raw": "Yorah Bosse,PhDPhD, University of São Paulo, Brazil",
+    "title": "",
+    "email": "yorah@buffalo.edu",
+    "department": "Brazil",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/bosse-yorah.detail.html",
+    "research_interests": [
+      "Research TopicsComputer Education"
+    ],
+    "courses_taught": [
+      "CSE 115—Introduction to Computer Science I (Fall 2026, Summer 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024)",
+      "CSE 250—Data Structures (Fall 2025)",
+      "CSE 331—Algorithms and Complexity (Summer 2026, Spring 2026, Summer 2025, Spring 2025)",
+      "CSE 503—Computer Science for Non Majors (Fall 2026, Fall 2025, Fall 2024)"
+    ],
+    "office": "Contact Information338B Davis HallBuffalo NY, 14260Phone: (716) 645-1595yorah@buffalo.eduRelated LinksCurriculum Vitae",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Haipeng Cai",
+    "name_raw": "Haipeng Cai,PhDPhD, University of Notre Dame",
+    "title": "",
+    "email": "haipengc@buffalo.edu",
+    "department": "University of Notre Dame",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/cai-haipeng.detail.html",
+    "research_interests": [
+      "Research TopicsSoftware/systems security and software engineering",
+      "program analysis and testing",
+      "machine learning for security",
+      "security and reliability of multi-language software, distributed systems, and mobile/IoT systems and applications"
+    ],
+    "courses_taught": [
+      "CSE 410—Special Topics (Fall 2024)",
+      "CSE 418—Software Security (Fall 2026, Fall 2025, Spring 2025)",
+      "CSE 518—Software Security (Fall 2026, Fall 2025, Spring 2025, Fall 2024)",
+      "CSE 713—Seminars (Spring 2026)",
+      "CSE 750—Area Seminar (Fall 2026)"
+    ],
+    "office": "Contact Information345 Davis HallBuffalo NY, 14260Phone: (716) 645-1593haipengc@buffalo.eduRelated LinksProf. Cai's WebsiteProf. Cai's Google Scholar",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://chapering.github.io"
+    ]
+  },
+  {
+    "name": "PhDPhD Charlie Carlson",
+    "name_raw": "Charlie Carlson,PhDPhD, University of Colorado, Boulder",
+    "title": "",
+    "email": "cc387@buffalo.edu",
+    "department": "Boulder",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/carlson-charlie.detail.html",
+    "research_interests": [
+      "Research TopicsApproximate counting",
+      "combinatorial optimization",
+      "convex optimization",
+      "spectral graph theory",
+      "statistical physics",
+      "and randomized algorithms"
+    ],
+    "courses_taught": [
+      "CSE 331—Algorithms and Complexity (Fall 2026, Fall 2025)"
+    ],
+    "office": "Contact Information315 Davis HallBuffalo NY, 14260cc387@buffalo.eduRelated LinksProf. Carlson's website",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://www.charlieintheory.com"
+    ]
+  },
+  {
+    "name": "PhDPhD Varun Chandola",
+    "name_raw": "Varun Chandola,PhDPhD, University of Minnesota",
+    "title": "",
+    "email": "chandola@buffalo.edu",
+    "department": "University of Minnesota",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/chandola-varun.detail.html",
+    "research_interests": [
+      "Research TopicsBig data analytics",
+      "anomaly detection"
+    ],
+    "courses_taught": [
+      "CSE 111—Introduction to Quantitative Analysis and Reasoning with Computing (Fall 2025)",
+      "CSE 676—Deep Learning (Spring 2026)"
+    ],
+    "office": "Contact Information113M Davis HallAmherst NY, 14260-2500Phone: (716) 645-4747chandola@buffalo.eduRelated LinksCurriculum VitaeDr. Chandola's WebsiteGoogle Scholar ProfileUB Data Science Research Group",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://ubdsgroup.github.io/",
+      "https://cse.buffalo.edu/~chandola"
+    ]
+  },
+  {
+    "name": "PhDPhD Changyou Chen",
+    "name_raw": "Changyou Chen,PhDPhD, Australian National University",
+    "title": "",
+    "email": "changyou@buffalo.edu",
+    "department": "Australian National University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/chen-changyou.detail.html",
+    "research_interests": [
+      "Research TopicsLarge-scale Bayesian sampling and inference",
+      "deep generative models such as VAE and GAN",
+      "deep reinforcement learning with Bayesian methods"
+    ],
+    "courses_taught": [
+      "CSE 410—Special Topics (Fall 2021)",
+      "CSE 474—Introduction to Machine Learning (Fall 2023, Fall 2022)",
+      "CSE 574—Introduction to Machine Learning (Fall 2023, Fall 2022)",
+      "CSE 674—Advanced Machine Learning (Fall 2026)",
+      "CSE 676—Deep Learning (Fall 2024, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 701—Seminars (Fall 2023)",
+      "CSE 706—Seminars (Fall 2021)"
+    ],
+    "office": "Contact Information338L Davis HallBuffalo NY, 14260Phone: (716) 645-4750changyou@buffalo.eduRelated LinksCurriculum VitaeDr. Chen's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~changyou/"
+    ]
+  },
+  {
+    "name": "PhDPhD Karthik Dantu",
+    "name_raw": "Karthik Dantu,PhDPhD, University of Southern California",
+    "title": "",
+    "email": "kdantu@buffalo.edu",
+    "department": "University of Southern California",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/dantu-karthik.detail.html",
+    "research_interests": [
+      "Research TopicsMobile sensor networks",
+      "robot networks",
+      "networked embedded systems",
+      "mobile computing",
+      "wireless networks",
+      "embedded operating systems"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2023, Fall 2021)",
+      "CSE 468—Robotics Algorithms (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Fall 2021)",
+      "CSE 568—Robotics Algorithms (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Fall 2021)",
+      "CSE 610—Special Topics (Spring 2022)",
+      "CSE 702—Seminars (Fall 2022)",
+      "MAE 600—Advanced Topics (Spring 2022)"
+    ],
+    "office": "Contact Information106 Davis HallBuffalo NY, 14260Phone: (716) 645-2670kdantu@buffalo.eduRelated LinksCurriculum VitaeDr. Dantu's WebsiteGoogle Scholar ProfileDistributed Robotics and Networked Embedded Sensing (DRONES) Lab",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://droneslab.github.io/"
+    ]
+  },
+  {
+    "name": "PhDPhD Sreyasee Das Bhattacharjee",
+    "name_raw": "Sreyasee Das Bhattacharjee,PhDPhD, Indian Institute of Technology",
+    "title": "",
+    "email": "sreyasee@buffalo.edu",
+    "department": "Indian Institute of Technology",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/das-sreyasee-bhattacharjee.detail.html",
+    "research_interests": [
+      "Research TopicsComputer vision",
+      "machine learning",
+      "multimodal data analytics",
+      "pattern recognition",
+      "large-scale visual search and mining",
+      "big data analytics"
+    ],
+    "courses_taught": [
+      "CSE 368—Introduction to Artificial Intelligence (Fall 2021)",
+      "CSE 410—Special Topics (Fall 2025)",
+      "CSE 455—Introduction to Pattern Recognition (Fall 2022, Fall 2021)",
+      "CSE 460—Data Models and Query Languages (Spring 2025, Spring 2024, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 473—Introduction to Computer Vision and Image Processing (Spring 2026, Spring 2024)",
+      "CSE 474—Introduction to Machine Learning (Spring 2026, Fall 2025, Spring 2025, Spring 2022)",
+      "CSE 510—Special Topics (Fall 2025)",
+      "CSE 555—Introduction to Pattern Recognition (Fall 2022, Fall 2021)",
+      "CSE 560—Data Models and Query Languages (Spring 2025, Fall 2024, Spring 2024, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 573—Introduction to Computer Vision and Image Processing (Fall 2026, Spring 2026, Spring 2024)",
+      "CSE 574—Introduction to Machine Learning (Fall 2026, Spring 2025, Fall 2023, Spring 2022)",
+      "CSE 674—Advanced Machine Learning (Spring 2026)",
+      "EAS 510—Basics of Artificial Intelligence (Fall 2024)",
+      "EAS 595—Special Topics (Fall 2023)"
+    ],
+    "office": "Contact Information349 Davis HallBuffalo NY, 14260Phone: (716) 645-4769sreyasee@buffalo.eduRelated LinksCurriculum VitaeDr. Das Bhattacharjee's WebsiteGoogle Scholar ProfileVisual Computing Lab",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~sreyasee/sdb.pdf",
+      "https://cse.buffalo.edu/~sreyasee",
+      "https://cse.buffalo.edu/~jsyuan/team.html"
+    ]
+  },
+  {
+    "name": "PhDPhD Justin Del Vecchio",
+    "name_raw": "Justin Del Vecchio,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "jmdv@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/del-vecchio--justin.detail.html",
+    "research_interests": [
+      "Research TopicsAI systems engineering and MLOps"
+    ],
+    "courses_taught": [],
+    "office": "",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Paul Dickson",
+    "name_raw": "Paul Dickson,PhDPhD, University of Massachusetts Amherst",
+    "title": "",
+    "email": "pauldick@buffalo.edu",
+    "department": "University of Massachusetts Amherst",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/dickson-paul.detail.html",
+    "research_interests": [
+      "Research TopicsComputer science education"
+    ],
+    "courses_taught": [
+      "CSE 115—Introduction to Computer Science I (Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Fall 2021)",
+      "CSE 116—Introduction to Computer Science II (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 410—Special Topics (Fall 2024, Fall 2023, Fall 2022)",
+      "CSE 420—3D Video Game Development (Fall 2026, Spring 2026, Fall 2025)"
+    ],
+    "office": "Contact Information348 Davis HallBuffalo NY, 14260Phone: (716) 645-1591pauldick@buffalo.eduRelated LinksDr. Dickson's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD David Doermann",
+    "name_raw": "David Doermann,PhDPhD, University of Maryland",
+    "title": "",
+    "email": "doermann@buffalo.edu",
+    "department": "University of Maryland",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/doermann-david.detail.html",
+    "research_interests": [
+      "Research TopicsDocument image understanding",
+      "video analysis",
+      "pattern recognition",
+      "computer vision",
+      "media forensics",
+      "artificial intelligence"
+    ],
+    "courses_taught": [
+      "CSE 115—Introduction to Computer Science I (Fall 2023)",
+      "CSE 199—UB Seminar (Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 473—Introduction to Computer Vision and Image Processing (Spring 2023, Spring 2022)",
+      "CSE 573—Introduction to Computer Vision and Image Processing (Spring 2023, Spring 2022)",
+      "CSE 610—Special Topics (Spring 2022)",
+      "CSE 702—Seminars (Summer 2022)",
+      "EAS 595—Special Topics (Fall 2022)"
+    ],
+    "office": "Contact Information338P Davis HallBuffalo NY, 14260-2500Phone: Department Chair: (716) 645-4730, Faculty Office: (716) 645-1557doermann@buffalo.eduRelated LinksDr. Doerman's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~doermann/"
+    ]
+  },
+  {
+    "name": "PhDPhD Mingchen Gao",
+    "name_raw": "Mingchen Gao,PhDPhD, Rutgers University",
+    "title": "",
+    "email": "mgao8@buffalo.edu",
+    "department": "Rutgers University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/gao-mingchen.detail.html",
+    "research_interests": [
+      "Research TopicsBig healthcare data",
+      "medical imaging informatics",
+      "computer vision",
+      "machine learning"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2025, Fall 2024)",
+      "CSE 474—Introduction to Machine Learning (Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 574—Introduction to Machine Learning (Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 674—Advanced Machine Learning (Spring 2024, Spring 2022)",
+      "CSE 676—Deep Learning (Spring 2026)",
+      "CSE 702—Seminars (Fall 2023)",
+      "CSE 712—Seminars (Spring 2022)"
+    ],
+    "office": "Contact Information317 Davis HallBuffalo NY, 14260Phone: (716) 645-2834mgao8@buffalo.eduRelated LinksCurriculum VitaeDr. Gao's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://www.cse.buffalo.edu/~mgao8/"
+    ]
+  },
+  {
+    "name": "PhDPhD Harrison Goldstein",
+    "name_raw": "Harrison Goldstein,PhDPhD, University of Pennsylvania",
+    "title": "",
+    "email": "hgoldste@buffalo.edu",
+    "department": "University of Pennsylvania",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/goldstein-harrison.detail.html",
+    "research_interests": [
+      "Research TopicsSoftware development",
+      "programming languages",
+      "software engineering",
+      "human-computer interaction"
+    ],
+    "courses_taught": [],
+    "office": "Contact Information336 Davis HallBuffalo NY, 14260hgoldste@buffalo.eduRelated LinksProf. Goldstein's website",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://harrisongoldste.in/"
+    ]
+  },
+  {
+    "name": "PhDPhD Venu Govindaraju",
+    "name_raw": "Venu Govindaraju,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "govind@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/govindaraju-venu.detail.html",
+    "research_interests": [
+      "Research TopicsPattern recognition",
+      "digital libraries",
+      "biometrics"
+    ],
+    "courses_taught": [],
+    "office": "Contact Information516 Capen Hall, 113 Davis HallBuffalo NY, 14260Phone: (716) 645-3321, (716) 645-1558govind@buffalo.eduRelated LinksDr. Govindaraju's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Xiangyu Guo",
+    "name_raw": "Xiangyu Guo,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "xiangyug@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/guo-xiangyu.detail.html",
+    "research_interests": [
+      "Research TopicsApproximation Algorithms with applications in combinatorial optimization and machine learning, mainly facility location (clustering), scheduling, and vehicle routing problems in the distributed and online setting."
+    ],
+    "courses_taught": [
+      "CSE 396—Introduction to the Theory of Computation (Fall 2026, Spring 2025)",
+      "CSE 465—Computer Security (Spring 2026)",
+      "CSE 565—Computer Security (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024)"
+    ],
+    "office": "Contact Information318 Davis HallBuffalo NY, 14260xiangyug@buffalo.eduRelated LinksCurriculum VitaeProf. Guo's websiteProf. Guo's Google Scholar page",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Jesse Hartloff",
+    "name_raw": "Jesse Hartloff,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "hartloff@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/hartloff-jesse.detail.html",
+    "research_interests": [
+      "Research TopicsComputer science education"
+    ],
+    "courses_taught": [
+      "CSE 116—Introduction to Computer Science II (Summer 2026, Spring 2026, Fall 2025, Summer 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Summer 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 220—Systems Programming (Fall 2026)",
+      "CSE 312—Introduction to Web Applications (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 442—Software Engineering (Fall 2021)"
+    ],
+    "office": "Contact Information344 Davis HallBuffalo NY, 14260Phone: (716) 645-4729hartloff@buffalo.eduRelated LinksDr. Hartloff's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~hartloff/"
+    ]
+  },
+  {
+    "name": "PhDPhD Tom Hayes",
+    "name_raw": "Tom Hayes,PhDPhD, University of Chicago",
+    "title": "",
+    "email": "thayes2@buffalo.edu",
+    "department": "University of Chicago",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hayes-tom.detail.html",
+    "research_interests": [
+      "Research TopicsTheoretical computer science and machine learning, including convergence rates for Markov chains, sampling algorithms for random combinatorial structures, physics of algorithms, and distributed algorithms for radio-enabled sensor networks"
+    ],
+    "courses_taught": [
+      "CSE 191—Introduction to Discrete Structures (Spring 2026, Spring 2025, Fall 2023)",
+      "CSE 331—Algorithms and Complexity (Spring 2026, Spring 2025)",
+      "CSE 429—Algorithms for Modern Computing Systems (Fall 2026)",
+      "CSE 431—Algorithms Analysis and Design (Spring 2023, Fall 2022)",
+      "CSE 531—Analysis of Algorithms I (Fall 2026, Fall 2025, Spring 2023, Fall 2022)",
+      "CSE 701—Seminars (Spring 2024)"
+    ],
+    "office": "",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~thayes2"
+    ]
+  },
+  {
+    "name": "PhDPhD Matthew Hertz",
+    "name_raw": "Matthew Hertz,PhDPhD, University of Massachusetts Amherst",
+    "title": "",
+    "email": "mhertz@buffalo.edu",
+    "department": "University of Massachusetts Amherst",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/hertz-matthew.detail.html",
+    "research_interests": [
+      "Research TopicsComputer science education",
+      "runtime systems",
+      "dynamic memory management"
+    ],
+    "courses_taught": [
+      "CSE 115—Introduction to Computer Science I (Spring 2024, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 302—Intro to Experiential Learning/Research (Spring 2026, Spring 2025)",
+      "CSE 303—Intermediate Experiential Learning/Research (Spring 2026, Spring 2025)",
+      "CSE 402—Experiential Learning/Research Capstone (Spring 2026, Spring 2025)",
+      "CSE 404—Software Project Management (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2021)",
+      "CSE 442—Software Engineering (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Summer 2021)",
+      "CSE 542—Software Engineering Concepts (Summer 2021)"
+    ],
+    "office": "Contact Information352 Davis HallBuffalo NY, 14260Phone: (716) 645-4736mhertz@buffalo.eduRelated LinksCurriculum VitaeDr. Hertz's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~mhertz"
+    ]
+  },
+  {
+    "name": "PhDPhD Andrew Hirsch",
+    "name_raw": "Andrew Hirsch,PhDPhD, Cornell University",
+    "title": "",
+    "email": "akhirsch@buffalo.edu",
+    "department": "Cornell University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hirsch-andrew.detail.html",
+    "research_interests": [
+      "Research TopicsProgramming languages",
+      "epistemic logic",
+      "type theory",
+      "concurrency",
+      "language-based security",
+      "information-flow control"
+    ],
+    "courses_taught": [
+      "CSE 305—Introduction to Programming Languages (Fall 2026, Fall 2025)",
+      "CSE 410—Special Topics (Spring 2025)",
+      "CSE 413—Theory of Programming Languages (Spring 2026)",
+      "CSE 505—Fundamentals of Programming Languages (Fall 2024, Fall 2023, Fall 2022)",
+      "CSE 510—Special Topics (Spring 2025)",
+      "CSE 513—Theory of Programming Language (Spring 2026)",
+      "CSE 704—Seminars (Spring 2024, Spring 2023)"
+    ],
+    "office": "Contact Information213 Capen HallBuffalo NY, 14260-1609Phone: (716) 645-0247akhirsch@buffalo.eduRelated LinksDr. Hirsch's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://akhirsch.science/"
+    ]
+  },
+  {
+    "name": "PhDPhD Christopher Hoadley",
+    "name_raw": "Christopher Hoadley,PhDPhD, University of California, Berkeley",
+    "title": "",
+    "email": "tophe@buffalo.edu",
+    "department": "Berkeley",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hoadley-christopher.detail.html",
+    "research_interests": [
+      "Research TopicsComputer Science Education",
+      "Curriculum and Instruction",
+      "Information Science",
+      "Access and Equity",
+      "Cultural Competence and Humility",
+      "Information behavior",
+      "Engineering Education",
+      "Information practices",
+      "Cognition",
+      "Curriculum and Instruction",
+      "Diversity",
+      "Digital Media and Learning",
+      "Environmental Education",
+      "Information literacy",
+      "Digital literacy",
+      "ESL / ENL / Bilingual"
+    ],
+    "courses_taught": [],
+    "office": "Contact Information583 Baldy HallAmherst NY, 14260-1000Phone: (716) 645-7787tophe@buffalo.eduRelated LinksCurriculum VitaeDr. Hoadley's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Hongxin Hu",
+    "name_raw": "Hongxin Hu,PhDPhD, Arizona State University",
+    "title": "",
+    "email": "hongxinh@buffalo.edu",
+    "department": "Arizona State University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hu-hongxin.detail.html",
+    "research_interests": [
+      "Research TopicsEmerging network technologies and security, machine learning for security and privacy, security and privacy in IoT and CPS, security and privacy in social networks, usable privacy and security"
+    ],
+    "courses_taught": [
+      "CSE 410—Special Topics (Fall 2024)",
+      "CSE 465—Computer Security (Fall 2026)",
+      "CSE 489—Modern Networking Concepts (Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 510—Special Topics (Spring 2024)",
+      "CSE 565—Computer Security (Fall 2026, Fall 2025, Fall 2024, Fall 2023)",
+      "CSE 589—Modern Network Concepts (Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 610—Special Topics (Spring 2022)",
+      "CSE 702—Seminars (Spring 2023)",
+      "CSE 704—Seminars (Fall 2023)"
+    ],
+    "office": "Contact Information311 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4733hongxinh@buffalo.eduRelated LinksCurriculum VitaeDr. Hu's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~hongxinh"
+    ]
+  },
+  {
+    "name": "MSMS Alan Hunt",
+    "name_raw": "Alan Hunt,MSMS, University at Buffalo",
+    "title": "",
+    "email": "ahunt@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": false,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/hunt-alan.detail.html",
+    "research_interests": [
+      "Research TopicsSoftware",
+      "IT systems"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2022, Fall 2021)",
+      "CSE 302—Intro to Experiential Learning/Research (Fall 2026, Fall 2025, Fall 2024, Spring 2024, Fall 2023)",
+      "CSE 303—Intermediate Experiential Learning/Research (Fall 2026, Fall 2025, Fall 2024, Spring 2024)",
+      "CSE 365—Introduction to Computer Security (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 370—Applied Human Computer Interaction and Interface Design (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 402—Experiential Learning/Research Capstone (Fall 2026, Fall 2025, Fall 2024)",
+      "CSE 404—Software Project Management (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 611—MS Project Development (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)"
+    ],
+    "office": "Contact Information354 Davis HallBuffalo NY, 14260Phone: (716) 645-3184ahunt@buffalo.eduRelated LinksMr. Hunt's Website",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Asif Imran",
+    "name_raw": "Asif Imran,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "asifimra@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/imran-asif.detail.html",
+    "research_interests": [
+      "Research TopicsOptimizing software resource utilization through code smell refactoring in software running on a cloud environment",
+      "cloud computer, software engineering",
+      "and machine learning"
+    ],
+    "courses_taught": [
+      "CSE 368—Introduction to Artificial Intelligence (Fall 2026, Fall 2025)",
+      "CSE 411—Introduction to Computer Systems Administration (Fall 2026, Spring 2026, Fall 2025)",
+      "CSE 421—Introduction to Operating Systems (Spring 2026)",
+      "CSE 474—Introduction to Machine Learning (Spring 2025)",
+      "CSE 521—Operating Systems (Spring 2026)",
+      "CSE 574—Introduction to Machine Learning (Spring 2025, Fall 2024)"
+    ],
+    "office": "Contact Information328 Davis HallBuffalo NY, 14260asifimra@buffalo.eduRelated LinksCurriculum VitaeDr. Imran's WebsiteDr. Imran's Google Scholar page",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://asif33.github.io"
+    ]
+  },
+  {
+    "name": "PhDPhD Kaiyi Ji",
+    "name_raw": "Kaiyi Ji,PhDPhD, Ohio State University",
+    "title": "",
+    "email": "kaiyiji@buffalo.edu",
+    "department": "Ohio State University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ji-kaiyi.detail.html",
+    "research_interests": [
+      "Research TopicsOptimization algorithms",
+      "machine learning",
+      "big data analytics",
+      "federated learning and networks"
+    ],
+    "courses_taught": [
+      "CSE 510—Special Topics (Spring 2026)",
+      "CSE 610—Special Topics (Spring 2026)",
+      "CSE 676—Deep Learning (Fall 2026, Fall 2025, Spring 2025, Spring 2024, Fall 2023)",
+      "CSE 701—Seminars (Spring 2023)",
+      "CSE 705—Seminars (Fall 2024)",
+      "CSE 712—Seminars (Fall 2022)"
+    ],
+    "office": "Contact Information338G Davis HallBuffalo NY, 14260-2500Phone: (716) 645-0306kaiyiji@buffalo.eduRelated LinksDr. Ji's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~kaiyiji"
+    ]
+  },
+  {
+    "name": "PhDPhD Kenneth Joseph",
+    "name_raw": "Kenneth Joseph,PhDPhD, Carnegie Mellon University",
+    "title": "",
+    "email": "kjoseph@buffalo.edu",
+    "department": "Carnegie Mellon University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/ai-society/profiles/faculty/joseph-kenneth.detail.html",
+    "research_interests": [
+      "Research TopicsObtaining a better understanding of the dynamics and cognitive representations of stereotypes and prejudice, and their inter-relationships with sociocultural structure and behavior"
+    ],
+    "courses_taught": [
+      "AI 220—Applied Linear Algebra and Probability for AI (Spring 2026)",
+      "CSE 199—UB Seminar (Fall 2026, Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 440—Machine Learning and Society for Majors (Spring 2026, Spring 2025, Spring 2024, Spring 2023)",
+      "CSE 441—Machine Learning and Society for Non-Majors (Spring 2026, Spring 2025, Spring 2024, Spring 2023)",
+      "CSE 474—Introduction to Machine Learning (Spring 2022)",
+      "CSE 540—Machine Learning and Society for majors (Spring 2026, Spring 2025, Spring 2024, Spring 2023)",
+      "CSE 574—Introduction to Machine Learning (Spring 2022)",
+      "CSE 703—Seminars (Fall 2022)"
+    ],
+    "office": "Contact Information335 Davis HallBuffalo NY, 14260Phone: (716) 645-0682kjoseph@buffalo.eduRelated LinksDr. Joseph's CVDr. Joseph's WebsiteGoogle Scholar ProfileComputing for Social Good (C4SG)",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://kennyjoseph.github.io/"
+    ]
+  },
+  {
+    "name": "PhDPhD Oliver Kennedy",
+    "name_raw": "Oliver Kennedy,PhDPhD, Cornell University",
+    "title": "",
+    "email": "okennedy@buffalo.edu",
+    "department": "Cornell University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/kennedy-oliver.detail.html",
+    "research_interests": [
+      "Research TopicsDatabases",
+      "programming languages",
+      "user interfaces for data science",
+      "scalable compilers",
+      "managing uncertainty in data",
+      "data structures"
+    ],
+    "courses_taught": [
+      "CSE 250—Data Structures (Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 350—Advanced Data Structures and Indexes (Fall 2025)",
+      "CSE 410—Special Topics (Spring 2024)",
+      "CSE 462—Database Systems (Spring 2026)",
+      "CSE 501—Introduction to Graduate Study in Computer Science I (Fall 2024, Fall 2022)",
+      "CSE 562—Database Systems (Spring 2026)"
+    ],
+    "office": "Contact Information211 Capen HallBuffalo NY, 14260Phone: (716) 645-1597okennedy@buffalo.eduRelated LinksCurriculum VitaeGoogle Scholar ProfileThe Online Data Interactions (ODIn) Lab",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Matthew Knepley",
+    "name_raw": "Matthew Knepley,PhDPhD, Purdue University",
+    "title": "",
+    "email": "knepley@buffalo.edu",
+    "department": "Purdue University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/knepley-matthew.detail.html",
+    "research_interests": [
+      "Research TopicsScalable linear and nonlinear solvers for multiphysics problems",
+      "bioelectrostatics, classical density functional theory, and molecular modeling",
+      "geophysical modeling in crustal deformation, mantle convection, and magma dynamics",
+      "scientific library development and automated scientific computing",
+      "libraries and code generation for high performance computing and GPUs",
+      "FEM and BEM discretizations"
+    ],
+    "courses_taught": [
+      "CDA 609—High Perform Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)",
+      "CDA 610—High Performance Computing II (Spring 2026, Spring 2023, Spring 2022)",
+      "CE 620—High Perform Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)",
+      "CE 621—High Perform Computing 2 (Spring 2026, Spring 2023, Spring 2022)",
+      "CSE 191—Introduction to Discrete Structures (Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 439—Quantum Computation through Linear Algebra (Fall 2022)",
+      "CSE 501—Introduction to Graduate Study in Computer Science I (Fall 2026, Fall 2025)",
+      "CSE 547—High Performance Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)",
+      "CSE 548—High Perform Computing 2 (Spring 2026, Spring 2023, Spring 2022)",
+      "ERT 609—High Performance Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)",
+      "MAE 609—High Perform Computing 1 (Fall 2025, Spring 2025, Fall 2024, Fall 2021)",
+      "MAE 610—High Perform Computing 2 (Spring 2022)",
+      "MTH 667—High Perform Computing 1 (Fall 2026, Fall 2025, Fall 2024, Fall 2021)",
+      "PHY 515—High Perform Computing 1 (Fall 2026, Fall 2025, Fall 2024, Fall 2021)",
+      "PHY 516—High Perform Computing 2 (Spring 2026, Spring 2023, Spring 2022)"
+    ],
+    "office": "Contact Information211A Capen HallBuffalo NY, 14260Phone: (716) 645-0747knepley@buffalo.eduRelated LinksCurriculum VitaeDr. Knepley's WebsiteGoogle Scholar ProfileResearch Engineering Laboratory for Advanced Computational Science",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~knepley/docs/CV_Long.pdf",
+      "https://cse.buffalo.edu/~knepley/",
+      "https://cse.buffalo.edu/~knepley/relacs.html"
+    ]
+  },
+  {
+    "name": "PhDPhD Tevfik Kosar",
+    "name_raw": "Tevfik Kosar,PhDPhD, University of Wisconsin-Madison",
+    "title": "",
+    "email": "tkosar@buffalo.edu",
+    "department": "University of Wisconsin-Madison",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/kosar-tevfik.detail.html",
+    "research_interests": [
+      "Research TopicsData clouds",
+      "data-intensive computing",
+      "petascale distributed systems",
+      "storage and I/O optimization"
+    ],
+    "courses_taught": [
+      "CSE 421—Introduction to Operating Systems (Fall 2026, Fall 2025, Fall 2024, Fall 2023)",
+      "CSE 521—Operating Systems (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022)",
+      "CSE 709—Seminars (Spring 2024, Spring 2023)"
+    ],
+    "office": "Contact Information338J Davis HallBuffalo NY, 14260Phone: (716) 645-2323tkosar@buffalo.eduRelated LinksCurriculum VitaeDr. Kosar's WebsiteLinkedIn ProfileGoogle Scholar ProfileData Intensive Distributed Computing Research Lab (DIDCLAB)",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "http://www.didclab.org/",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1131889"
+    ]
+  },
+  {
+    "name": "PhDPhD Vishnu Lokhande",
+    "name_raw": "Vishnu Lokhande,PhDPhD, University of Wisconsin-Madison",
+    "title": "",
+    "email": "vishnulo@buffalo.edu",
+    "department": "University of Wisconsin-Madison",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lokhande-vishnu.detail.html",
+    "research_interests": [
+      "Research TopicsOptimization",
+      "deep learning",
+      "foundation models",
+      "computer vision and machine learning"
+    ],
+    "courses_taught": [
+      "CSE 574—Introduction to Machine Learning (Spring 2026, Spring 2024)",
+      "CSE 676—Deep Learning (Spring 2025)",
+      "CSE 710—Seminars (Fall 2025, Fall 2024)"
+    ],
+    "office": "Contact Information332 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4754vishnulo@buffalo.eduRelated LinksDr. Lokhande's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://vlokhande-ub.github.io/",
+      "https://scholar.google.co.in/citations?user=sC7B0iYAAAAJ&hl=en"
+    ]
+  },
+  {
+    "name": "PhDPhD Haonan Lu",
+    "name_raw": "Haonan Lu,PhDPhD, University of Southern California",
+    "title": "",
+    "email": "haonanlu@buffalo.edu",
+    "department": "University of Southern California",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lu-haonan.detail.html",
+    "research_interests": [
+      "Research TopicsDistributed systems",
+      "databases"
+    ],
+    "courses_taught": [
+      "CSE 486—Distributed Systems (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022)",
+      "CSE 586—Distributed Systems (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022)",
+      "CSE 610—Special Topics (Spring 2026)",
+      "CSE 706—Seminars (Spring 2025, Spring 2024, Spring 2023)"
+    ],
+    "office": "Contact Information338M Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4759haonanlu@buffalo.eduRelated LinksDr. Lu's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~haonanlu"
+    ]
+  },
+  {
+    "name": "PhDPhD Xi Lu",
+    "name_raw": "Xi Lu,PhDPhD, University of California, Irvine",
+    "title": "",
+    "email": "xlu30@buffalo.edu",
+    "department": "Irvine",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lu-xi.detail.html",
+    "research_interests": [
+      "Research TopicsHuman-Computer Interaction",
+      "Health",
+      "Social Computing",
+      "Design"
+    ],
+    "courses_taught": [],
+    "office": "Contact Information517 Baldy HallBuffalo NY, 14260Phone: (716) 645-1485xlu30@buffalo.eduRelated LinksProf. Lu's CV",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Kelin Luo",
+    "name_raw": "Kelin Luo,PhDPhD, Xi'an Jiaotong University",
+    "title": "",
+    "email": "kelinluo@buffalo.edu",
+    "department": "Xi'an Jiaotong University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/luo-kelin.detail.html",
+    "research_interests": [
+      "Research TopicsTheoretical computer science and operational research, including discrete optimization problems",
+      "online algorithms"
+    ],
+    "courses_taught": [],
+    "office": "Contact Information306 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-1589kelinluo@buffalo.eduRelated LinksDr. Luo's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~kelinluo"
+    ]
+  },
+  {
+    "name": "PhDPhD Siwei Lyu",
+    "name_raw": "Siwei Lyu,PhDPhD, Dartmouth College",
+    "title": "",
+    "email": "siweilyu@buffalo.edu",
+    "department": "Dartmouth College",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lyu-siwei.detail.html",
+    "research_interests": [
+      "Research Topicsdigital media forensics",
+      "computer vision",
+      "machine learning"
+    ],
+    "courses_taught": [
+      "CSE 610—Special Topics (Fall 2021)"
+    ],
+    "office": "Contact Information313 Davis HallBuffalo NY, 14260Phone: (716) 645-1587siweilyu@buffalo.eduRelated LinksCurriculum VitaeDr. Lyu's WebsiteGoogle Scholar ProfileUB Media Forensic Lab",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~siweilyu/siwei_lyu_cv.pdf",
+      "https://cse.buffalo.edu/~siweilyu"
+    ]
+  },
+  {
+    "name": "PhDPhD Naeem Maroof",
+    "name_raw": "Naeem Maroof,PhDPhD, Hanyang University, South Korea",
+    "title": "",
+    "email": "naeemmar@buffalo.edu",
+    "department": "South Korea",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/maroof-naeem.detail.html",
+    "research_interests": [
+      "Research TopicsEmbedded Systems",
+      "Low-Power Wireless Connectivity",
+      "and Digital Design."
+    ],
+    "courses_taught": [
+      "CSE 116—Introduction to Computer Science II (Spring 2025, Fall 2024)",
+      "CSE 199—UB Seminar (Fall 2025)",
+      "CSE 487—Data Intensive Computing (Spring 2026, Fall 2025)",
+      "CSE 490—Computer Architecture (Fall 2026, Summer 2026, Spring 2026)",
+      "CSE 587—Data Intensive Computing (Spring 2026, Fall 2025, Spring 2025, Fall 2024)",
+      "CSE 590—Computer Architecture (Fall 2026, Summer 2026, Spring 2026)"
+    ],
+    "office": "Contact Information331 Davis HallBuffalo NY, 14260Phone: (716) 645-4732naeemmar@buffalo.eduRelated LinksCurriculum VitaeProf. Maroof's Google Scholar page",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Eric Mikida",
+    "name_raw": "Eric Mikida,PhDPhD, University of Illinois",
+    "title": "",
+    "email": "epmikida@buffalo.edu",
+    "department": "University of Illinois",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/mikida-eric.detail.html",
+    "research_interests": [
+      "Research TopicsComputer science education"
+    ],
+    "courses_taught": [
+      "CSE 115—Introduction to Computer Science I (Fall 2026, Fall 2025, Spring 2024, Fall 2023)",
+      "CSE 191—Introduction to Discrete Structures (Spring 2023)",
+      "CSE 220—Systems Programming (Fall 2024)",
+      "CSE 250—Data Structures (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022)",
+      "CSE 305—Introduction to Programming Languages (Spring 2025)",
+      "CSE 487—Data Intensive Computing (Spring 2023, Fall 2022)",
+      "CSE 503—Computer Science for Non Majors (Fall 2022)",
+      "CSE 587—Data Intensive Computing (Spring 2023, Fall 2022)"
+    ],
+    "office": "Contact Information208 Capen HallBuffalo NY, 14260-2500Phone: (716) 645-4755epmikida@buffalo.eduRelated LinksDr. Mikida's dblp BibliographyDr. Mikida's website",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://dblp.org/pid/157/2866.html",
+      "https://cse.buffalo.edu/~epmikida/"
+    ]
+  },
+  {
+    "name": "PhDPhD Russ Miller",
+    "name_raw": "Russ Miller,PhDPhD, Binghamton University",
+    "title": "",
+    "email": "miller@buffalo.edu",
+    "department": "Binghamton University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/miller-russ.detail.html",
+    "research_interests": [
+      "Research TopicsHigh-performance computing",
+      "parallel algorithms and architectures",
+      "cyberinfrastructure",
+      "grid and cloud computing",
+      "computational crystallography",
+      "molecular structure determination",
+      "computational geometry"
+    ],
+    "courses_taught": [
+      "CSE 429—Algorithms for Modern Computing Systems (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022, Fall 2021)",
+      "CSE 529—Algorithms for Modern Computing Systems (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 633—Parallel Algorithms (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 702—Seminars (Fall 2021)",
+      "CSE 708—Seminars (Fall 2025, Fall 2024, Fall 2023, Fall 2022)"
+    ],
+    "office": "Contact Information338F Davis HallBuffalo NY, 14260Phone: (716) 645-4737miller@buffalo.eduRelated LinksCurriculum VitaeDr. Miller's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Mostafa Mohammed",
+    "name_raw": "Mostafa Mohammed,PhDPhD, Virginiia Polytechnic Institute",
+    "title": "",
+    "email": "mkomohmd@buffalo.edu",
+    "department": "Virginiia Polytechnic Institute",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/mohammed-mostafa.detail.html",
+    "research_interests": [
+      "Research TopicsComputer science education"
+    ],
+    "courses_taught": [
+      "CSE 250—Data Structures (Summer 2026)",
+      "CSE 305—Introduction to Programming Languages (Fall 2026, Summer 2026, Spring 2026)",
+      "CSE 321—Real -Time and Embedded Operating Systems (Fall 2025, Fall 2024)",
+      "CSE 396—Introduction to the Theory of Computation (Summer 2026, Fall 2025, Summer 2025, Summer 2024)",
+      "CSE 421—Introduction to Operating Systems (Spring 2026, Spring 2025, Summer 2024)",
+      "CSE 502—Introduction to Graduate Study in Computer Science II (Fall 2026, Fall 2025, Fall 2024)",
+      "CSE 521—Operating Systems (Summer 2026, Spring 2026, Spring 2025, Summer 2024, Spring 2024)"
+    ],
+    "office": "Contact Information327 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4765mkomohmd@buffalo.edu",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Ifeoma Nwogu",
+    "name_raw": "Ifeoma Nwogu,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "inwogu@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/nwogu-ifeoma.detail.html",
+    "research_interests": [
+      "Research TopicsHuman behavior modeling",
+      "sign language understanding",
+      "probabilistic modeling"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2022, Fall 2021)",
+      "CSE 455—Introduction to Pattern Recognition (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024)",
+      "CSE 473—Introduction to Computer Vision and Image Processing (Fall 2023)",
+      "CSE 501—Introduction to Graduate Study in Computer Science I (Fall 2023)",
+      "CSE 555—Introduction to Pattern Recognition (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024)",
+      "CSE 573—Introduction to Computer Vision and Image Processing (Fall 2023)",
+      "CSE 610—Special Topics (Spring 2022)",
+      "CSE 706—Seminars (Fall 2025)"
+    ],
+    "office": "Contact Information305 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-1588inwogu@buffalo.eduRelated LinksDr. Nwogu's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~inwogu/"
+    ]
+  },
+  {
+    "name": "PhDPhD Shamsad Parvin",
+    "name_raw": "Shamsad Parvin,PhDPhD, The University of Electro-Communications, Tokyo, Japan",
+    "title": "",
+    "email": "shamsadp@buffalo.edu",
+    "department": "Japan",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/parvin-shamsad.detail.html",
+    "research_interests": [
+      "Research TopicsComputer science education",
+      "wireless communications",
+      "wireless sensor network",
+      "routing protocol",
+      "cognitive radio network",
+      "software-defined radio",
+      "machine learning"
+    ],
+    "courses_taught": [
+      "CSE 460—Data Models and Query Languages (Fall 2026, Summer 2026, Spring 2026, Fall 2025, Summer 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023)",
+      "CSE 474—Introduction to Machine Learning (Fall 2025)",
+      "CSE 487—Data Intensive Computing (Fall 2026, Summer 2026, Summer 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Spring 2023)",
+      "CSE 560—Data Models and Query Languages (Fall 2026, Summer 2026, Spring 2026, Fall 2025, Summer 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023)",
+      "CSE 574—Introduction to Machine Learning (Fall 2025)",
+      "CSE 587—Data Intensive Computing (Fall 2026, Summer 2026, Summer 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Spring 2023)"
+    ],
+    "office": "Contact Information351 Davis HallBuffalo NY, 14260Phone: (716) 645-4757shamsadp@buffalo.eduRelated LinksCurriculum VitaeDr. Parvin's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~shamsadp"
+    ]
+  },
+  {
+    "name": "PhDPhD Chunming Qiao",
+    "name_raw": "Chunming Qiao,PhDPhD, University of Pittsburgh",
+    "title": "",
+    "email": "qiao@buffalo.edu",
+    "department": "University of Pittsburgh",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/qiao-chunming.detail.html",
+    "research_interests": [
+      "Research TopicsFuture generation communication systems",
+      "optical networks",
+      "survivable/resilient protocols",
+      "wireless and mobile networks (including sensor networks)"
+    ],
+    "courses_taught": [
+      "CSE 410—Special Topics (Fall 2023)",
+      "CSE 489—Modern Networking Concepts (Spring 2026, Spring 2023, Spring 2022)",
+      "CSE 589—Modern Network Concepts (Spring 2026, Spring 2023, Spring 2022)",
+      "CSE 610—Special Topics (Fall 2026, Spring 2022)",
+      "CSE 611—MS Project Development (Fall 2022, Summer 2022)",
+      "CSE 620—Adv Network Concepts (Fall 2025, Fall 2024)",
+      "CSE 703—Seminars (Spring 2025)",
+      "CSE 712—Seminars (Fall 2023)",
+      "CSE 740—Seminars (Fall 2021)"
+    ],
+    "office": "Contact Information312 Davis HallBuffalo NY, 14260Phone: (716) 645-4751qiao@buffalo.eduRelated LinksDr. Qiao's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~qiao"
+    ]
+  },
+  {
+    "name": "PhDPhD Bina Ramamurthy",
+    "name_raw": "Bina Ramamurthy,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "bina@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/ramamurthy-bina.detail.html",
+    "research_interests": [
+      "Research TopicsCloud computing",
+      "computer architecture",
+      "data-intensive computing",
+      "parallel processing"
+    ],
+    "courses_taught": [
+      "CSE 321—Real -Time and Embedded Operating Systems (Fall 2023)",
+      "CSE 406—Blockchain, Cryptocurrency and Decentralized Finance System (Spring 2026)",
+      "CSE 410—Special Topics (Fall 2024)",
+      "CSE 426—Blockchain Application Development (Spring 2026, Spring 2025, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 486—Distributed Systems (Spring 2022, Fall 2021)",
+      "CSE 510—Special Topics (Fall 2024)",
+      "CSE 526—Blockchain Application Development (Spring 2026, Spring 2025, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 586—Distributed Systems (Spring 2022, Fall 2021)",
+      "EAS 345—Introduction to Data Science (Fall 2021)"
+    ],
+    "office": "",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~bina/",
+      "https://cse.buffalo.edu/~bina/cse321/"
+    ]
+  },
+  {
+    "name": "PhDPhD Nalini Ratha",
+    "name_raw": "Nalini Ratha,PhDPhD, Michigan State University",
+    "title": "",
+    "email": "nratha@buffalo.edu",
+    "department": "Michigan State University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ratha-nalini.detail.html",
+    "research_interests": [
+      "Research TopicsComputer vision",
+      "artificial intelligence",
+      "biometrics and fairness",
+      "and trust in AI"
+    ],
+    "courses_taught": [
+      "CSE 428—Introduction to Digital Image Processing (Fall 2021)",
+      "CSE 473—Introduction to Computer Vision and Image Processing (Spring 2026, Spring 2025)",
+      "CSE 528—Introduction to Digital Image Processing (Fall 2021)",
+      "CSE 573—Introduction to Computer Vision and Image Processing (Spring 2026, Spring 2025, Fall 2024, Fall 2023, Fall 2022)",
+      "CSE 610—Special Topics (Spring 2022)",
+      "CSE 666—Biometrics Image Analysis (Fall 2026, Fall 2025, Fall 2024, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 701—Seminars (Summer 2023, Fall 2022, Summer 2022, Fall 2021)",
+      "CSE 706—Seminars (Spring 2026)",
+      "CSE 711—Seminars (Spring 2024)"
+    ],
+    "office": "Contact Information113K Davis HallBuffalo NY, 14260Phone: (716) 645-1564nratha@buffalo.eduRelated LinksGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://academyofinventors.org/"
+    ]
+  },
+  {
+    "name": "PhDPhD Ken Regan",
+    "name_raw": "Ken Regan,PhDPhD, Oxford University",
+    "title": "",
+    "email": "regan@buffalo.edu",
+    "department": "Oxford University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/regan-ken.detail.html",
+    "research_interests": [
+      "Research TopicsMathematical logic",
+      "theoretical computer science"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2025, Fall 2024, Fall 2023, Fall 2022)",
+      "CSE 250—Data Structures (Spring 2022)",
+      "CSE 305—Introduction to Programming Languages (Spring 2023)",
+      "CSE 396—Introduction to the Theory of Computation (Spring 2026)",
+      "CSE 439—Quantum Computation through Linear Algebra (Fall 2026, Fall 2025, Fall 2024)",
+      "CSE 491—Introduction to the Theory of Computation (Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 510—Special Topics (Fall 2025, Fall 2024)",
+      "CSE 596—Introduction to the Theory of Computation (Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 610—Special Topics (Fall 2021)",
+      "CSE 702—Seminars (Spring 2025, Spring 2024)",
+      "CSE 707—Seminars (Spring 2022)"
+    ],
+    "office": "Contact Information326 Davis HallBuffalo NY, 14260Phone: (716) 645-4738regan@buffalo.eduRelated LinksGödel's Lost Letter and P=NPDr. Regan's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://rjlipton.wordpress.com/",
+      "https://cse.buffalo.edu/~regan/"
+    ]
+  },
+  {
+    "name": "PhDPhD A. Erdem Sariyuce",
+    "name_raw": "A. Erdem Sariyuce,PhDPhD, The Ohio State University",
+    "title": "",
+    "email": "erdem@buffalo.edu",
+    "department": "The Ohio State University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/sariyuce-a-erdem.detail.html",
+    "research_interests": [
+      "Research TopicsGraph mining",
+      "social network analysis",
+      "network science",
+      "temporal network analysis",
+      "combinatorial scientific computing",
+      "stream processing",
+      "distributed and parallel computing"
+    ],
+    "courses_taught": [
+      "CSE 469—Introduction to Data Mining (Fall 2023, Fall 2022)",
+      "CSE 601—Data Mining and Bioinformatics (Fall 2023, Fall 2022)",
+      "CSE 640—Graph Mining and Management (Spring 2022)",
+      "CSE 703—Seminars (Fall 2023)",
+      "CSE 705—Seminars (Spring 2023, Spring 2022)"
+    ],
+    "office": "Contact Information323 Davis HallBuffalo NY, 14260Phone: (716) 645-1592erdem@buffalo.eduRelated LinksDr. Sariyuce's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "http://sariyuce.com/"
+    ]
+  },
+  {
+    "name": "PhDPhD Kris Schindler",
+    "name_raw": "Kris Schindler,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "kds@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/schindler-kris.detail.html",
+    "research_interests": [
+      "Research TopicsComputer architecture",
+      "networking",
+      "VLSI systems"
+    ],
+    "courses_taught": [
+      "CSE 111—Introduction to Quantitative Analysis and Reasoning with Computing (Fall 2024, Spring 2023, Fall 2022, Fall 2021)",
+      "CSE 241—Digital Systems (Spring 2024)",
+      "CSE 341—Computer Organization (Fall 2026, Spring 2026, Fall 2025, Spring 2024, Fall 2023, Fall 2022, Summer 2022, Summer 2021)",
+      "CSE 379—Introduction to Microprocessors (Summer 2026, Spring 2026, Summer 2025, Spring 2025, Summer 2024, Spring 2024, Summer 2023, Spring 2023, Summer 2022, Spring 2022, Summer 2021)",
+      "CSE 410—Special Topics (Fall 2026, Fall 2025, Fall 2024, Spring 2024)",
+      "CSE 450—Hardware/Software Integrated Systems Design I (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 453—Hardware/Software Integrated Systems Design 2 (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 510—Special Topics (Spring 2024)",
+      "EAS 198—UB Seminar (Spring 2026, Spring 2025, Fall 2024, Fall 2023, Fall 2022)"
+    ],
+    "office": "Contact Information346 Davis HallBuffalo NY, 14260Phone: (716) 645-3185kds@buffalo.eduRelated TopicsDr. Schindler's Website",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://www.cse.buffalo.edu/~kds/"
+    ]
+  },
+  {
+    "name": "PhDPhD Ramalingam Sridhar",
+    "name_raw": "Ramalingam Sridhar,PhDPhD, Washington State University, Pullman, WA",
+    "title": "",
+    "email": "rsridhar@buffalo.edu",
+    "department": "WA",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/sridhar-ramalingam.detail.html",
+    "research_interests": [
+      "Research TopicsComputer architecture",
+      "embedded technologies",
+      "VLSI circuits and systems",
+      "wireless networks and security"
+    ],
+    "courses_taught": [
+      "CSE 490—Computer Architecture (Summer 2025, Spring 2025, Spring 2024, Spring 2023, Summer 2022, Spring 2022, Summer 2021)",
+      "CSE 493—Introduction to VLSI Electronics (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 590—Computer Architecture (Summer 2025, Spring 2025, Spring 2024, Spring 2023, Summer 2022, Spring 2022, Summer 2021)",
+      "CSE 593—Introduction to VLSI Electronics (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 610—Special Topics (Spring 2026, Spring 2022)",
+      "CSE 611—MS Project Development (Summer 2022, Spring 2022)",
+      "CSE 705—Seminars (Spring 2026, Spring 2025, Fall 2023, Fall 2022)"
+    ],
+    "office": "Contact Information338K Davis HallBuffalo NY, 14260Phone: (716) 645-3186rsridhar@buffalo.eduRelated LinksDr. Sridhar's WebsiteGoogle Scholar ProfileHigh Performance VLSI Systems and Architecture Laboratory",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://www.cse.buffalo.edu/~rsridhar/",
+      "https://cse.buffalo.edu/~rsridhar/research.html"
+    ]
+  },
+  {
+    "name": "PhDPhD Rohini Srihari",
+    "name_raw": "Rohini Srihari,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "rohini@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/srihari-rohini.detail.html",
+    "research_interests": [
+      "Research TopicsInformation extraction",
+      "information retrieval",
+      "multimedia information retrieval",
+      "text mining"
+    ],
+    "courses_taught": [
+      "CSE 435—Information Retrieval (Fall 2021)",
+      "CSE 535—Information Retrieval (Fall 2021)",
+      "CSE 635—Natural Language Processing and Text Mining (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 701—Seminars (Fall 2025, Fall 2024)",
+      "CSE 704—Seminars (Fall 2021)",
+      "CSE 713—Seminars (Fall 2023)"
+    ],
+    "office": "Contact Information338C Davis HallBuffalo NY, 14260Phone: (716) 645-1602rohini@buffalo.eduRelated LinksDr. Srihari's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Ryan St. Pierre",
+    "name_raw": "Ryan St. Pierre,PhDPhD, University of Maryland",
+    "title": "",
+    "email": "ryans@buffalo.edu",
+    "department": "University of Maryland",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/mechanical-aerospace/profiles/st-pierre-ryan.detail.html",
+    "research_interests": [
+      "Research InterestsMicrorobots, insect biomechanics, and MEMS"
+    ],
+    "courses_taught": [
+      "MAE 334—Mechanical and Aerospace Engineering Lab I(Spring 2023)",
+      "CSE 241—Digital Systems (Spring 2026, Spring 2025)",
+      "MAE 334—Mechanical and Aerospace Engineering Lab I (Spring 2026, Spring 2025, Spring 2024, Spring 2023)",
+      "MAE 476—Mechatronics (Fall 2026, Fall 2025, Fall 2024, Fall 2023)",
+      "MAE 500—Special Topics (Spring 2022)",
+      "MAE 505—Special Topics (Fall 2022, Fall 2021)",
+      "MAE 576—Mechatronics (Fall 2026, Fall 2025, Fall 2024, Fall 2023)"
+    ],
+    "office": "Contact Information244 Bell HallBuffalo NY, 14260Phone: (716) 645-1451ryans@buffalo.eduRelated LinksRobot Form and Function Lab WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://rffl.net/"
+    ]
+  },
+  {
+    "name": "PhDPhD Satish Tripathi",
+    "name_raw": "Satish Tripathi,PhDPhD, University of Toronto",
+    "title": "",
+    "email": "president@buffalo.edu",
+    "department": "University of Toronto",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/tripathi-satish.detail.html",
+    "research_interests": [],
+    "courses_taught": [],
+    "office": "Contact Information501 Capen HallBuffalo NY, 14260Phone: (716) 645-2901president@buffalo.eduRelated LinksGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": []
+  },
+  {
+    "name": "PhDPhD Shambhu Upadhyaya",
+    "name_raw": "Shambhu Upadhyaya,PhDPhD, University of Newcastle, NSW, Australia",
+    "title": "",
+    "email": "shambhu@buffalo.edu",
+    "department": "Australia",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/upadhyaya-shambhu.detail.html",
+    "research_interests": [
+      "Research TopicsBehavioral biometrics",
+      "computer security",
+      "distributed systems",
+      "fault-tolerant computing (hardware/software)"
+    ],
+    "courses_taught": [
+      "CSE 707—Seminars (Fall 2024, Fall 2023)",
+      "CSE 713—Seminars (Spring 2023, Spring 2022)"
+    ],
+    "office": "Contact Information329 Davis HallBuffalo NY, 14260Phone: (716) 645-3183shambhu@buffalo.eduRelated LinksCurriculum VitaeDr. Upadhyaya's WebsiteGoogle Scholar ProfileCenter of Excellence in Information Systems Assurance and Research in Education (CEISARE)",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~shambhu/documents/pdf/resum.pdf",
+      "https://cse.buffalo.edu/~shambhu/"
+    ]
+  },
+  {
+    "name": "PhDPhD Alina Vereshchaka",
+    "name_raw": "Alina Vereshchaka,PhDPhD, University at Buffalo",
+    "title": "",
+    "email": "avereshc@buffalo.edu",
+    "department": "University at Buffalo",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/vereshchaka-alina.detail.html",
+    "research_interests": [
+      "Research TopicsOptimal control in complex systems, including social behavior modeling, deep reinforcement learning, multi-agent settings, deep learning, adversarial machine learning, transportation and large-scale social system dynamics"
+    ],
+    "courses_taught": [
+      "CSE 368—Introduction to Artificial Intelligence (Fall 2023, Fall 2022, Summer 2022)",
+      "CSE 446—Reinforcement Learning (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 474—Introduction to Machine Learning (Fall 2026, Spring 2023)",
+      "CSE 546—Reinforcement Learning (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Spring 2023, Fall 2022, Spring 2022, Fall 2021)",
+      "CSE 574—Introduction to Machine Learning (Fall 2025, Fall 2024, Fall 2023, Spring 2023, Spring 2022)",
+      "CSE 616—Multiagent Systems (Fall 2024, Fall 2022)",
+      "CSE 676—Deep Learning (Spring 2026, Summer 2025, Spring 2025, Summer 2024, Spring 2024, Summer 2023)",
+      "CSE 705—Seminars (Summer 2023, Summer 2022)",
+      "EAS 595—Special Topics (Fall 2021)"
+    ],
+    "office": "Contact Information350 Davis HallBuffalo NY, 14260Phone: (716) 645-1586avereshc@buffalo.eduRelated LinksDr. Vereshchaka's WebsiteDr. Vereshchaka's dblp Computer Science Bibliography",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://dblp.org/pid/234/3045.html",
+      "https://cse.buffalo.edu/~avereshc/"
+    ]
+  },
+  {
+    "name": "PhDPhD Chen Wang",
+    "name_raw": "Chen Wang,PhDPhD, Nanyang Technological University",
+    "title": "",
+    "email": "cwx@buffalo.edu",
+    "department": "Nanyang Technological University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/wang-chen.detail.html",
+    "research_interests": [
+      "Research TopicsSpatial AI and Robotics"
+    ],
+    "courses_taught": [
+      "CSE 473—Introduction to Computer Vision and Image Processing (Fall 2026, Spring 2026, Fall 2025, Fall 2024, Spring 2024, Spring 2023)",
+      "CSE 573—Introduction to Computer Vision and Image Processing (Fall 2026, Spring 2026, Fall 2025, Fall 2024, Spring 2024, Spring 2023)",
+      "CSE 702—Seminars (Fall 2022)",
+      "CSE 711—Seminars (Spring 2025, Fall 2023)"
+    ],
+    "office": "Contact Information304 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-0566cwx@buffalo.eduRelated LinksDr. Wang's WebsiteGoogle Scholar ProfileSpatial AI and Robotics Lab (SAIR Lab)",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://chenwang.site",
+      "https://sairlab.org"
+    ]
+  },
+  {
+    "name": "PhDPhD Yaxiong Xie",
+    "name_raw": "Yaxiong Xie,PhDPhD, Nanyang Technological University",
+    "title": "",
+    "email": "yaxiongx@buffalo.edu",
+    "department": "Nanyang Technological University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/xie-yaxiong.detail.html",
+    "research_interests": [
+      "Research TopicsNext-generation networks",
+      "mobile computing",
+      "edge computing",
+      "artificial intelligence of things"
+    ],
+    "courses_taught": [
+      "CSE 489—Modern Networking Concepts (Fall 2026, Spring 2026, Spring 2025, Spring 2024)",
+      "CSE 589—Modern Network Concepts (Fall 2026, Spring 2026, Spring 2025, Spring 2024)",
+      "CSE 610—Special Topics (Fall 2023, Spring 2023)",
+      "CSE 710—Seminars (Fall 2022)"
+    ],
+    "office": "Contact Information321 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-0216yaxiongx@buffalo.eduRelated LinksDr. Xie's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://xieyaxiongfly.github.io"
+    ]
+  },
+  {
+    "name": "PhDPhD Wenyao Xu",
+    "name_raw": "Wenyao Xu,PhDPhD, University of California, Los Angeles",
+    "title": "",
+    "email": "wenyaoxu@buffalo.edu",
+    "department": "Los Angeles",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/xu-wenyao.detail.html",
+    "research_interests": [
+      "Research TopicsEmbedded and cyber-physical systems",
+      "body sensor networks",
+      "biomedical signal analytics",
+      "telemedicine",
+      "human-computer interaction"
+    ],
+    "courses_taught": [
+      "CSE 341—Computer Organization (Spring 2022)",
+      "CSE 410—Special Topics (Fall 2023, Fall 2022)",
+      "CSE 490—Computer Architecture (Summer 2023)",
+      "CSE 590—Computer Architecture (Summer 2023)",
+      "CSE 702—Seminars (Fall 2024)",
+      "CSE 709—Seminars (Fall 2023, Fall 2022)",
+      "CSE 712—Seminars (Spring 2026)",
+      "CSE 715—Seminars (Spring 2022)"
+    ],
+    "office": "Contact Information330 Davis HallBuffalo NY, 14260Phone: (716) 645-4748wenyaoxu@buffalo.eduRelated LinksDr. Xu's WebsiteGoogle Scholar ProfileEmbedded Sensing and Computing (ESC) Lab",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~wenyaoxu/",
+      "https://cse.buffalo.edu/~wenyaoxu/esc.html"
+    ]
+  },
+  {
+    "name": "PhDPhD Qianchuan Ye",
+    "name_raw": "Qianchuan Ye,PhDPhD, Purdue University",
+    "title": "",
+    "email": "qcye@buffalo.edu",
+    "department": "Purdue University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ye-qianchuan.detail.html",
+    "research_interests": [
+      "Research TopicsInteractive proof assistants",
+      "type theory and programming languages",
+      "program verification and synthesis",
+      "language-based security"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2024)",
+      "CSE 305—Introduction to Programming Languages (Fall 2025, Spring 2025)",
+      "CSE 505—Fundamentals of Programming Languages (Fall 2026, Spring 2026)",
+      "CSE 750—Area Seminar (Spring 2026)"
+    ],
+    "office": "Contact Information214B Capen HallBuffalo NY, 14260qcye@buffalo.eduRelated LinksCurriculum VitaeProf. Ye's websiteProf. Ye's Google Scholar page",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://ccyip.xyz/"
+    ]
+  },
+  {
+    "name": "PhDPhD Junsong Yuan",
+    "name_raw": "Junsong Yuan,PhDPhD, Northwestern University",
+    "title": "",
+    "email": "jsyuan@buffalo.edu",
+    "department": "Northwestern University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/yuan-junsong.detail.html",
+    "research_interests": [
+      "Research TopicsComputer vision",
+      "pattern recognition",
+      "video analytics",
+      "large-scale visual search and mining"
+    ],
+    "courses_taught": [
+      "CSE 473—Introduction to Computer Vision and Image Processing (Fall 2026, Spring 2025, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 573—Introduction to Computer Vision and Image Processing (Fall 2026, Fall 2025, Spring 2025, Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 610—Special Topics (Spring 2022)",
+      "CSE 703—Seminars (Spring 2026)",
+      "CSE 710—Seminars (Spring 2022)"
+    ],
+    "office": "Contact Information338H Davis HallBuffalo NY, 14260Phone: (716) 645-0562jsyuan@buffalo.eduRelated LinksCurriculum VitaeDr. Yuan's WebsiteGoogle Scholar ProfileVisual Computing Lab",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://www.iapr.org/index.php",
+      "https://cse.buffalo.edu/~jsyuan/",
+      "https://cse.buffalo.edu/~jsyuan/team.html"
+    ]
+  },
+  {
+    "name": "PhDPhD Zhuoyue Zhao",
+    "name_raw": "Zhuoyue Zhao,PhDPhD, University of Utah",
+    "title": "",
+    "email": "zzhao35@buffalo.edu",
+    "department": "University of Utah",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/zhao-zhuoyue.detail.html",
+    "research_interests": [
+      "Research TopicsDatabase systems",
+      "security"
+    ],
+    "courses_taught": [
+      "CSE 199—UB Seminar (Fall 2025)",
+      "CSE 302—Intro to Experiential Learning/Research (Fall 2026, Fall 2025)",
+      "CSE 303—Intermediate Experiential Learning/Research (Fall 2026, Fall 2025)",
+      "CSE 350—Advanced Data Structures and Indexes (Spring 2026)",
+      "CSE 402—Experiential Learning/Research Capstone (Fall 2026, Fall 2025)",
+      "CSE 462—Database Systems (Fall 2024, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 562—Database Systems (Fall 2024, Spring 2024, Spring 2023, Spring 2022)",
+      "CSE 662—Languages and Runtimes for Big Data (Fall 2024, Fall 2023)",
+      "CSE 707—Seminars (Fall 2022, Fall 2021)"
+    ],
+    "office": "Contact Information338I Davis HallBuffalo NY, 14260Phone: (716) 645-4735zzhao35@buffalo.eduRelated LinksDr. Zhao's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://cse.buffalo.edu/~zzhao35"
+    ]
+  },
+  {
+    "name": "PhDPhD Lukasz (Luke) Ziarek",
+    "name_raw": "Lukasz (Luke) Ziarek,PhDPhD, Purdue University",
+    "title": "",
+    "email": "lziarek@buffalo.edu",
+    "department": "Purdue University",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ziarek-lukasz-luke.detail.html",
+    "research_interests": [
+      "Research TopicsConcurrency/parallelism",
+      "real-time Java",
+      "session types for distributed systems",
+      "visual debugging"
+    ],
+    "courses_taught": [
+      "CSE 250—Data Structures (Summer 2021)",
+      "CSE 305—Introduction to Programming Languages (Fall 2024, Summer 2024, Spring 2024, Summer 2023, Summer 2022, Spring 2022, Summer 2021)",
+      "CSE 605—Advanced Concepts in Programming Languages (Fall 2023, Fall 2022, Fall 2021)",
+      "CSE 711—Seminars (Spring 2023, Summer 2022)"
+    ],
+    "office": "Contact Information338E Davis HallBuffalo NY, 14260Phone: (716) 645-1596lziarek@buffalo.eduRelated LinksCurriculum VitaeDr. Ziarek's WebsiteGoogle Scholar Profile",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1749539&HistoricalAwards=false",
+      "https://cse.buffalo.edu/~lziarek/PDFs/resume/ziarek-CV.pdf",
+      "https://cse.buffalo.edu/~lziarek"
+    ]
+  },
+  {
+    "name": "PhDPhD Jaroslaw (Jaric) Zola",
+    "name_raw": "Jaroslaw (Jaric) Zola,PhDPhD, Grenoble Institute of Technology, France",
+    "title": "",
+    "email": "jzola@buffalo.edu",
+    "department": "France",
+    "has_phd": true,
+    "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/zola-jaroslaw-jaric.detail.html",
+    "research_interests": [
+      "Research TopicsScalable computing",
+      "high performance and parallel computing",
+      "computational biology",
+      "data-driven scientific computing"
+    ],
+    "courses_taught": [
+      "BMI 503—Biomedical Informatics (Fall 2021)",
+      "BMI 510—BMI Journal Club, Seminars and Research Practicum (Fall 2021)",
+      "BMI 577—Processing of Strings and Sequences (Spring 2022)",
+      "BMI 610—Research (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022, Fall 2021)",
+      "BMI 710—Mentored Research Rotation (Fall 2021)",
+      "CSE 115—Introduction to Computer Science I (Spring 2024)",
+      "CSE 199—UB Seminar (Fall 2025)",
+      "CSE 312—Introduction to Web Applications (Spring 2024)",
+      "CSE 470—Introduction to Parallel and Distributed Processing (Fall 2024, Fall 2023, Fall 2021)",
+      "CSE 477—Processing of Strings and Sequences (Spring 2026, Spring 2024)",
+      "CSE 570—Introduction to Parallel and Distributed Processing (Fall 2024, Fall 2023, Fall 2021)",
+      "CSE 577—Processing of Strings and Sequences (Spring 2022)",
+      "CSE 603—Parallel and Distributed Processing (Spring 2024, Spring 2022)"
+    ],
+    "office": "Contact Information209 Capen HallBuffalo NY, 14260Phone: (716) 645-3187jzola@buffalo.eduRelated LinksCurriculum VitaeDr. Zola's WebsiteGoogle Scholar ProfileScalable Computing Research (SCoRe) Group",
+    "phone": "",
+    "bio": "",
+    "websites": [
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1845840",
+      "https://www.cse.buffalo.edu/~jzola/"
+    ]
+  }
+]

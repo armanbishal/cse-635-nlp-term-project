@@ -1,0 +1,560 @@
+{
+  "total": 14,
+  "pages": [
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/courses.html",
+      "title": "Courses",
+      "text": "The UB Undergraduate Academic Schedule lists our undergraduate Fall, Spring, and Summer course offerings.\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [],
+      "source_type": "course_page",
+      "char_count": 424
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/courses/special-topics.html",
+      "title": "Special Topics",
+      "text": "Special Topics courses cover some of our most innovative and promising research directions. They are often prototypes of new courses that we are developing.\nSpecial Topics courses offer variable course content, so each semester's offerings are unique.\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [],
+      "source_type": "course_page",
+      "char_count": 570
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/courses.html",
+      "title": "Courses",
+      "text": "The UB Graduate Academic Schedule lists our graduate Fall, Spring, and Summer course offerings.\nDirector of Graduate Admissions\nDr. Junsong Yuan\n338H Davis Hall\nCo-Director of Graduate Studies\nDr. Varun Chandola\n113M Davis Hall\nCo-Director of Graduate Studies\nDr. Oliver Kennedy\n211 Capen Hall\nCo-Director of Graduate Studies\nDr. Matthew Knepley\n211A Capen Hall\nGraduate Academic Coordinator\nErin Huff\n338Q Davis Hall\nGraduate Academic Coordinator\nAnn Mangan\n338Q Davis Hall\nGraduate Academic Coordinator\nRain Williams\n338S Davis Hall\nProspective Student Questions\neasgrad-enroll@buffalo.edu\nCurrent Student Questions\ncsegradcoord@buffalo.edu",
+      "tables": [],
+      "course_items": [],
+      "source_type": "course_page",
+      "char_count": 642
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/courses/course-descriptions.html",
+      "title": "Course Descriptions",
+      "text": "Incoming MS students for the Fall 2021 semester are encouraged to select four courses from the options listed below to register for in their first semester. These include core courses in each of the focus areas (Software, Hardware, Artificial Intelligence, and Theory/Algorithms) as well as electives.\nThe CSE faculty have provided introductory videos for these courses, which provide information on what you can expect to learn in each course and what knowledge and skills you should come to the class already knowing.\nThese are the courses we recommend incoming MS students choose from for the Fall 2021 semester. To view the course syllabus, click the Course Code.\n| Course Code | Course Title | Course Instructor |\n| Software Core Requirement | ||\n| CSE 521 | Introduction to Operating Systems | Farshad Ghanei |\n| CSE 535 | Information Retrieval | Rohini Srihari |\n| CSE 570 | Introduction to Parallel and Distributed Processing | Jaric Zola |\n| Artificial Intelligence (AI) Core Requirement | ||\n| CSE 546 | Reinforcement Learning | Alina Vereshchaka |\n| CSE 555 | Introduction to Pattern Recognition | Sreyasee Das Bhattacharjee |\n| CSE 568 | Robotics Algorithms | Karthik Dantu |\n| CSE 573 | Introduction to Computer Vision and Image Processing | Junsong Yuan |\n| Introduction to Machine Learning | Mingchen Gao (A) Sargur Srihari (B) | |\n| Theory Core Requirement | ||\n| CSE 529 | Algorithms for Modern Computing Systems | Russ Miller |\n| CSE 531 | Analysis of Algorithms | Roger He |\n| CSE 596 | Theory of Computation | Kenneth Regan |\n| Hardware Core Requirement | ||\n| CSE 586 | Large-Scale Distributed Systems | Bina Ramamurthy |\n| CSE 589 | Modern Networking Concepts | Hongxin Hu |\n| CSE 593 | Introduction to VLSI Electronics | Ramalingam Sridhar |\n| Electives (choose one) | ||\n| CSE 510 | Special Topics: Software Testing | Weihang Wang |\n| CSE 510 | Special Topics: Software Security | Ziming Zhao |\n| CSE 701 | Seminar: Deep Learning Methods in Biometrics | Nalini Ratha |\n| CSE 702 | Seminar: Programming Massively Parallel Systems | Russ Miller |\n| CSE 704 | Seminar: Natural Language Processing (NLP) for Social Good | Rohini Srihari |\n| CSE 705 | Seminar: Deep Generative Models | Wen Dong |\n| CSE 706 | Seminar: Selected Topics in Deep Learning | Changyou Chen |\n| CSE 708 | Seminar: Security and Privacy in the Internet of Things (IoT) | Marina Blanton |\n| CSE 740 | Seminar: Connected and Autonomous Vehicles | Chunming Qiao |",
+      "tables": [
+        [
+          [
+            "Course Code",
+            "Course Title",
+            "Course Instructor"
+          ],
+          [
+            "Software Core Requirement",
+            "",
+            ""
+          ],
+          [
+            "CSE 521",
+            "Introduction to Operating Systems",
+            "Farshad Ghanei"
+          ],
+          [
+            "CSE 535",
+            "Information Retrieval",
+            "Rohini Srihari"
+          ],
+          [
+            "CSE 570",
+            "Introduction to Parallel and Distributed Processing",
+            "Jaric Zola"
+          ],
+          [
+            "Artificial Intelligence (AI) Core Requirement",
+            "",
+            ""
+          ],
+          [
+            "CSE 546",
+            "Reinforcement Learning",
+            "Alina Vereshchaka"
+          ],
+          [
+            "CSE 555",
+            "Introduction to Pattern Recognition",
+            "Sreyasee Das Bhattacharjee"
+          ],
+          [
+            "CSE 568",
+            "Robotics Algorithms",
+            "Karthik Dantu"
+          ],
+          [
+            "CSE 573",
+            "Introduction to Computer Vision and Image Processing",
+            "Junsong Yuan"
+          ],
+          [
+            "CSE 574(A)CSE 574(B)",
+            "Introduction to Machine Learning",
+            "Mingchen Gao (A)Sargur Srihari (B)"
+          ],
+          [
+            "Theory Core Requirement",
+            "",
+            ""
+          ],
+          [
+            "CSE 529",
+            "Algorithms for Modern Computing Systems",
+            "Russ Miller"
+          ],
+          [
+            "CSE 531",
+            "Analysis of Algorithms",
+            "Roger He"
+          ],
+          [
+            "CSE 596",
+            "Theory of Computation",
+            "Kenneth Regan"
+          ],
+          [
+            "Hardware Core Requirement",
+            "",
+            ""
+          ],
+          [
+            "CSE 586",
+            "Large-Scale Distributed Systems",
+            "Bina Ramamurthy"
+          ],
+          [
+            "CSE 589",
+            "Modern Networking Concepts",
+            "Hongxin Hu"
+          ],
+          [
+            "CSE 593",
+            "Introduction to VLSI Electronics",
+            "Ramalingam Sridhar"
+          ],
+          [
+            "Electives (choose one)",
+            "",
+            ""
+          ],
+          [
+            "CSE 510",
+            "Special Topics: Software Testing",
+            "Weihang Wang"
+          ],
+          [
+            "CSE 510",
+            "Special Topics: Software Security",
+            "Ziming Zhao"
+          ],
+          [
+            "CSE 701",
+            "Seminar: Deep Learning Methods in Biometrics",
+            "Nalini Ratha"
+          ],
+          [
+            "CSE 702",
+            "Seminar: Programming Massively Parallel Systems",
+            "Russ Miller"
+          ],
+          [
+            "CSE 704",
+            "Seminar: Natural Language Processing (NLP) for Social Good",
+            "Rohini Srihari"
+          ],
+          [
+            "CSE 705",
+            "Seminar: Deep Generative Models",
+            "Wen Dong"
+          ],
+          [
+            "CSE 706",
+            "Seminar: Selected Topics in Deep Learning",
+            "Changyou Chen"
+          ],
+          [
+            "CSE 708",
+            "Seminar: Security and Privacy in the Internet of Things (IoT)",
+            "Marina Blanton"
+          ],
+          [
+            "CSE 740",
+            "Seminar: Connected and Autonomous Vehicles",
+            "Chunming Qiao"
+          ]
+        ]
+      ],
+      "course_items": [],
+      "source_type": "course_page",
+      "char_count": 2453
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/courses/special-topics.html",
+      "title": "Special Topics",
+      "text": "Special Topics courses cover some of our most innovative and promising research directions. They are often prototypes of new courses that we are developing.\nSpecial Topics courses offer variable course content, so each semester's offerings are unique.\nDirector of Graduate Admissions\nDr. Junsong Yuan\n338H Davis Hall\nCo-Director of Graduate Studies\nDr. Varun Chandola\n113M Davis Hall\nCo-Director of Graduate Studies\nDr. Oliver Kennedy\n211 Capen Hall\nCo-Director of Graduate Studies\nDr. Matthew Knepley\n211A Capen Hall\nGraduate Academic Coordinator\nErin Huff\n338Q Davis Hall\nGraduate Academic Coordinator\nAnn Mangan\n338Q Davis Hall\nGraduate Academic Coordinator\nRain Williams\n338S Davis Hall\nProspective Student Questions\neasgrad-enroll@buffalo.edu\nCurrent Student Questions\ncsegradcoord@buffalo.edu",
+      "tables": [],
+      "course_items": [],
+      "source_type": "course_page",
+      "char_count": 798
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/courses/course-work.html",
+      "title": "Course Work",
+      "text": "Course grading and independent study enrollment advice for graduate students.\nIn accordance with university policy, letter grades and quality points for those graduate courses that award letter grades are:\n| Letter Grade | Quality Points |\n| A | 4.00 |\n| A- | 3.67 |\n| B+ | 3.33 |\n| B | 3.00 |\n| B- | 2.67 |\n| C+ | 2.33 |\n| C | 2.00 |\n| D | 1.00 |\n| F | 0.00 |\nNote that there are no C-, D+, or D- grades.\nAll graduate seminars in the Department are normally graded Satisfactory/Unsatisfactory (S/U).\nA student desiring S/U grading in a course that normally uses letter grades must satisfy the requirements below and submit a written request to the instructor by the end of the fourth week of classes. The instructor's decision is final and will be transmitted to the student in writing. The S grade will be awarded only if the student's letter grade would have been equivalent to C or better. The Graduate School limits the number of S/U credits to no more than 25% of the required course credits in a student's graduate program (not including courses taken as research, thesis, or dissertation guidance).\nYou may request S/U grading in a course that normally has letter grading if and only if\nA grade of Incomplete (I) will be given only in exceptional cases and will be decided case by case.\nOnce an I grade is incurred by a student, it must be removed after no more than two additional semesters plus the intervening summer, e.g., according to the following schedule:\nFall - December 31 of the next calendar year\nSpring - May 31 of the next calendar year\nSummer - August 31 of the next calendar year\nIf the I grade is not removed by the specified date, the University will change the I to a grade of U (Unsatisfactory) or F (Fail).\nIf the actual date for removing an I is approaching and you have not yet completed the outstanding work, you may petition the Graduate School for relief. The petition must be endorsed by the course instructor and the Chair of the Department. The Graduate School will decide whether the circumstances (e.g., poor health) warrant an extension.\nNote that you cannot graduate with an I grade, whether or not the course in which you received the I is being used for your degree (i.e., whether or not it appears on your Application to Candidacy)!\nYou may also receive credit for independent study with a faculty member (CSE 700). After discussing the work to be performed with the faculty instructor, use the SEAS Force Registration Portal to submit a request to register under the specific faculty members section before the semester add/drop deadline.\nDirector of Graduate Admissions\nDr. Junsong Yuan\n338H Davis Hall\nCo-Director of Graduate Studies\nDr. Varun Chandola\n113M Davis Hall\nCo-Director of Graduate Studies\nDr. Oliver Kennedy\n211 Capen Hall\nCo-Director of Graduate Studies\nDr. Matthew Knepley\n211A Capen Hall\nGraduate Academic Coordinator\nErin Huff\n338Q Davis Hall\nGraduate Academic Coordinator\nAnn Mangan\n338Q Davis Hall\nGraduate Academic Coordinator\nRain Williams\n338S Davis Hall\nProspective Student Questions\neasgrad-enroll@buffalo.edu\nCurrent Student Questions\ncsegradcoord@buffalo.edu",
+      "tables": [
+        [
+          [
+            "Letter Grade",
+            "Quality Points"
+          ],
+          [
+            "A",
+            "4.00"
+          ],
+          [
+            "A-",
+            "3.67"
+          ],
+          [
+            "B+",
+            "3.33"
+          ],
+          [
+            "B",
+            "3.00"
+          ],
+          [
+            "B-",
+            "2.67"
+          ],
+          [
+            "C+",
+            "2.33"
+          ],
+          [
+            "C",
+            "2.00"
+          ],
+          [
+            "D",
+            "1.00"
+          ],
+          [
+            "F",
+            "0.00"
+          ]
+        ]
+      ],
+      "course_items": [
+        "you are an MS candidate who has completed 30 credits of graduate study, or",
+        "you are a PhD candidate who has completed 30 credits of graduate study and completed the core course requirements in the PhD Qualifying Process"
+      ],
+      "source_type": "course_page",
+      "char_count": 3130
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/degrees-and-programs/bs-in-computer-science.html",
+      "title": "BS in Computer Science",
+      "text": "Computer Science is the systematic study of algorithmic methods for representing and transforming information, including their theory, design, implementation, application, and efficiency.\nThe discipline emerged in the 1950s from the development of computability theory and the invention of the stored-program electronic computer. The roots of computer science extend deeply into mathematics and engineering. Mathematics imparts analysis to the field; engineering imparts design.\nComputer and information technologies are critical to the nation’s technological infrastructure and competitive advantage in today’s knowledge-based global economy. These technologies have enabled discoveries and inventions in diverse fields of study, and have transformed society and our daily lives in dramatic ways.\nComputer Science (CS) is a systematic study of the concepts, foundations and applications of software, hardware, and intelligent systems. Typical subjects include: programming languages, data structure, algorithms, computer organization, operating systems and machine learning.\nComputer scientists are engaged in understanding the algorithmic complexity of problems and the limits of computability, automating human intelligence, providing ubiquitous access to information, or designing secure and effective software, computer, and communication systems. Computer scientists work in every sector of industry, government, and society in general.\nBoth the BS and BA in Computer Science prepare students well for graduate work or for professional positions in computing and information technology fields. The primary difference is that the BS program provides a more concentrated approach to computer science (depth), while the BA program encourages students to combine computer science with studies in another field (breadth).\nThe first two years build a strong foundation in object-oriented programming, data structures, and digital systems. During the first two years, CS majors also develop the necessary foundations in calculus, probability/statistics, and discrete mathematics. The student also takes a two-semester sequence in any science discipline during this period.\nThe junior year is devoted to the study of algorithms, programming languages, computer organization, and theory of computing. These courses continue to provide important core concepts necessary for more advanced study of both hardware and software systems.\nThe first three years prepare students to take a pair of required courses in the senior year: software engineering and operating systems. The final year is devoted to elective courses in topics such as software systems, networking, and artificial intelligence.\nOther important topics in Computer Science include Computer Graphics, Databases, Networks and Protocols, Numerical Methods, Operating Systems, Parallel Computing, Simulation and Modeling, and Software Engineering.\nThese industry and government employers represent a sample of where our undergraduate CS program graduates work:\nAlcatel, Apple, Bellcore, Brookhaven National Laboratory, Cisco, Conexant, General Electric (GE), Hewlett-Packard (HP), IBM Almaden Research Center, IBM's T. J. Watson Research Center, Kodak Research Labs, Lucent Technologies, Microsoft, Motorola-Lexicus Division, NASA-Ames, National Institutes of Health (NIH), Oracle, Panasonic, Qualcomm, Ricoh California Research Center, Samsung, Viewlogic Systems\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [
+        "Starting salary for undergraduate degree holders: $69,000 - $100,920",
+        "According to the U.S. Bureau of Labor Statistics, employment for computer scientists is projected to increase 20 percent through 2034, much faster than the average for most occupations. Our graduates are aggressively recruited by top companies nationwide.",
+        "CS graduates often receive scholarships to pursue masters and doctoral studies at prestigious institutions.",
+        "Analyze problems in hardware, software, and systems;",
+        "Design, test, and evaluate network and communications systems;",
+        "Meet an organization’s system software and infrastructure needs;",
+        "Work as researchers, or inventors, innovating to solve complex problems, and create or apply new technology. CS research may be multidisciplinary, such as developing and advancing uses of virtual reality, extending human-computer interaction, or designing robots;",
+        "Administrate database management systems software."
+      ],
+      "source_type": "course_page",
+      "char_count": 3738
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/degrees-and-programs/bs-in-computer-engineering.html",
+      "title": "BS in Computer Engineering",
+      "text": "Computer Engineering is the design and prototyping of computing devices and systems. While sharing much history and many areas of interest with Computer Science, Computer Engineering concentrates its effort on the ways in which computing ideas are mapped into working physical systems.\nEmerging equally from the disciplines of Computer Science and Electrical Engineering, Computer Engineering rests on the intellectual foundations of these disciplines, the basic physical sciences and mathematics.\nComputer and information technologies are critical to the nation’s technological infrastructure and competitive advantage in the knowledge-based global economy of the 21st century. These technologies have enabled discoveries and inventions in diverse fields of study, and have transformed society and our daily lives in dramatic ways.\nComputer engineers are engaged in designing a wide range of devices, systems, software, and services. They design the control systems for automated production lines in industry, create software for digital telephone switching systems, and develop the installation of a local area network (LAN). Thus, computer engineers work in every sector of industry, government, and society in general.\nThe first two years build a strong foundation in object-oriented programming, data structures, and digital systems. During this period, students also develop the necessary foundations in calculus, differential equations, discrete mathematics, and linear algebra. Basic science (physics and chemistry) and electronic circuits are included.\nThe junior year covers the study of applied probability, computer organization, embedded and real-time operating systems, and microprocessors. Circuits, signals and electronics are also studied during the junior year. These courses provide core concepts necessary for more advanced study of both hardware and software systems.\nThe required courses of the first three years serve as preparation for a pair of important courses in the senior year: software engineering and hardware/software integrated systems design. This year is also devoted to the study of elective courses on a variety of topics in hardware and software systems such as computer architecture, networks, database, and VLSI systems.\nOther important topics in Computer Engineering include Display Engineering, Image and Speech Processing, Pattern Recognition, Robotics, Sensors and Computer Perception.\nThese industry and government employers represent a sample of where our undergraduate CEN program graduates work:\nAlcatel, Apple, Bellcore, Brookhaven National Laboratory, Cisco, Conexant, General Electric (GE), Hewlett-Packard (HP), IBM Almaden Research Center, IBM's T. J. Watson Research Center, Kodak Research Labs, Lucent Technologies, Microsoft, Motorola-Lexicus Division, NASA-Ames, National Institutes of Health (NIH), Oracle, Panasonic, Qualcomm, Ricoh California Research Center, Samsung, Viewlogic Systems\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [
+        "Starting salary for undergraduate degree holders: $69,000 - $100,920",
+        "According to the US Bureau of Labor Statistics, employment for computer systems and network engineers is projected to increase by 12 percent through 2034. Our graduates are aggressively recruited by top companies nationwide.",
+        "Graduates from the CSE department also go on to pursue graduate studies and often receive scholarships for Masters and doctoral studies at prestigious institutions.",
+        "Analyze users’ needs, and then design, test, develop, and maintain software or specialized utility programs to meet those needs;",
+        "Design, develop, test, and evaluate hardware and systems that make computers work, including computer games, business applications, operating systems and network distribution, and compilers, which convert programs to machine language for execution on a computer;",
+        "Use different programming languages, including C, C++, Java, Python, and Scala;",
+        "Work as part of a team that designs new hardware, software, and systems."
+      ],
+      "source_type": "course_page",
+      "char_count": 3266
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/degrees-and-programs/ba-in-computer-science.html",
+      "title": "BA in Computer Science",
+      "text": "Computer Science is the systematic study of algorithmic methods for representing and transforming information, including their theory, design, implementation, application, and efficiency.\nThe discipline emerged in the 1950s from the development of computability theory and the invention of the stored-program electronic computer. The roots of computer science extend deeply into mathematics and engineering. Mathematics imparts analysis to the field; engineering imparts design.\nComputer and information technologies are critical to the nation’s technological infrastructure and competitive advantage in today’s knowledge-based global economy. These technologies have enabled discoveries and inventions in diverse fields of study, and have transformed society and our daily lives in dramatic ways.\nComputer Science (CS) is a systematic study of the concepts, foundations and applications of software, hardware, and intelligent systems. Typical subjects include: programming languages, data structure, algorithms, computer organization, operating systems and machine learning.\nComputer scientists are engaged in understanding the algorithmic complexity of problems and the limits of computability, automating human intelligence, providing ubiquitous access to information, or designing secure and effective software, computer, and communication systems. Computer scientists work in every sector of industry, government, and society in general.\nBoth the BS and BA in Computer Science prepare students well for graduate work or for professional positions in computing and information technology fields. The primary difference is that the BS program provides a more concentrated approach to computer science (depth), while the BA program encourages students to combine computer science with studies in another field (breadth).\nThe first two years build a strong foundation in object-oriented programming, data structures, and digital systems. During the first two years, CS majors also develop the necessary foundations in calculus, probability/statistics, and discrete mathematics. The student also takes a two-semester sequence in any science discipline during this period.\nThe junior year is devoted to the study of algorithms, programming languages, computer organization, and theory of computing. These courses continue to provide important core concepts necessary for more advanced study of both hardware and software systems.\nThe first three years prepare students to take a pair of required courses in the senior year: software engineering and operating systems. The final year is devoted to elective courses in topics such as software systems, networking, and artificial intelligence.\nThese industry and government employers represent a sample of where our undergraduate CS program graduates work:\nAlcatel, Apple, Bellcore, Brookhaven National Laboratory, Cisco, Conexant, General Electric (GE), Hewlett-Packard (HP), IBM Almaden Research Center, IBM's T. J. Watson Research Center, Kodak Research Labs, Lucent Technologies, Microsoft, Motorola-Lexicus Division, NASA-Ames, National Institutes of Health (NIH), Oracle, Panasonic, Qualcomm, Ricoh California Research Center, Samsung, Viewlogic Systems\nOther important topics in Computer Science include Computer Graphics, Databases, Networks and Protocols, Numerical Methods, Operating Systems, Parallel Computing, Simulation and Modeling, and Software Engineering.\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [
+        "Starting salary for undergraduate degree holders: $69,000 - $100,920",
+        "According to the U.S. Bureau of Labor Statistics, employment for computer scientists is projected to increase 20 percent through 2034, much faster than the average for most occupations. Our graduates are aggressively recruited by top companies nationwide.",
+        "CS graduates often receive scholarships to pursue masters and doctoral studies at prestigious institutions.",
+        "Analyze problems in hardware, software, and systems;",
+        "Design, test, and evaluate network and communications systems;",
+        "Meet an organization’s system software and infrastructure needs;",
+        "Work as researchers, or inventors, innovating to solve complex problems, and create or apply new technology. CS research may be multidisciplinary, such as developing and advancing uses of virtual reality, extending human-computer interaction, or designing robots;",
+        "Administrate database management systems software."
+      ],
+      "source_type": "course_page",
+      "char_count": 3738
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/degrees-and-programs/bs-ms-in-computer-science-and-engineering.html",
+      "title": "BS/MS in Computer Science and Engineering",
+      "text": "The department offers a combined program leading to the simultaneous conferral of the Computer Science BS and the Computer Science and Engineering MS.\nComputer and information technologies are critical to the nation’s technological infrastructure and competitive advantage in today’s knowledge-based global economy. These technologies have enabled discoveries and inventions in diverse fields of study, and have transformed society and our daily lives in dramatic ways.\nComputer Science (CS) is a systematic study of the concepts, foundations and applications of software, hardware, and intelligent systems. Typical subjects include: programming languages, data structure, algorithms, computer organization, operating systems and machine learning.\nComputer scientists are engaged in understanding the algorithmic complexity of problems and the limits of computability, automating human intelligence, providing ubiquitous access to information, or designing secure and effective software, computer, and communication systems. Computer scientists work in every sector of industry, government, and society in general.\nThis program has several advantages over separately earning the BS in Computer Science and then the MS in Computer Science and Engineering degrees, including:\nStudents applying to the BS/MS Program in Computer Science and Engineering can complete the combined program in five years. For purposes of financial aid and tuition, students are considered graduate students in the beginning of their seventh semester of the program (the semester in which the student carries more graduate credits than undergraduate credits).\nThe first two years build a strong foundation in object-oriented programming, data structures, and digital systems. During the first two years, CS majors also develop the necessary foundations in calculus, probability/statistics, and discrete mathematics. The student also takes a two-semester sequence in any science discipline during this period.\nThe junior year is devoted to the study of algorithms, programming languages, computer organization, and theory of computing. These courses continue to provide important core concepts necessary for more advanced study of both hardware and software systems.\nThe first three years prepare students to take a pair of required courses in the senior year: software engineering and operating systems. The final year is devoted to elective courses in topics such as software systems, networking, and artificial intelligence.\nStudents may apply after completing at least 56 credit hours with a minimum GPA of 3.3 among all required CSE, MTH, and EAS courses.\nTransfer students must complete at least one semester at UB before applying to this program.\nWe recommend that you complete these courses before you apply:\nAnd one or both of:\n*Unless exempted by an SAT score, Advanced Placement credits, or transfer credits.\nTo apply to the Computer Science and Engineering BS/MS program:\nApplications, including letters of recommendation, must be received by the following deadlines: July 31 for Fall admission and December 31 for Spring admission.\nSubmit your dossier to the CSE Undergraduate Academic Advisor. Applications are reviewed by the Co-Directors of Undergraduate Studies and the Director of Graduate Studies. CSE will notify applicants via email of the determination.\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [
+        "Starting salary for undergraduate degree holders: $69,000 - $100,920",
+        "According to the U.S. Bureau of Labor Statistics, employment for computer scientists is projected to increase 20 percent through 2034, much faster than the average for most occupations. Our graduates are aggressively recruited by top companies nationwide.",
+        "CS graduates often receive scholarships to pursue masters and doctoral studies at prestigious institutions.",
+        "Analyze problems in hardware, software, and systems;",
+        "Design, test, and evaluate network and communications systems;",
+        "Meet an organization’s system software and infrastructure needs;",
+        "Work as researchers, or inventors, innovating to solve complex problems, and create or apply new technology. CS research may be multidisciplinary, such as developing and advancing uses of virtual reality, extending human-computer interaction, or designing robots;",
+        "Administrate database management systems software.",
+        "134 credit hours compared to 150 credit hours",
+        "opportunity to compete for graduate financial assistance before BS conferral",
+        "guaranteed admission to the Graduate School for students making satisfactory progress in the program",
+        "CSE 115: Introduction to Computer Science I",
+        "CSE 116: Introduction to Computer Science II",
+        "MTH 141: College Calculus I",
+        "MTH 142: College Calculus 2",
+        "CSE 191: Introduction to Discrete Structures",
+        "CSE 250: Data Structures",
+        "A calculus-based probability or statistics course",
+        "CSE 220: Systems Programming",
+        "CSE 241: Digital Systems",
+        "Students may apply to the BS/MS program the semester after completing CSE 250: Data Structures, but before enrolling in their third CSE course that does not fulfill a CSE BS/MS requirement.",
+        "After enrolling in their third or subsequent CSE course that does not fulfill a CSE BS/MS requirement, students are no longer eligible to apply for the combined BS/MS program.",
+        "Complete theComputer Science and Engineering BS/MS Program Application.",
+        "Attach two letters of recommendation from CSE faculty."
+      ],
+      "source_type": "course_page",
+      "char_count": 3668
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/degrees-and-programs/minor-in-computer-science.html",
+      "title": "Minor in Computer Science",
+      "text": "CSE offers a minor program in Computer Science for students in other majors who wish to complement their major studies with computer science coursework.\nComputer and information technologies are critical to the nation’s technological infrastructure and competitive advantage in today’s knowledge-based global economy. These technologies have enabled discoveries and inventions in diverse fields of study, and have transformed society and our daily lives in dramatic ways.\nComputer Science (CS) is a systematic study of the concepts, foundations and applications of software, hardware, and intelligent systems. Typical subjects include: programming languages, data structure, algorithms, computer organization, operating systems and machine learning.\nComputer scientists are engaged in understanding the algorithmic complexity of problems and the limits of computability, automating human intelligence, providing ubiquitous access to information, or designing secure and effective software, computer, and communication systems. Computer scientists work in every sector of industry, government, and society in general.\nLearn how to be admitted to the Minor in Computer Science program.\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [
+        "Starting salary for undergraduate degree holders: $69,000 - $100,920",
+        "According to the U.S. Bureau of Labor Statistics, employment for computer scientists is projected to increase 20 percent through 2034, much faster than the average for most occupations. Our graduates are aggressively recruited by top companies nationwide.",
+        "CS graduates often receive scholarships to pursue masters and doctoral studies at prestigious institutions.",
+        "Analyze problems in hardware, software, and systems;",
+        "Design, test, and evaluate network and communications systems;",
+        "Meet an organization’s system software and infrastructure needs;",
+        "Work as researchers, or inventors, innovating to solve complex problems, and create or apply new technology. CS research may be multidisciplinary, such as developing and advancing uses of virtual reality, extending human-computer interaction, or designing robots;",
+        "Administrate database management systems software."
+      ],
+      "source_type": "course_page",
+      "char_count": 1502
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/undergraduate/degrees-and-programs/minor-in-cybersecurity.html",
+      "title": "Minor in Cybersecurity",
+      "text": "In the wake of seemingly daily breaches and attacks faced by both the public and private sectors, there has never been greater global interest in cybersecurity.\nFrom securing healthcare and transportation systems to power grids and financial institutions, the public and private sectors need cybersecurity professionals more than ever.\nThe Minor in Cybersecurity is jointly offered by the School of Management and the School of Engineering and Applied Sciences. It provides students with depth of knowledge in methods and technologies related to cybersecurity fundamentals and applications, and the opportunity to apply these methods and technologies first hand.\nIn this program, you will:\nAdding this minor also gives you the opportunity to acquire knowledge in specific areas of cybersecurity, positioning you to be even more competitive for jobs in engineering and business fields.\nLearn how to be admitted to the Minor in Cybersecurity program.\nCo-Director of Undergraduate Studies\nDr. Matthew Hertz\n352 Davis Hall\nCo-Director of Undergraduate Studies\nDr. Jaroslaw (Jaric) Zola\n209 Capen Hall\nUndergraduate Academic Coordinator\nDeanna Abdellatif\n338O Davis Hall\nProspective Student Questions\ncse-uginfo@buffalo.edu\nCurrent Student Questions\ncse-uginfo@buffalo.edu",
+      "tables": [],
+      "course_items": [
+        "Median pay for Information Security Analysts was$103,590 per year in 2020.",
+        "According to the US Bureau of Labor Statistics, employment for information security analysts is projected toincrease 33 percent from 2020-2030(much faster than the average occupational growth rate).  The nation's leading companies aggressively recruit our graduates.",
+        "Cybersecurity minor graduates often receive scholarships to pursue masters and doctoral studies at prestigious institutions.",
+        "Learn how to evaluate cybersecurity risks and develop and implement solutions",
+        "Identify and apply the principles, methods and practices of cybersecurity in multiple domains, including operating systems, networks, and software",
+        "Effectively recognize and communicate potential ethical issues related to cybersecurity"
+      ],
+      "source_type": "course_page",
+      "char_count": 1267
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/degrees-and-programs/ms-in-computer-science-and-engineering.html",
+      "title": "MS in Computer Science and Engineering",
+      "text": "In our Computer Science and Engineering MS program, you'll immerse yourself in advanced topics and enhance your proficiency in cutting-edge technologies. Beyond expanding your knowledge, this program opens doors to coveted professional opportunities, paving the way for a rewarding career with increased earning potential.\nOur STEM-approved program will prepare you for not only today’s workforce but tomorrow’s as well.\nChoose from a range of specializations and tracks or build your own. This flexibility sets UB apart from other computer science and engineering programs by allowing students to deepen their expertise in high-demand areas across computing and technology and to tailor their degree to their interests and career goals.\nThe Graduate Handbooks below outline our degree requirements. Computer Science and Engineering MS degree requirements are defined by the handbook that was in force during your matriculation year.\nPlease see the Computer Science and Engineering BS/MS page for combined degree requirements.\n| Matriculation Date | Graduate Handbook |\n| Fall 2025 - Present | Graduate Handbook 2025 |\n| Fall 2024 - Spring 2025 | Graduate Handbook 2024 |\n| Fall 2023 - Spring 2024 | Graduate Handbook 2023 |\n| Fall 2022 - Spring 2023 | Graduate Handbook 2022 |\n| Fall 2021 - Spring 2022 | Graduate Handbook 2021 |\n| Fall 2020 - Spring 2021 | Graduate Handbook 2020 |\n| Fall 2019 - Spring 2020 | Graduate Handbook 2019 |\n| Fall 2018 - Spring 2019 | Graduate Handbook 2018 |\n| Fall 2016 - Spring 2018 | Graduate Handbook 2016 |\n| Fall 2015 - Spring 2016 | Graduate Handbook 2015 |\n| Fall 2014 - Spring 2015 | Graduate Handbook 2014 |\n| Fall 2013 - Spring 2014 | Graduate Handbook 2013 |\n| Fall 2012 - Spring 2013 | Graduate Handbook 2012 |\n| Fall 2011 - Spring 2012 | Graduate Handbook 2011 |\n| Fall 2010 - Spring 2011 | Graduate Handbook 2010 |\n| Fall 2008 - Spring 2010 | Graduate Handbook 2009 |\n| Fall 2007 - Spring 2008 | Graduate Handbook 2007 |\nTo learn more about admissions and the application materials required, visit CSE Graduate Admissions. If you have questions about your application, we encourage you to check out our Admissions FAQs, or you can contact us at easgrad-enroll@buffalo.edu.\nThis program has several advantages over separately earning the BS in Computer Science and then the MS in Computer Science and Engineering degrees, including:\nWhether or not they have completed all the MS course requirements, any CSE master's students who have completed the core PhD course requirements and made arrangements with a major professor may apply for admission to the PhD program. Students must apply before the end of their second year. Interested students should see our Graduate Academic Coordinator in 338V Davis Hall for the appropriate application forms.\nMS students who have not completed the core course (breadth) requirements specified in the PhD Qualifying Process by the end of their second year or have not made an arrangement with a major professor by the end of their second year will not be admitted to the PhD program.\nAny graduate student who wishes to be enrolled in a course and cannot do so via the HUB must complete a CSE Force Registration request online.\nDirector of Graduate Admissions\nDr. Junsong Yuan\n338H Davis Hall\nCo-Director of Graduate Studies\nDr. Varun Chandola\n113M Davis Hall\nCo-Director of Graduate Studies\nDr. Oliver Kennedy\n211 Capen Hall\nCo-Director of Graduate Studies\nDr. Matthew Knepley\n211A Capen Hall\nGraduate Academic Coordinator\nErin Huff\n338Q Davis Hall\nGraduate Academic Coordinator\nAnn Mangan\n338Q Davis Hall\nGraduate Academic Coordinator\nRain Williams\n338S Davis Hall\nProspective Student Questions\neasgrad-enroll@buffalo.edu\nCurrent Student Questions\ncsegradcoord@buffalo.edu",
+      "tables": [
+        [
+          [
+            "Matriculation Date",
+            "Graduate Handbook"
+          ],
+          [
+            "Fall 2025 - Present",
+            "Graduate Handbook 2025"
+          ],
+          [
+            "Fall 2024 - Spring 2025",
+            "Graduate Handbook 2024"
+          ],
+          [
+            "Fall 2023 - Spring 2024",
+            "Graduate Handbook 2023"
+          ],
+          [
+            "Fall 2022 - Spring 2023",
+            "Graduate Handbook 2022"
+          ],
+          [
+            "Fall 2021 - Spring 2022",
+            "Graduate Handbook 2021"
+          ],
+          [
+            "Fall 2020 - Spring 2021",
+            "Graduate Handbook 2020"
+          ],
+          [
+            "Fall 2019 - Spring 2020",
+            "Graduate Handbook 2019"
+          ],
+          [
+            "Fall 2018 - Spring 2019",
+            "Graduate Handbook 2018"
+          ],
+          [
+            "Fall 2016 - Spring 2018",
+            "Graduate Handbook 2016"
+          ],
+          [
+            "Fall 2015 - Spring 2016",
+            "Graduate Handbook 2015"
+          ],
+          [
+            "Fall 2014 - Spring 2015",
+            "Graduate Handbook 2014"
+          ],
+          [
+            "Fall 2013 - Spring 2014",
+            "Graduate Handbook 2013"
+          ],
+          [
+            "Fall 2012 - Spring 2013",
+            "Graduate Handbook 2012"
+          ],
+          [
+            "Fall 2011 - Spring 2012",
+            "Graduate Handbook 2011"
+          ],
+          [
+            "Fall 2010 - Spring 2011",
+            "Graduate Handbook 2010"
+          ],
+          [
+            "Fall 2008 - Spring 2010",
+            "Graduate Handbook 2009"
+          ],
+          [
+            "Fall 2007 - Spring 2008",
+            "Graduate Handbook 2007"
+          ]
+        ]
+      ],
+      "course_items": [
+        "AI and Machine Learning. Courses specific to deep learning, advanced machine learning, reinforcement learning, computer vision and image processing, and pattern recognition.",
+        "Computer Security and Privacy. Courses specific to network security, software security, and applied cryptography and computer security.",
+        "Computer Vision and Image Processing. Courses specific to computer vision, pattern recognition, biometrics image analysis, and computational vision.",
+        "Database Systems. Courses specific to data models and query languages, distributed systems, database systems, and programming languages.",
+        "Distributed Systems and Networks. Courses specific to distributed systems, modern network concepts, data-intensive computing, high-performance computing, and parallel algorithms.",
+        "Embodied AI. Courses specific to distributed systems, modern network concepts, data-intensive computing, high-performance computing, and parallel algorithms.",
+        "High Performance Computing. Courses specific to high-performance computing and algorithms and modern computing systems.",
+        "Information Retrieval. Courses specific to natural language processing and text mining, information retrieval, and processing of strings and sequences.",
+        "Programming Language Design. Courses specific to programming languages and programming language theory.",
+        "Pure and Applied Logic. Courses specific to programming language theory, database systems, and the theory of computation.",
+        "Software and Hardware Systems. Courses specific to distributed systems, database systems, and computer architecture.",
+        "Research Track. More selective and provides more in-depth learning than the course-based tracks. Students take a series of breadth and depth courses in a computer science research area such as AI, hardware and networked systems, software and information systems, or theory and algorithms. Students then have the option of completing the program with a project (software, a proof, an AI model, hardware, etc.) to be presented at CSE Demo Day, or by defending a thesis. This track is ideal for current UB undergraduate students.",
+        "Artificial Intelligence/Machine Learning Track(Spring 2026 and Prior Students Only).Courses specific to artificial intelligence and machine learning.",
+        "Software and Hardware Systems Track(Spring 2026 and Prior Students Only). Courses specific to software and hardware systems.",
+        "Streamlined curriculum of 134 credit hours compared to 150 credit hours.",
+        "Opportunity to compete for graduate financial assistance before BS conferral.",
+        "Guaranteed admission to the Graduate School for students making satisfactory progress in the program."
+      ],
+      "source_type": "course_page",
+      "char_count": 3755
+    },
+    {
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/degrees-and-programs/phd-in-computer-science-and-engineering.html",
+      "title": "PhD in Computer Science and Engineering",
+      "text": "The PhD in Computer Science and Engineering is your passport to a career in academia or industrial research. Our PhD graduates have earned tenure-track faculty positions, led major technology firms, created their own innovative technology startups, and become thought leaders in their fields.\nOne PhD alum (so far) has risen to the office of university president.\nThe PhD in Computer Science and Engineering degree provides an opportunity for students to pursue a program of research in a specialized area and to develop a dissertation that embodies the results of original research and gives evidence of high scholarship.\nYour degree requirements are defined in the CSE Graduate Handbook that was in force during your matriculation year.\n| Matriculation Date | Graduate Handbook |\n| Fall 2025 - Present | Graduate Handbook 2025 |\n| Fall 2024 - Spring 2025 | Graduate Handbook 2024 |\n| Fall 2023 - Spring 2024 | Graduate Handbook 2023 |\n| Fall 2022 - Spring 2023 | Graduate Handbook 2022 |\n| Fall 2021 - Spring 2022 | Graduate Handbook 2021 |\n| Fall 2020 - Spring 2021 | Graduate Handbook 2020 |\n| Fall 2019 - Spring 2020 | Graduate Handbook 2019 |\n| Fall 2018 - Spring 2019 | Graduate Handbook 2018 |\n| Fall 2016 - Spring 2018 | Graduate Handbook 2016 |\n| Fall 2015 - Spring 2016 | Graduate Handbook 2015 |\n| Fall 2014 - Spring 2015 | Graduate Handbook 2014 |\n| Fall 2013 - Spring 2014 | Graduate Handbook 2013 |\n| Fall 2012 - Spring 2013 | Graduate Handbook 2012 |\n| Fall 2011 - Spring 2012 | Graduate Handbook 2011 |\n| Fall 2010 - Spring 2011 | Graduate Handbook 2010 |\n| Fall 2008 - Spring 2010 | Graduate Handbook 2009 |\n| Fall 2007 - Spring 2008 | Graduate Handbook 2007 |\nCSE Force Registration Form. Any graduate student who wishes to be enrolled in a course and cannot do so via the HUB must complete the CSE Force Registration Form through the SEAS Force Registration Request portal.\nDirector of Graduate Admissions\nDr. Junsong Yuan\n338H Davis Hall\nCo-Director of Graduate Studies\nDr. Varun Chandola\n113M Davis Hall\nCo-Director of Graduate Studies\nDr. Oliver Kennedy\n211 Capen Hall\nCo-Director of Graduate Studies\nDr. Matthew Knepley\n211A Capen Hall\nGraduate Academic Coordinator\nErin Huff\n338Q Davis Hall\nGraduate Academic Coordinator\nAnn Mangan\n338Q Davis Hall\nGraduate Academic Coordinator\nRain Williams\n338S Davis Hall\nProspective Student Questions\neasgrad-enroll@buffalo.edu\nCurrent Student Questions\ncsegradcoord@buffalo.edu",
+      "tables": [
+        [
+          [
+            "Matriculation Date",
+            "Graduate Handbook"
+          ],
+          [
+            "Fall 2025 - Present",
+            "Graduate Handbook 2025"
+          ],
+          [
+            "Fall 2024 - Spring 2025",
+            "Graduate Handbook 2024"
+          ],
+          [
+            "Fall 2023 - Spring 2024",
+            "Graduate Handbook 2023"
+          ],
+          [
+            "Fall 2022 - Spring 2023",
+            "Graduate Handbook 2022"
+          ],
+          [
+            "Fall 2021 - Spring 2022",
+            "Graduate Handbook 2021"
+          ],
+          [
+            "Fall 2020 - Spring 2021",
+            "Graduate Handbook 2020"
+          ],
+          [
+            "Fall 2019 - Spring 2020",
+            "Graduate Handbook 2019"
+          ],
+          [
+            "Fall 2018 - Spring 2019",
+            "Graduate Handbook 2018"
+          ],
+          [
+            "Fall 2016 - Spring 2018",
+            "Graduate Handbook 2016"
+          ],
+          [
+            "Fall 2015 - Spring 2016",
+            "Graduate Handbook 2015"
+          ],
+          [
+            "Fall 2014 - Spring 2015",
+            "Graduate Handbook 2014"
+          ],
+          [
+            "Fall 2013 - Spring 2014",
+            "Graduate Handbook 2013"
+          ],
+          [
+            "Fall 2012 - Spring 2013",
+            "Graduate Handbook 2012"
+          ],
+          [
+            "Fall 2011 - Spring 2012",
+            "Graduate Handbook 2011"
+          ],
+          [
+            "Fall 2010 - Spring 2011",
+            "Graduate Handbook 2010"
+          ],
+          [
+            "Fall 2008 - Spring 2010",
+            "Graduate Handbook 2009"
+          ],
+          [
+            "Fall 2007 - Spring 2008",
+            "Graduate Handbook 2007"
+          ]
+        ]
+      ],
+      "course_items": [],
+      "source_type": "course_page",
+      "char_count": 2440
+    }
+  ]
+}

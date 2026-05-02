@@ -1,0 +1,3771 @@
+[
+  {
+    "id": "faculty_phdphd_adekunle_afolabi",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Adekunle Afolabi",
+      "title": "",
+      "email": "aafolabi@buffalo.edu",
+      "office": "Contact Information353 Davis HallBuffalo NY, 14260-2500aafolabi@buffalo.eduRelated LinksCurriculum VitaeProf. Afolabi's Google Scholar Page",
+      "department": "University of Eastern Finland",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/afolabi-adekunle.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsartificial_intelligence_health_informatics_recommender_systems_software_engineering_digital_storytelling",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsArtificial Intelligence, Health Informatics, recommender systems, software engineering, digital storytelling"
+    }
+  },
+  {
+    "id": "faculty_phdphd_nasrin_akhter",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Nasrin Akhter",
+      "title": "",
+      "email": "nasrinak@buffalo.edu",
+      "office": "Contact Information303 Davis HallBuffalo NY, 14260Phone: (716) 645-4740nasrinak@buffalo.eduRelated LinksDr. Akhter's WebsiteGoogle Scholar Profile",
+      "department": "George Mason University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/akhter-nasrin.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsmachine_learning",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsMachine learning"
+    }
+  },
+  {
+    "id": "research_area_computational_biology",
+    "type": "research_area",
+    "properties": {
+      "name": "computational biology"
+    }
+  },
+  {
+    "id": "course_cse_191",
+    "type": "course",
+    "properties": {
+      "code": "CSE 191",
+      "full_text": "CSE 191: Introduction to Discrete Structures"
+    }
+  },
+  {
+    "id": "course_cse_199",
+    "type": "course",
+    "properties": {
+      "code": "CSE 199",
+      "full_text": "CSE 199—UB Seminar (Fall 2025)"
+    }
+  },
+  {
+    "id": "course_cse_331",
+    "type": "course",
+    "properties": {
+      "code": "CSE 331",
+      "full_text": "CSE 331—Algorithms and Complexity (Spring 2026, Spring 2025)"
+    }
+  },
+  {
+    "id": "course_cse_435",
+    "type": "course",
+    "properties": {
+      "code": "CSE 435",
+      "full_text": "CSE 435—Information Retrieval (Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_469",
+    "type": "course",
+    "properties": {
+      "code": "CSE 469",
+      "full_text": "CSE 469—Introduction to Data Mining (Fall 2023, Fall 2022)"
+    }
+  },
+  {
+    "id": "course_cse_535",
+    "type": "course",
+    "properties": {
+      "code": "CSE 535",
+      "full_text": "CSE 535 Information Retrieval Rohini Srihari",
+      "name": "Information Retrieval"
+    }
+  },
+  {
+    "id": "faculty_phdphd_bakr_albahri",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Bakr Albahri",
+      "title": "",
+      "email": "bakeralb@buffalo.edu",
+      "office": "Contact Information347 Davis HallBuffalo NY, 14260bakeralb@buffalo.eduRelated LinksCurriculum Vitae",
+      "department": "University of Illinois at Chicago",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/albahri-bakr.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicscomputer_architecture_embedded_systems_digital_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsComputer architecture, Embedded systems, Digital systems"
+    }
+  },
+  {
+    "id": "research_area_microcontrollers",
+    "type": "research_area",
+    "properties": {
+      "name": "Microcontrollers"
+    }
+  },
+  {
+    "id": "research_area_vhdl_deep_learning_machine_learning",
+    "type": "research_area",
+    "properties": {
+      "name": "VHDL, Deep learning, Machine learning"
+    }
+  },
+  {
+    "id": "course_cse_321",
+    "type": "course",
+    "properties": {
+      "code": "CSE 321",
+      "full_text": "CSE 321—Real -Time and Embedded Operating Systems (Fall 2023)"
+    }
+  },
+  {
+    "id": "course_cse_341",
+    "type": "course",
+    "properties": {
+      "code": "CSE 341",
+      "full_text": "CSE 341—Computer Organization (Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_410",
+    "type": "course",
+    "properties": {
+      "code": "CSE 410",
+      "full_text": "CSE 410—Special Topics (Fall 2023, Fall 2022)"
+    }
+  },
+  {
+    "id": "course_cse_474",
+    "type": "course",
+    "properties": {
+      "code": "CSE 474",
+      "full_text": "CSE 474—Introduction to Machine Learning (Fall 2026, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_574",
+    "type": "course",
+    "properties": {
+      "code": "CSE 574",
+      "full_text": "CSE 574(A)CSE 574(B) Introduction to Machine Learning Mingchen Gao (A)Sargur Srihari (B)",
+      "name": "Introduction to Machine Learning"
+    }
+  },
+  {
+    "id": "faculty_phdphd_carl_alphonce",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Carl Alphonce",
+      "title": "",
+      "email": "alphonce@buffalo.edu",
+      "office": "Contact Information343 Davis HallBuffalo NY, 14260Phone: (716) 645-4739alphonce@buffalo.eduRelated LinksDr. Alphonce's Website",
+      "department": "University of British Columbia",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/alphonce-carl.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicscomputer_science_education",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsComputer science education"
+    }
+  },
+  {
+    "id": "course_cse_115",
+    "type": "course",
+    "properties": {
+      "code": "CSE 115",
+      "full_text": "CSE 115: Introduction to Computer Science I"
+    }
+  },
+  {
+    "id": "course_cse_220",
+    "type": "course",
+    "properties": {
+      "code": "CSE 220",
+      "full_text": "CSE 220: Systems Programming"
+    }
+  },
+  {
+    "id": "course_cse_306",
+    "type": "course",
+    "properties": {
+      "code": "CSE 306",
+      "full_text": "CSE 306—Software Quality in Practice (Fall 2025, Fall 2024, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_443",
+    "type": "course",
+    "properties": {
+      "code": "CSE 443",
+      "full_text": "CSE 443—Compilers (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_503",
+    "type": "course",
+    "properties": {
+      "code": "CSE 503",
+      "full_text": "CSE 503—Computer Science for Non Majors (Fall 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_roshan_ayyalasomayajula",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Roshan Ayyalasomayajula",
+      "title": "",
+      "email": "roshana@buffalo.edu",
+      "office": "Contact Information113I Davis HallBuffalo NY, 14260-2500Phone: (716) 645-1590roshana@buffalo.eduRelated LinksCurriculum VitaeDr. Roshan's WebsiteGoogle Scholar Profile",
+      "department": "University of California San Diego",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ayyalasomayajula-roshan.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicswireless_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsWireless systems"
+    }
+  },
+  {
+    "id": "research_area_mobile_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "mobile computing"
+    }
+  },
+  {
+    "id": "research_area_internet_of_things_iot",
+    "type": "research_area",
+    "properties": {
+      "name": "Internet of Things (IoT)"
+    }
+  },
+  {
+    "id": "research_area_wireless_sensing",
+    "type": "research_area",
+    "properties": {
+      "name": "wireless sensing"
+    }
+  },
+  {
+    "id": "research_area_machine_learning",
+    "type": "research_area",
+    "properties": {
+      "name": "machine learning"
+    }
+  },
+  {
+    "id": "course_cse_489",
+    "type": "course",
+    "properties": {
+      "code": "CSE 489",
+      "full_text": "CSE 489—Modern Networking Concepts (Fall 2026, Spring 2026, Spring 2025, Spring 2024)"
+    }
+  },
+  {
+    "id": "course_cse_510",
+    "type": "course",
+    "properties": {
+      "code": "CSE 510",
+      "full_text": "CSE 510 Special Topics: Software Security Ziming Zhao",
+      "name": "Special Topics: Software Security"
+    }
+  },
+  {
+    "id": "course_cse_589",
+    "type": "course",
+    "properties": {
+      "code": "CSE 589",
+      "full_text": "CSE 589 Modern Networking Concepts Hongxin Hu",
+      "name": "Modern Networking Concepts"
+    }
+  },
+  {
+    "id": "course_cse_646",
+    "type": "course",
+    "properties": {
+      "code": "CSE 646",
+      "full_text": "CSE 646—Wireless Ntwkg & Mob Comp (Fall 2026)"
+    }
+  },
+  {
+    "id": "course_cse_711",
+    "type": "course",
+    "properties": {
+      "code": "CSE 711",
+      "full_text": "CSE 711—Seminars (Spring 2023, Summer 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_ethan_blanton",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Ethan Blanton",
+      "title": "",
+      "email": "eblanton@buffalo.edu",
+      "office": "Contact Information334 Davis HallBuffalo NY, 14260Phone: (716) 645-4766eblanton@buffalo.eduRelated LinksDr. Blanton's WebsiteGoogle Scholar Profile",
+      "department": "Purdue University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/blanton-ethan.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsoperating_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsOperating systems"
+    }
+  },
+  {
+    "id": "research_area_networking",
+    "type": "research_area",
+    "properties": {
+      "name": "networking"
+    }
+  },
+  {
+    "id": "research_area_compilers_and_runtimes",
+    "type": "research_area",
+    "properties": {
+      "name": "compilers and runtimes"
+    }
+  },
+  {
+    "id": "course_cse_486",
+    "type": "course",
+    "properties": {
+      "code": "CSE 486",
+      "full_text": "CSE 486—Distributed Systems (Spring 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_586",
+    "type": "course",
+    "properties": {
+      "code": "CSE 586",
+      "full_text": "CSE 586 Large-Scale Distributed Systems Bina Ramamurthy",
+      "name": "Large-Scale Distributed Systems"
+    }
+  },
+  {
+    "id": "faculty_phdphd_marina_blanton",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Marina Blanton",
+      "title": "",
+      "email": "mblanton@buffalo.edu",
+      "office": "Contact Information333 Davis HallBuffalo NY, 14260Phone: (716) 645-4752mblanton@buffalo.eduRelated LinksCurriculum VitaeDr. Blanton's WebsiteGoogle Scholar Profile",
+      "department": "Purdue University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/blanton-marina.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsapplied_cryptography",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsApplied cryptography"
+    }
+  },
+  {
+    "id": "research_area_information_security",
+    "type": "research_area",
+    "properties": {
+      "name": "information security"
+    }
+  },
+  {
+    "id": "research_area_privacy_preserving_computation_and_outsourcing",
+    "type": "research_area",
+    "properties": {
+      "name": "privacy-preserving computation and outsourcing"
+    }
+  },
+  {
+    "id": "course_cse_565",
+    "type": "course",
+    "properties": {
+      "code": "CSE 565",
+      "full_text": "CSE 565—Computer Security (Fall 2026, Fall 2025, Fall 2024, Fall 2023)"
+    }
+  },
+  {
+    "id": "course_cse_664",
+    "type": "course",
+    "properties": {
+      "code": "CSE 664",
+      "full_text": "CSE 664—Applied Cryptography and Computer Security (Fall 2026)"
+    }
+  },
+  {
+    "id": "course_cse_708",
+    "type": "course",
+    "properties": {
+      "code": "CSE 708",
+      "full_text": "CSE 708 Seminar: Security and Privacy in the Internet of Things (IoT) Marina Blanton",
+      "name": "Seminar: Security and Privacy in the Internet of Things (IoT)"
+    }
+  },
+  {
+    "id": "course_cse_715",
+    "type": "course",
+    "properties": {
+      "code": "CSE 715",
+      "full_text": "CSE 715—Seminars (Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_yorah_bosse",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Yorah Bosse",
+      "title": "",
+      "email": "yorah@buffalo.edu",
+      "office": "Contact Information338B Davis HallBuffalo NY, 14260Phone: (716) 645-1595yorah@buffalo.eduRelated LinksCurriculum Vitae",
+      "department": "Brazil",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/bosse-yorah.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicscomputer_education",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsComputer Education"
+    }
+  },
+  {
+    "id": "course_cse_250",
+    "type": "course",
+    "properties": {
+      "code": "CSE 250",
+      "full_text": "Students may apply to the BS/MS program the semester after completing CSE 250: Data Structures, but before enrolling in their third CSE course that does not fulfill a CSE BS/MS requirement."
+    }
+  },
+  {
+    "id": "faculty_phdphd_haipeng_cai",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Haipeng Cai",
+      "title": "",
+      "email": "haipengc@buffalo.edu",
+      "office": "Contact Information345 Davis HallBuffalo NY, 14260Phone: (716) 645-1593haipengc@buffalo.eduRelated LinksProf. Cai's WebsiteProf. Cai's Google Scholar",
+      "department": "University of Notre Dame",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/cai-haipeng.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicssoftware_systems_security_and_software_engineering",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsSoftware/systems security and software engineering"
+    }
+  },
+  {
+    "id": "research_area_program_analysis_and_testing",
+    "type": "research_area",
+    "properties": {
+      "name": "program analysis and testing"
+    }
+  },
+  {
+    "id": "research_area_machine_learning_for_security",
+    "type": "research_area",
+    "properties": {
+      "name": "machine learning for security"
+    }
+  },
+  {
+    "id": "research_area_security_and_reliability_of_multi_language_software_distributed_systems_and_mobile_iot_systems_and_applications",
+    "type": "research_area",
+    "properties": {
+      "name": "security and reliability of multi-language software, distributed systems, and mobile/IoT systems and applications"
+    }
+  },
+  {
+    "id": "course_cse_418",
+    "type": "course",
+    "properties": {
+      "code": "CSE 418",
+      "full_text": "CSE 418—Software Security (Fall 2026, Fall 2025, Spring 2025)"
+    }
+  },
+  {
+    "id": "course_cse_518",
+    "type": "course",
+    "properties": {
+      "code": "CSE 518",
+      "full_text": "CSE 518—Software Security (Fall 2026, Fall 2025, Spring 2025, Fall 2024)"
+    }
+  },
+  {
+    "id": "course_cse_713",
+    "type": "course",
+    "properties": {
+      "code": "CSE 713",
+      "full_text": "CSE 713—Seminars (Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_750",
+    "type": "course",
+    "properties": {
+      "code": "CSE 750",
+      "full_text": "CSE 750—Area Seminar (Spring 2026)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_charlie_carlson",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Charlie Carlson",
+      "title": "",
+      "email": "cc387@buffalo.edu",
+      "office": "Contact Information315 Davis HallBuffalo NY, 14260cc387@buffalo.eduRelated LinksProf. Carlson's website",
+      "department": "Boulder",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/carlson-charlie.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsapproximate_counting",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsApproximate counting"
+    }
+  },
+  {
+    "id": "research_area_combinatorial_optimization",
+    "type": "research_area",
+    "properties": {
+      "name": "combinatorial optimization"
+    }
+  },
+  {
+    "id": "research_area_convex_optimization",
+    "type": "research_area",
+    "properties": {
+      "name": "convex optimization"
+    }
+  },
+  {
+    "id": "research_area_spectral_graph_theory",
+    "type": "research_area",
+    "properties": {
+      "name": "spectral graph theory"
+    }
+  },
+  {
+    "id": "research_area_statistical_physics",
+    "type": "research_area",
+    "properties": {
+      "name": "statistical physics"
+    }
+  },
+  {
+    "id": "research_area_and_randomized_algorithms",
+    "type": "research_area",
+    "properties": {
+      "name": "and randomized algorithms"
+    }
+  },
+  {
+    "id": "faculty_phdphd_varun_chandola",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Varun Chandola",
+      "title": "",
+      "email": "chandola@buffalo.edu",
+      "office": "Contact Information113M Davis HallAmherst NY, 14260-2500Phone: (716) 645-4747chandola@buffalo.eduRelated LinksCurriculum VitaeDr. Chandola's WebsiteGoogle Scholar ProfileUB Data Science Research Group",
+      "department": "University of Minnesota",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/chandola-varun.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsbig_data_analytics",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsBig data analytics"
+    }
+  },
+  {
+    "id": "research_area_anomaly_detection",
+    "type": "research_area",
+    "properties": {
+      "name": "anomaly detection"
+    }
+  },
+  {
+    "id": "course_cse_111",
+    "type": "course",
+    "properties": {
+      "code": "CSE 111",
+      "full_text": "CSE 111—Introduction to Quantitative Analysis and Reasoning with Computing (Fall 2024, Spring 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_676",
+    "type": "course",
+    "properties": {
+      "code": "CSE 676",
+      "full_text": "CSE 676—Deep Learning (Spring 2026, Summer 2025, Spring 2025, Summer 2024, Spring 2024, Summer 2023)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_changyou_chen",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Changyou Chen",
+      "title": "",
+      "email": "changyou@buffalo.edu",
+      "office": "Contact Information338L Davis HallBuffalo NY, 14260Phone: (716) 645-4750changyou@buffalo.eduRelated LinksCurriculum VitaeDr. Chen's WebsiteGoogle Scholar Profile",
+      "department": "Australian National University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/chen-changyou.detail.html",
+      "rmp_rating": 5,
+      "rmp_difficulty": 3,
+      "rmp_would_take_again": 100,
+      "rmp_num_ratings": 1,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicslarge_scale_bayesian_sampling_and_inference",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsLarge-scale Bayesian sampling and inference"
+    }
+  },
+  {
+    "id": "research_area_deep_generative_models_such_as_vae_and_gan",
+    "type": "research_area",
+    "properties": {
+      "name": "deep generative models such as VAE and GAN"
+    }
+  },
+  {
+    "id": "research_area_deep_reinforcement_learning_with_bayesian_methods",
+    "type": "research_area",
+    "properties": {
+      "name": "deep reinforcement learning with Bayesian methods"
+    }
+  },
+  {
+    "id": "course_cse_674",
+    "type": "course",
+    "properties": {
+      "code": "CSE 674",
+      "full_text": "CSE 674—Advanced Machine Learning (Spring 2024, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_701",
+    "type": "course",
+    "properties": {
+      "code": "CSE 701",
+      "full_text": "CSE 701 Seminar: Deep Learning Methods in Biometrics Nalini Ratha",
+      "name": "Seminar: Deep Learning Methods in Biometrics"
+    }
+  },
+  {
+    "id": "course_cse_706",
+    "type": "course",
+    "properties": {
+      "code": "CSE 706",
+      "full_text": "CSE 706 Seminar: Selected Topics in Deep Learning Changyou Chen",
+      "name": "Seminar: Selected Topics in Deep Learning"
+    }
+  },
+  {
+    "id": "faculty_phdphd_karthik_dantu",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Karthik Dantu",
+      "title": "",
+      "email": "kdantu@buffalo.edu",
+      "office": "Contact Information106 Davis HallBuffalo NY, 14260Phone: (716) 645-2670kdantu@buffalo.eduRelated LinksCurriculum VitaeDr. Dantu's WebsiteGoogle Scholar ProfileDistributed Robotics and Networked Embedded Sensing (DRONES) Lab",
+      "department": "University of Southern California",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/dantu-karthik.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsmobile_sensor_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsMobile sensor networks"
+    }
+  },
+  {
+    "id": "research_area_robot_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "robot networks"
+    }
+  },
+  {
+    "id": "research_area_networked_embedded_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "networked embedded systems"
+    }
+  },
+  {
+    "id": "research_area_wireless_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "wireless networks"
+    }
+  },
+  {
+    "id": "research_area_embedded_operating_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "embedded operating systems"
+    }
+  },
+  {
+    "id": "course_cse_468",
+    "type": "course",
+    "properties": {
+      "code": "CSE 468",
+      "full_text": "CSE 468—Robotics Algorithms (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_568",
+    "type": "course",
+    "properties": {
+      "code": "CSE 568",
+      "full_text": "CSE 568 Robotics Algorithms Karthik Dantu",
+      "name": "Robotics Algorithms"
+    }
+  },
+  {
+    "id": "course_cse_610",
+    "type": "course",
+    "properties": {
+      "code": "CSE 610",
+      "full_text": "CSE 610—Special Topics (Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_702",
+    "type": "course",
+    "properties": {
+      "code": "CSE 702",
+      "full_text": "CSE 702 Seminar: Programming Massively Parallel Systems Russ Miller",
+      "name": "Seminar: Programming Massively Parallel Systems"
+    }
+  },
+  {
+    "id": "course_mae_600_advanced_topics_spring_2022",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 600—Advanced Topics (Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_sreyasee_das_bhattacharjee",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Sreyasee Das Bhattacharjee",
+      "title": "",
+      "email": "sreyasee@buffalo.edu",
+      "office": "Contact Information349 Davis HallBuffalo NY, 14260Phone: (716) 645-4769sreyasee@buffalo.eduRelated LinksCurriculum VitaeDr. Das Bhattacharjee's WebsiteGoogle Scholar ProfileVisual Computing Lab",
+      "department": "Indian Institute of Technology",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/das-sreyasee-bhattacharjee.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicscomputer_vision",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsComputer vision"
+    }
+  },
+  {
+    "id": "research_area_multimodal_data_analytics",
+    "type": "research_area",
+    "properties": {
+      "name": "multimodal data analytics"
+    }
+  },
+  {
+    "id": "research_area_pattern_recognition",
+    "type": "research_area",
+    "properties": {
+      "name": "pattern recognition"
+    }
+  },
+  {
+    "id": "research_area_large_scale_visual_search_and_mining",
+    "type": "research_area",
+    "properties": {
+      "name": "large-scale visual search and mining"
+    }
+  },
+  {
+    "id": "research_area_big_data_analytics",
+    "type": "research_area",
+    "properties": {
+      "name": "big data analytics"
+    }
+  },
+  {
+    "id": "course_cse_368",
+    "type": "course",
+    "properties": {
+      "code": "CSE 368",
+      "full_text": "CSE 368—Introduction to Artificial Intelligence (Fall 2023, Fall 2022, Summer 2022)"
+    }
+  },
+  {
+    "id": "course_cse_455",
+    "type": "course",
+    "properties": {
+      "code": "CSE 455",
+      "full_text": "CSE 455—Introduction to Pattern Recognition (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024)"
+    }
+  },
+  {
+    "id": "course_cse_460",
+    "type": "course",
+    "properties": {
+      "code": "CSE 460",
+      "full_text": "CSE 460—Data Models and Query Languages (Fall 2026, Summer 2026, Spring 2026, Fall 2025, Summer 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_473",
+    "type": "course",
+    "properties": {
+      "code": "CSE 473",
+      "full_text": "CSE 473—Introduction to Computer Vision and Image Processing (Fall 2026, Spring 2025, Fall 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_555",
+    "type": "course",
+    "properties": {
+      "code": "CSE 555",
+      "full_text": "CSE 555 Introduction to Pattern Recognition Sreyasee Das Bhattacharjee",
+      "name": "Introduction to Pattern Recognition"
+    }
+  },
+  {
+    "id": "course_cse_560",
+    "type": "course",
+    "properties": {
+      "code": "CSE 560",
+      "full_text": "CSE 560—Data Models and Query Languages (Fall 2026, Summer 2026, Spring 2026, Fall 2025, Summer 2025, Spring 2025, Fall 2024, Spring 2024, Fall 2023, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_573",
+    "type": "course",
+    "properties": {
+      "code": "CSE 573",
+      "full_text": "CSE 573 Introduction to Computer Vision and Image Processing Junsong Yuan",
+      "name": "Introduction to Computer Vision and Image Processing"
+    }
+  },
+  {
+    "id": "course_eas_510_basics_of_artificial_intelligence_fall_20",
+    "type": "course",
+    "properties": {
+      "full_text": "EAS 510—Basics of Artificial Intelligence (Fall 2024)"
+    }
+  },
+  {
+    "id": "course_eas_595_special_topics_fall_2023",
+    "type": "course",
+    "properties": {
+      "full_text": "EAS 595—Special Topics (Fall 2023)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_justin_del_vecchio",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Justin Del Vecchio",
+      "title": "",
+      "email": "jmdv@buffalo.edu",
+      "office": "",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/del-vecchio--justin.detail.html",
+      "rmp_rating": 5,
+      "rmp_difficulty": 2.5,
+      "rmp_would_take_again": 100,
+      "rmp_num_ratings": 2,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsai_systems_engineering_and_mlops",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsAI systems engineering and MLOps"
+    }
+  },
+  {
+    "id": "faculty_phdphd_paul_dickson",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Paul Dickson",
+      "title": "",
+      "email": "pauldick@buffalo.edu",
+      "office": "Contact Information348 Davis HallBuffalo NY, 14260Phone: (716) 645-1591pauldick@buffalo.eduRelated LinksDr. Dickson's WebsiteGoogle Scholar Profile",
+      "department": "University of Massachusetts Amherst",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/dickson-paul.detail.html",
+      "rmp_rating": 4.9,
+      "rmp_difficulty": 1.5,
+      "rmp_would_take_again": null,
+      "rmp_num_ratings": 23,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "course_cse_116",
+    "type": "course",
+    "properties": {
+      "code": "CSE 116",
+      "full_text": "CSE 116: Introduction to Computer Science II"
+    }
+  },
+  {
+    "id": "course_cse_420",
+    "type": "course",
+    "properties": {
+      "code": "CSE 420",
+      "full_text": "CSE 420—3D Video Game Development (Fall 2026, Spring 2026, Fall 2025)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_david_doermann",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD David Doermann",
+      "title": "",
+      "email": "doermann@buffalo.edu",
+      "office": "Contact Information338P Davis HallBuffalo NY, 14260-2500Phone: Department Chair: (716) 645-4730, Faculty Office: (716) 645-1557doermann@buffalo.eduRelated LinksDr. Doerman's WebsiteGoogle Scholar Profile",
+      "department": "University of Maryland",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/doermann-david.detail.html",
+      "rmp_rating": 2.3,
+      "rmp_difficulty": 4.3,
+      "rmp_would_take_again": 33.3,
+      "rmp_num_ratings": 3,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsdocument_image_understanding",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsDocument image understanding"
+    }
+  },
+  {
+    "id": "research_area_video_analysis",
+    "type": "research_area",
+    "properties": {
+      "name": "video analysis"
+    }
+  },
+  {
+    "id": "research_area_computer_vision",
+    "type": "research_area",
+    "properties": {
+      "name": "computer vision"
+    }
+  },
+  {
+    "id": "research_area_media_forensics",
+    "type": "research_area",
+    "properties": {
+      "name": "media forensics"
+    }
+  },
+  {
+    "id": "research_area_artificial_intelligence",
+    "type": "research_area",
+    "properties": {
+      "name": "artificial intelligence"
+    }
+  },
+  {
+    "id": "course_eas_595_special_topics_fall_2022",
+    "type": "course",
+    "properties": {
+      "full_text": "EAS 595—Special Topics (Fall 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_mingchen_gao",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Mingchen Gao",
+      "title": "",
+      "email": "mgao8@buffalo.edu",
+      "office": "Contact Information317 Davis HallBuffalo NY, 14260Phone: (716) 645-2834mgao8@buffalo.eduRelated LinksCurriculum VitaeDr. Gao's WebsiteGoogle Scholar Profile",
+      "department": "Rutgers University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/gao-mingchen.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsbig_healthcare_data",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsBig healthcare data"
+    }
+  },
+  {
+    "id": "research_area_medical_imaging_informatics",
+    "type": "research_area",
+    "properties": {
+      "name": "medical imaging informatics"
+    }
+  },
+  {
+    "id": "course_cse_712",
+    "type": "course",
+    "properties": {
+      "code": "CSE 712",
+      "full_text": "CSE 712—Seminars (Spring 2026)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_harrison_goldstein",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Harrison Goldstein",
+      "title": "",
+      "email": "hgoldste@buffalo.edu",
+      "office": "Contact Information336 Davis HallBuffalo NY, 14260hgoldste@buffalo.eduRelated LinksProf. Goldstein's website",
+      "department": "University of Pennsylvania",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/goldstein-harrison.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicssoftware_development",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsSoftware development"
+    }
+  },
+  {
+    "id": "research_area_programming_languages",
+    "type": "research_area",
+    "properties": {
+      "name": "programming languages"
+    }
+  },
+  {
+    "id": "research_area_software_engineering",
+    "type": "research_area",
+    "properties": {
+      "name": "software engineering"
+    }
+  },
+  {
+    "id": "research_area_human_computer_interaction",
+    "type": "research_area",
+    "properties": {
+      "name": "human-computer interaction"
+    }
+  },
+  {
+    "id": "faculty_phdphd_venu_govindaraju",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Venu Govindaraju",
+      "title": "",
+      "email": "govind@buffalo.edu",
+      "office": "Contact Information516 Capen Hall, 113 Davis HallBuffalo NY, 14260Phone: (716) 645-3321, (716) 645-1558govind@buffalo.eduRelated LinksDr. Govindaraju's WebsiteGoogle Scholar Profile",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/govindaraju-venu.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicspattern_recognition",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsPattern recognition"
+    }
+  },
+  {
+    "id": "research_area_digital_libraries",
+    "type": "research_area",
+    "properties": {
+      "name": "digital libraries"
+    }
+  },
+  {
+    "id": "research_area_biometrics",
+    "type": "research_area",
+    "properties": {
+      "name": "biometrics"
+    }
+  },
+  {
+    "id": "faculty_phdphd_xiangyu_guo",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Xiangyu Guo",
+      "title": "",
+      "email": "xiangyug@buffalo.edu",
+      "office": "Contact Information318 Davis HallBuffalo NY, 14260xiangyug@buffalo.eduRelated LinksCurriculum VitaeProf. Guo's websiteProf. Guo's Google Scholar page",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/guo-xiangyu.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsapproximation_algorithms_with_applications_in_combinatorial_optimization_and_machine_learning_mainly_facility_location_clustering_scheduling_and_vehicle_routing_problems_in_the_distributed_and_online_setting",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsApproximation Algorithms with applications in combinatorial optimization and machine learning, mainly facility location (clustering), scheduling, and vehicle routing problems in the distributed and online setting."
+    }
+  },
+  {
+    "id": "course_cse_396",
+    "type": "course",
+    "properties": {
+      "code": "CSE 396",
+      "full_text": "CSE 396—Introduction to the Theory of Computation (Spring 2026)"
+    }
+  },
+  {
+    "id": "course_cse_465",
+    "type": "course",
+    "properties": {
+      "code": "CSE 465",
+      "full_text": "CSE 465—Computer Security (Fall 2026)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_jesse_hartloff",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Jesse Hartloff",
+      "title": "",
+      "email": "hartloff@buffalo.edu",
+      "office": "Contact Information344 Davis HallBuffalo NY, 14260Phone: (716) 645-4729hartloff@buffalo.eduRelated LinksDr. Hartloff's WebsiteGoogle Scholar Profile",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/hartloff-jesse.detail.html"
+    }
+  },
+  {
+    "id": "course_cse_312",
+    "type": "course",
+    "properties": {
+      "code": "CSE 312",
+      "full_text": "CSE 312—Introduction to Web Applications (Spring 2024)"
+    }
+  },
+  {
+    "id": "course_cse_442",
+    "type": "course",
+    "properties": {
+      "code": "CSE 442",
+      "full_text": "CSE 442—Software Engineering (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Spring 2023, Fall 2022, Summer 2021)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_tom_hayes",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Tom Hayes",
+      "title": "",
+      "email": "thayes2@buffalo.edu",
+      "office": "",
+      "department": "University of Chicago",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hayes-tom.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicstheoretical_computer_science_and_machine_learning_including_convergence_rates_for_markov_chains_sampling_algorithms_for_random_combinatorial_structures_physics_of_algorithms_and_distributed_algorithms_for_radio_enabled_sensor_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsTheoretical computer science and machine learning, including convergence rates for Markov chains, sampling algorithms for random combinatorial structures, physics of algorithms, and distributed algorithms for radio-enabled sensor networks"
+    }
+  },
+  {
+    "id": "course_cse_429",
+    "type": "course",
+    "properties": {
+      "code": "CSE 429",
+      "full_text": "CSE 429—Algorithms for Modern Computing Systems (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_431",
+    "type": "course",
+    "properties": {
+      "code": "CSE 431",
+      "full_text": "CSE 431—Algorithms Analysis and Design (Spring 2023, Fall 2022)"
+    }
+  },
+  {
+    "id": "course_cse_531",
+    "type": "course",
+    "properties": {
+      "code": "CSE 531",
+      "full_text": "CSE 531 Analysis of Algorithms Roger He",
+      "name": "Analysis of Algorithms"
+    }
+  },
+  {
+    "id": "faculty_phdphd_matthew_hertz",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Matthew Hertz",
+      "title": "",
+      "email": "mhertz@buffalo.edu",
+      "office": "Contact Information352 Davis HallBuffalo NY, 14260Phone: (716) 645-4736mhertz@buffalo.eduRelated LinksCurriculum VitaeDr. Hertz's WebsiteGoogle Scholar Profile",
+      "department": "University of Massachusetts Amherst",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/hertz-matthew.detail.html",
+      "rmp_rating": 0,
+      "rmp_difficulty": 0,
+      "rmp_would_take_again": null,
+      "rmp_num_ratings": 0,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_runtime_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "runtime systems"
+    }
+  },
+  {
+    "id": "research_area_dynamic_memory_management",
+    "type": "research_area",
+    "properties": {
+      "name": "dynamic memory management"
+    }
+  },
+  {
+    "id": "course_cse_302",
+    "type": "course",
+    "properties": {
+      "code": "CSE 302",
+      "full_text": "CSE 302—Intro to Experiential Learning/Research (Fall 2026, Fall 2025)"
+    }
+  },
+  {
+    "id": "course_cse_303",
+    "type": "course",
+    "properties": {
+      "code": "CSE 303",
+      "full_text": "CSE 303—Intermediate Experiential Learning/Research (Fall 2026, Fall 2025)"
+    }
+  },
+  {
+    "id": "course_cse_402",
+    "type": "course",
+    "properties": {
+      "code": "CSE 402",
+      "full_text": "CSE 402—Experiential Learning/Research Capstone (Fall 2026, Fall 2025)"
+    }
+  },
+  {
+    "id": "course_cse_404",
+    "type": "course",
+    "properties": {
+      "code": "CSE 404",
+      "full_text": "CSE 404—Software Project Management (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_542",
+    "type": "course",
+    "properties": {
+      "code": "CSE 542",
+      "full_text": "CSE 542—Software Engineering Concepts (Summer 2021)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_andrew_hirsch",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Andrew Hirsch",
+      "title": "",
+      "email": "akhirsch@buffalo.edu",
+      "office": "Contact Information213 Capen HallBuffalo NY, 14260-1609Phone: (716) 645-0247akhirsch@buffalo.eduRelated LinksDr. Hirsch's WebsiteGoogle Scholar Profile",
+      "department": "Cornell University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hirsch-andrew.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsprogramming_languages",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsProgramming languages"
+    }
+  },
+  {
+    "id": "research_area_epistemic_logic",
+    "type": "research_area",
+    "properties": {
+      "name": "epistemic logic"
+    }
+  },
+  {
+    "id": "research_area_type_theory",
+    "type": "research_area",
+    "properties": {
+      "name": "type theory"
+    }
+  },
+  {
+    "id": "research_area_concurrency",
+    "type": "research_area",
+    "properties": {
+      "name": "concurrency"
+    }
+  },
+  {
+    "id": "research_area_language_based_security",
+    "type": "research_area",
+    "properties": {
+      "name": "language-based security"
+    }
+  },
+  {
+    "id": "research_area_information_flow_control",
+    "type": "research_area",
+    "properties": {
+      "name": "information-flow control"
+    }
+  },
+  {
+    "id": "course_cse_305",
+    "type": "course",
+    "properties": {
+      "code": "CSE 305",
+      "full_text": "CSE 305—Introduction to Programming Languages (Fall 2024, Summer 2024, Spring 2024, Summer 2023, Summer 2022, Spring 2022, Summer 2021)"
+    }
+  },
+  {
+    "id": "course_cse_413",
+    "type": "course",
+    "properties": {
+      "code": "CSE 413",
+      "full_text": "CSE 413—Theory of Programming Languages (Spring 2026)"
+    }
+  },
+  {
+    "id": "course_cse_505",
+    "type": "course",
+    "properties": {
+      "code": "CSE 505",
+      "full_text": "CSE 505—Fundamentals of Programming Languages (Fall 2026, Spring 2026)"
+    }
+  },
+  {
+    "id": "course_cse_513",
+    "type": "course",
+    "properties": {
+      "code": "CSE 513",
+      "full_text": "CSE 513—Theory of Programming Language (Spring 2026)"
+    }
+  },
+  {
+    "id": "course_cse_704",
+    "type": "course",
+    "properties": {
+      "code": "CSE 704",
+      "full_text": "CSE 704 Seminar: Natural Language Processing (NLP) for Social Good Rohini Srihari",
+      "name": "Seminar: Natural Language Processing (NLP) for Social Good"
+    }
+  },
+  {
+    "id": "faculty_phdphd_christopher_hoadley",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Christopher Hoadley",
+      "title": "",
+      "email": "tophe@buffalo.edu",
+      "office": "Contact Information583 Baldy HallAmherst NY, 14260-1000Phone: (716) 645-7787tophe@buffalo.eduRelated LinksCurriculum VitaeDr. Hoadley's WebsiteGoogle Scholar Profile",
+      "department": "Berkeley",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hoadley-christopher.detail.html",
+      "rmp_rating": 3.2,
+      "rmp_difficulty": 3.1,
+      "rmp_would_take_again": 44.4,
+      "rmp_num_ratings": 28,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_curriculum_and_instruction",
+    "type": "research_area",
+    "properties": {
+      "name": "Curriculum and Instruction"
+    }
+  },
+  {
+    "id": "research_area_information_science",
+    "type": "research_area",
+    "properties": {
+      "name": "Information Science"
+    }
+  },
+  {
+    "id": "research_area_access_and_equity",
+    "type": "research_area",
+    "properties": {
+      "name": "Access and Equity"
+    }
+  },
+  {
+    "id": "research_area_cultural_competence_and_humility",
+    "type": "research_area",
+    "properties": {
+      "name": "Cultural Competence and Humility"
+    }
+  },
+  {
+    "id": "research_area_information_behavior",
+    "type": "research_area",
+    "properties": {
+      "name": "Information behavior"
+    }
+  },
+  {
+    "id": "research_area_engineering_education",
+    "type": "research_area",
+    "properties": {
+      "name": "Engineering Education"
+    }
+  },
+  {
+    "id": "research_area_information_practices",
+    "type": "research_area",
+    "properties": {
+      "name": "Information practices"
+    }
+  },
+  {
+    "id": "research_area_cognition",
+    "type": "research_area",
+    "properties": {
+      "name": "Cognition"
+    }
+  },
+  {
+    "id": "research_area_diversity",
+    "type": "research_area",
+    "properties": {
+      "name": "Diversity"
+    }
+  },
+  {
+    "id": "research_area_digital_media_and_learning",
+    "type": "research_area",
+    "properties": {
+      "name": "Digital Media and Learning"
+    }
+  },
+  {
+    "id": "research_area_environmental_education",
+    "type": "research_area",
+    "properties": {
+      "name": "Environmental Education"
+    }
+  },
+  {
+    "id": "research_area_information_literacy",
+    "type": "research_area",
+    "properties": {
+      "name": "Information literacy"
+    }
+  },
+  {
+    "id": "research_area_digital_literacy",
+    "type": "research_area",
+    "properties": {
+      "name": "Digital literacy"
+    }
+  },
+  {
+    "id": "research_area_esl_enl_bilingual",
+    "type": "research_area",
+    "properties": {
+      "name": "ESL / ENL / Bilingual"
+    }
+  },
+  {
+    "id": "faculty_phdphd_hongxin_hu",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Hongxin Hu",
+      "title": "",
+      "email": "hongxinh@buffalo.edu",
+      "office": "Contact Information311 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4733hongxinh@buffalo.eduRelated LinksCurriculum VitaeDr. Hu's WebsiteGoogle Scholar Profile",
+      "department": "Arizona State University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hu-hongxin.detail.html",
+      "rmp_rating": 3.7,
+      "rmp_difficulty": 2.9,
+      "rmp_would_take_again": 73.7,
+      "rmp_num_ratings": 26,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsemerging_network_technologies_and_security_machine_learning_for_security_and_privacy_security_and_privacy_in_iot_and_cps_security_and_privacy_in_social_networks_usable_privacy_and_security",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsEmerging network technologies and security, machine learning for security and privacy, security and privacy in IoT and CPS, security and privacy in social networks, usable privacy and security"
+    }
+  },
+  {
+    "id": "faculty_msms_alan_hunt",
+    "type": "faculty",
+    "properties": {
+      "name": "MSMS Alan Hunt",
+      "title": "",
+      "email": "ahunt@buffalo.edu",
+      "office": "Contact Information354 Davis HallBuffalo NY, 14260Phone: (716) 645-3184ahunt@buffalo.eduRelated LinksMr. Hunt's Website",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/hunt-alan.detail.html",
+      "rmp_rating": 1.9,
+      "rmp_difficulty": 3,
+      "rmp_would_take_again": null,
+      "rmp_num_ratings": 7,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicssoftware",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsSoftware"
+    }
+  },
+  {
+    "id": "research_area_it_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "IT systems"
+    }
+  },
+  {
+    "id": "course_cse_365",
+    "type": "course",
+    "properties": {
+      "code": "CSE 365",
+      "full_text": "CSE 365—Introduction to Computer Security (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_370",
+    "type": "course",
+    "properties": {
+      "code": "CSE 370",
+      "full_text": "CSE 370—Applied Human Computer Interaction and Interface Design (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_611",
+    "type": "course",
+    "properties": {
+      "code": "CSE 611",
+      "full_text": "CSE 611—MS Project Development (Summer 2022, Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_asif_imran",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Asif Imran",
+      "title": "",
+      "email": "asifimra@buffalo.edu",
+      "office": "Contact Information328 Davis HallBuffalo NY, 14260asifimra@buffalo.eduRelated LinksCurriculum VitaeDr. Imran's WebsiteDr. Imran's Google Scholar page",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/imran-asif.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsoptimizing_software_resource_utilization_through_code_smell_refactoring_in_software_running_on_a_cloud_environment",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsOptimizing software resource utilization through code smell refactoring in software running on a cloud environment"
+    }
+  },
+  {
+    "id": "research_area_cloud_computer_software_engineering",
+    "type": "research_area",
+    "properties": {
+      "name": "cloud computer, software engineering"
+    }
+  },
+  {
+    "id": "research_area_and_machine_learning",
+    "type": "research_area",
+    "properties": {
+      "name": "and machine learning"
+    }
+  },
+  {
+    "id": "course_cse_411",
+    "type": "course",
+    "properties": {
+      "code": "CSE 411",
+      "full_text": "CSE 411—Introduction to Computer Systems Administration (Fall 2026, Spring 2026, Fall 2025)"
+    }
+  },
+  {
+    "id": "course_cse_421",
+    "type": "course",
+    "properties": {
+      "code": "CSE 421",
+      "full_text": "CSE 421—Introduction to Operating Systems (Spring 2026, Spring 2025, Summer 2024)"
+    }
+  },
+  {
+    "id": "course_cse_521",
+    "type": "course",
+    "properties": {
+      "code": "CSE 521",
+      "full_text": "CSE 521 Introduction to Operating Systems Farshad Ghanei",
+      "name": "Introduction to Operating Systems"
+    }
+  },
+  {
+    "id": "faculty_phdphd_kaiyi_ji",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Kaiyi Ji",
+      "title": "",
+      "email": "kaiyiji@buffalo.edu",
+      "office": "Contact Information338G Davis HallBuffalo NY, 14260-2500Phone: (716) 645-0306kaiyiji@buffalo.eduRelated LinksDr. Ji's WebsiteGoogle Scholar Profile",
+      "department": "Ohio State University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ji-kaiyi.detail.html",
+      "rmp_rating": 4.2,
+      "rmp_difficulty": 2.2,
+      "rmp_would_take_again": 83.3,
+      "rmp_num_ratings": 6,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsoptimization_algorithms",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsOptimization algorithms"
+    }
+  },
+  {
+    "id": "research_area_federated_learning_and_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "federated learning and networks"
+    }
+  },
+  {
+    "id": "course_cse_705",
+    "type": "course",
+    "properties": {
+      "code": "CSE 705",
+      "full_text": "CSE 705 Seminar: Deep Generative Models Wen Dong",
+      "name": "Seminar: Deep Generative Models"
+    }
+  },
+  {
+    "id": "faculty_phdphd_kenneth_joseph",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Kenneth Joseph",
+      "title": "",
+      "email": "kjoseph@buffalo.edu",
+      "office": "Contact Information335 Davis HallBuffalo NY, 14260Phone: (716) 645-0682kjoseph@buffalo.eduRelated LinksDr. Joseph's CVDr. Joseph's WebsiteGoogle Scholar ProfileComputing for Social Good (C4SG)",
+      "department": "Carnegie Mellon University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/ai-society/profiles/faculty/joseph-kenneth.detail.html",
+      "rmp_rating": 4.7,
+      "rmp_difficulty": 2.7,
+      "rmp_would_take_again": 100,
+      "rmp_num_ratings": 3,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsobtaining_a_better_understanding_of_the_dynamics_and_cognitive_representations_of_stereotypes_and_prejudice_and_their_inter_relationships_with_sociocultural_structure_and_behavior",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsObtaining a better understanding of the dynamics and cognitive representations of stereotypes and prejudice, and their inter-relationships with sociocultural structure and behavior"
+    }
+  },
+  {
+    "id": "course_ai_220_applied_linear_algebra_and_probability_for",
+    "type": "course",
+    "properties": {
+      "full_text": "AI 220—Applied Linear Algebra and Probability for AI (Spring 2026)"
+    }
+  },
+  {
+    "id": "course_cse_440",
+    "type": "course",
+    "properties": {
+      "code": "CSE 440",
+      "full_text": "CSE 440—Machine Learning and Society for Majors (Spring 2026, Spring 2025, Spring 2024, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_441",
+    "type": "course",
+    "properties": {
+      "code": "CSE 441",
+      "full_text": "CSE 441—Machine Learning and Society for Non-Majors (Spring 2026, Spring 2025, Spring 2024, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_540",
+    "type": "course",
+    "properties": {
+      "code": "CSE 540",
+      "full_text": "CSE 540—Machine Learning and Society for majors (Spring 2026, Spring 2025, Spring 2024, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_703",
+    "type": "course",
+    "properties": {
+      "code": "CSE 703",
+      "full_text": "CSE 703—Seminars (Spring 2026)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_oliver_kennedy",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Oliver Kennedy",
+      "title": "",
+      "email": "okennedy@buffalo.edu",
+      "office": "Contact Information211 Capen HallBuffalo NY, 14260Phone: (716) 645-1597okennedy@buffalo.eduRelated LinksCurriculum VitaeGoogle Scholar ProfileThe Online Data Interactions (ODIn) Lab",
+      "department": "Cornell University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/kennedy-oliver.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsdatabases",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsDatabases"
+    }
+  },
+  {
+    "id": "research_area_user_interfaces_for_data_science",
+    "type": "research_area",
+    "properties": {
+      "name": "user interfaces for data science"
+    }
+  },
+  {
+    "id": "research_area_scalable_compilers",
+    "type": "research_area",
+    "properties": {
+      "name": "scalable compilers"
+    }
+  },
+  {
+    "id": "research_area_managing_uncertainty_in_data",
+    "type": "research_area",
+    "properties": {
+      "name": "managing uncertainty in data"
+    }
+  },
+  {
+    "id": "research_area_data_structures",
+    "type": "research_area",
+    "properties": {
+      "name": "data structures"
+    }
+  },
+  {
+    "id": "course_cse_350",
+    "type": "course",
+    "properties": {
+      "code": "CSE 350",
+      "full_text": "CSE 350—Advanced Data Structures and Indexes (Spring 2026)"
+    }
+  },
+  {
+    "id": "course_cse_462",
+    "type": "course",
+    "properties": {
+      "code": "CSE 462",
+      "full_text": "CSE 462—Database Systems (Fall 2024, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_501",
+    "type": "course",
+    "properties": {
+      "code": "CSE 501",
+      "full_text": "CSE 501—Introduction to Graduate Study in Computer Science I (Fall 2023)"
+    }
+  },
+  {
+    "id": "course_cse_562",
+    "type": "course",
+    "properties": {
+      "code": "CSE 562",
+      "full_text": "CSE 562—Database Systems (Fall 2024, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_matthew_knepley",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Matthew Knepley",
+      "title": "",
+      "email": "knepley@buffalo.edu",
+      "office": "Contact Information211A Capen HallBuffalo NY, 14260Phone: (716) 645-0747knepley@buffalo.eduRelated LinksCurriculum VitaeDr. Knepley's WebsiteGoogle Scholar ProfileResearch Engineering Laboratory for Advanced Computational Science",
+      "department": "Purdue University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/knepley-matthew.detail.html",
+      "rmp_rating": 0,
+      "rmp_difficulty": 0,
+      "rmp_would_take_again": null,
+      "rmp_num_ratings": 0,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsscalable_linear_and_nonlinear_solvers_for_multiphysics_problems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsScalable linear and nonlinear solvers for multiphysics problems"
+    }
+  },
+  {
+    "id": "research_area_bioelectrostatics_classical_density_functional_theory_and_molecular_modeling",
+    "type": "research_area",
+    "properties": {
+      "name": "bioelectrostatics, classical density functional theory, and molecular modeling"
+    }
+  },
+  {
+    "id": "research_area_geophysical_modeling_in_crustal_deformation_mantle_convection_and_magma_dynamics",
+    "type": "research_area",
+    "properties": {
+      "name": "geophysical modeling in crustal deformation, mantle convection, and magma dynamics"
+    }
+  },
+  {
+    "id": "research_area_scientific_library_development_and_automated_scientific_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "scientific library development and automated scientific computing"
+    }
+  },
+  {
+    "id": "research_area_libraries_and_code_generation_for_high_performance_computing_and_gpus",
+    "type": "research_area",
+    "properties": {
+      "name": "libraries and code generation for high performance computing and GPUs"
+    }
+  },
+  {
+    "id": "research_area_fem_and_bem_discretizations",
+    "type": "research_area",
+    "properties": {
+      "name": "FEM and BEM discretizations"
+    }
+  },
+  {
+    "id": "course_cda_609_high_perform_computing_1_fall_2026_fall",
+    "type": "course",
+    "properties": {
+      "full_text": "CDA 609—High Perform Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cda_610_high_performance_computing_ii_spring_2026",
+    "type": "course",
+    "properties": {
+      "full_text": "CDA 610—High Performance Computing II (Spring 2026, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_ce_620_high_perform_computing_1_fall_2026_fall_2",
+    "type": "course",
+    "properties": {
+      "full_text": "CE 620—High Perform Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_ce_621_high_perform_computing_2_spring_2026_spri",
+    "type": "course",
+    "properties": {
+      "full_text": "CE 621—High Perform Computing 2 (Spring 2026, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_439",
+    "type": "course",
+    "properties": {
+      "code": "CSE 439",
+      "full_text": "CSE 439—Quantum Computation through Linear Algebra (Fall 2026, Fall 2025, Fall 2024)"
+    }
+  },
+  {
+    "id": "course_cse_547",
+    "type": "course",
+    "properties": {
+      "code": "CSE 547",
+      "full_text": "CSE 547—High Performance Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_548",
+    "type": "course",
+    "properties": {
+      "code": "CSE 548",
+      "full_text": "CSE 548—High Perform Computing 2 (Spring 2026, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_ert_609_high_performance_computing_1_fall_2026_f",
+    "type": "course",
+    "properties": {
+      "full_text": "ERT 609—High Performance Computing 1 (Fall 2026, Fall 2025, Spring 2025, Fall 2024, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_mae_609_high_perform_computing_1_fall_2025_sprin",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 609—High Perform Computing 1 (Fall 2025, Spring 2025, Fall 2024, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_mae_610_high_perform_computing_2_spring_2022",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 610—High Perform Computing 2 (Spring 2022)"
+    }
+  },
+  {
+    "id": "course_mth_667_high_perform_computing_1_fall_2026_fall",
+    "type": "course",
+    "properties": {
+      "full_text": "MTH 667—High Perform Computing 1 (Fall 2026, Fall 2025, Fall 2024, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_phy_515_high_perform_computing_1_fall_2026_fall",
+    "type": "course",
+    "properties": {
+      "full_text": "PHY 515—High Perform Computing 1 (Fall 2026, Fall 2025, Fall 2024, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_phy_516_high_perform_computing_2_spring_2026_spr",
+    "type": "course",
+    "properties": {
+      "full_text": "PHY 516—High Perform Computing 2 (Spring 2026, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_tevfik_kosar",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Tevfik Kosar",
+      "title": "",
+      "email": "tkosar@buffalo.edu",
+      "office": "Contact Information338J Davis HallBuffalo NY, 14260Phone: (716) 645-2323tkosar@buffalo.eduRelated LinksCurriculum VitaeDr. Kosar's WebsiteLinkedIn ProfileGoogle Scholar ProfileData Intensive Distributed Computing Research Lab (DIDCLAB)",
+      "department": "University of Wisconsin-Madison",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/kosar-tevfik.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsdata_clouds",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsData clouds"
+    }
+  },
+  {
+    "id": "research_area_data_intensive_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "data-intensive computing"
+    }
+  },
+  {
+    "id": "research_area_petascale_distributed_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "petascale distributed systems"
+    }
+  },
+  {
+    "id": "research_area_storage_and_i_o_optimization",
+    "type": "research_area",
+    "properties": {
+      "name": "storage and I/O optimization"
+    }
+  },
+  {
+    "id": "course_cse_709",
+    "type": "course",
+    "properties": {
+      "code": "CSE 709",
+      "full_text": "CSE 709—Seminars (Fall 2023, Fall 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_vishnu_lokhande",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Vishnu Lokhande",
+      "title": "",
+      "email": "vishnulo@buffalo.edu",
+      "office": "Contact Information332 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4754vishnulo@buffalo.eduRelated LinksDr. Lokhande's WebsiteGoogle Scholar Profile",
+      "department": "University of Wisconsin-Madison",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lokhande-vishnu.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsoptimization",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsOptimization"
+    }
+  },
+  {
+    "id": "research_area_deep_learning",
+    "type": "research_area",
+    "properties": {
+      "name": "deep learning"
+    }
+  },
+  {
+    "id": "research_area_foundation_models",
+    "type": "research_area",
+    "properties": {
+      "name": "foundation models"
+    }
+  },
+  {
+    "id": "research_area_computer_vision_and_machine_learning",
+    "type": "research_area",
+    "properties": {
+      "name": "computer vision and machine learning"
+    }
+  },
+  {
+    "id": "course_cse_710",
+    "type": "course",
+    "properties": {
+      "code": "CSE 710",
+      "full_text": "CSE 710—Seminars (Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_haonan_lu",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Haonan Lu",
+      "title": "",
+      "email": "haonanlu@buffalo.edu",
+      "office": "Contact Information338M Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4759haonanlu@buffalo.eduRelated LinksDr. Lu's WebsiteGoogle Scholar Profile",
+      "department": "University of Southern California",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lu-haonan.detail.html",
+      "rmp_rating": 1,
+      "rmp_difficulty": 2.5,
+      "rmp_would_take_again": 0,
+      "rmp_num_ratings": 2,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsdistributed_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsDistributed systems"
+    }
+  },
+  {
+    "id": "research_area_databases",
+    "type": "research_area",
+    "properties": {
+      "name": "databases"
+    }
+  },
+  {
+    "id": "faculty_phdphd_xi_lu",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Xi Lu",
+      "title": "",
+      "email": "xlu30@buffalo.edu",
+      "office": "Contact Information517 Baldy HallBuffalo NY, 14260Phone: (716) 645-1485xlu30@buffalo.eduRelated LinksProf. Lu's CV",
+      "department": "Irvine",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lu-xi.detail.html",
+      "rmp_rating": 1,
+      "rmp_difficulty": 2.5,
+      "rmp_would_take_again": 0,
+      "rmp_num_ratings": 2,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicshuman_computer_interaction",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsHuman-Computer Interaction"
+    }
+  },
+  {
+    "id": "research_area_health",
+    "type": "research_area",
+    "properties": {
+      "name": "Health"
+    }
+  },
+  {
+    "id": "research_area_social_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "Social Computing"
+    }
+  },
+  {
+    "id": "research_area_design",
+    "type": "research_area",
+    "properties": {
+      "name": "Design"
+    }
+  },
+  {
+    "id": "faculty_phdphd_kelin_luo",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Kelin Luo",
+      "title": "",
+      "email": "kelinluo@buffalo.edu",
+      "office": "Contact Information306 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-1589kelinluo@buffalo.eduRelated LinksDr. Luo's WebsiteGoogle Scholar Profile",
+      "department": "Xi'an Jiaotong University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/luo-kelin.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicstheoretical_computer_science_and_operational_research_including_discrete_optimization_problems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsTheoretical computer science and operational research, including discrete optimization problems"
+    }
+  },
+  {
+    "id": "research_area_online_algorithms",
+    "type": "research_area",
+    "properties": {
+      "name": "online algorithms"
+    }
+  },
+  {
+    "id": "faculty_phdphd_siwei_lyu",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Siwei Lyu",
+      "title": "",
+      "email": "siweilyu@buffalo.edu",
+      "office": "Contact Information313 Davis HallBuffalo NY, 14260Phone: (716) 645-1587siweilyu@buffalo.eduRelated LinksCurriculum VitaeDr. Lyu's WebsiteGoogle Scholar ProfileUB Media Forensic Lab",
+      "department": "Dartmouth College",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lyu-siwei.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsdigital_media_forensics",
+    "type": "research_area",
+    "properties": {
+      "name": "Research Topicsdigital media forensics"
+    }
+  },
+  {
+    "id": "faculty_phdphd_naeem_maroof",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Naeem Maroof",
+      "title": "",
+      "email": "naeemmar@buffalo.edu",
+      "office": "Contact Information331 Davis HallBuffalo NY, 14260Phone: (716) 645-4732naeemmar@buffalo.eduRelated LinksCurriculum VitaeProf. Maroof's Google Scholar page",
+      "department": "South Korea",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/maroof-naeem.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsembedded_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsEmbedded Systems"
+    }
+  },
+  {
+    "id": "research_area_low_power_wireless_connectivity",
+    "type": "research_area",
+    "properties": {
+      "name": "Low-Power Wireless Connectivity"
+    }
+  },
+  {
+    "id": "research_area_and_digital_design",
+    "type": "research_area",
+    "properties": {
+      "name": "and Digital Design."
+    }
+  },
+  {
+    "id": "course_cse_487",
+    "type": "course",
+    "properties": {
+      "code": "CSE 487",
+      "full_text": "CSE 487—Data Intensive Computing (Fall 2026, Summer 2026, Summer 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_490",
+    "type": "course",
+    "properties": {
+      "code": "CSE 490",
+      "full_text": "CSE 490—Computer Architecture (Summer 2023)"
+    }
+  },
+  {
+    "id": "course_cse_587",
+    "type": "course",
+    "properties": {
+      "code": "CSE 587",
+      "full_text": "CSE 587—Data Intensive Computing (Fall 2026, Summer 2026, Summer 2025, Spring 2025, Fall 2024, Summer 2024, Spring 2024, Fall 2023, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_cse_590",
+    "type": "course",
+    "properties": {
+      "code": "CSE 590",
+      "full_text": "CSE 590—Computer Architecture (Summer 2023)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_eric_mikida",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Eric Mikida",
+      "title": "",
+      "email": "epmikida@buffalo.edu",
+      "office": "Contact Information208 Capen HallBuffalo NY, 14260-2500Phone: (716) 645-4755epmikida@buffalo.eduRelated LinksDr. Mikida's dblp BibliographyDr. Mikida's website",
+      "department": "University of Illinois",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/mikida-eric.detail.html",
+      "rmp_rating": 2.5,
+      "rmp_difficulty": 3.5,
+      "rmp_would_take_again": 25,
+      "rmp_num_ratings": 4,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "faculty_phdphd_russ_miller",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Russ Miller",
+      "title": "",
+      "email": "miller@buffalo.edu",
+      "office": "Contact Information338F Davis HallBuffalo NY, 14260Phone: (716) 645-4737miller@buffalo.eduRelated LinksCurriculum VitaeDr. Miller's WebsiteGoogle Scholar Profile",
+      "department": "Binghamton University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/miller-russ.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicshigh_performance_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsHigh-performance computing"
+    }
+  },
+  {
+    "id": "research_area_parallel_algorithms_and_architectures",
+    "type": "research_area",
+    "properties": {
+      "name": "parallel algorithms and architectures"
+    }
+  },
+  {
+    "id": "research_area_cyberinfrastructure",
+    "type": "research_area",
+    "properties": {
+      "name": "cyberinfrastructure"
+    }
+  },
+  {
+    "id": "research_area_grid_and_cloud_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "grid and cloud computing"
+    }
+  },
+  {
+    "id": "research_area_computational_crystallography",
+    "type": "research_area",
+    "properties": {
+      "name": "computational crystallography"
+    }
+  },
+  {
+    "id": "research_area_molecular_structure_determination",
+    "type": "research_area",
+    "properties": {
+      "name": "molecular structure determination"
+    }
+  },
+  {
+    "id": "research_area_computational_geometry",
+    "type": "research_area",
+    "properties": {
+      "name": "computational geometry"
+    }
+  },
+  {
+    "id": "course_cse_529",
+    "type": "course",
+    "properties": {
+      "code": "CSE 529",
+      "full_text": "CSE 529 Algorithms for Modern Computing Systems Russ Miller",
+      "name": "Algorithms for Modern Computing Systems"
+    }
+  },
+  {
+    "id": "course_cse_633",
+    "type": "course",
+    "properties": {
+      "code": "CSE 633",
+      "full_text": "CSE 633—Parallel Algorithms (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_mostafa_mohammed",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Mostafa Mohammed",
+      "title": "",
+      "email": "mkomohmd@buffalo.edu",
+      "office": "Contact Information327 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-4765mkomohmd@buffalo.edu",
+      "department": "Virginiia Polytechnic Institute",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/mohammed-mostafa.detail.html",
+      "rmp_rating": 0,
+      "rmp_difficulty": 0,
+      "rmp_would_take_again": null,
+      "rmp_num_ratings": 0,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "course_cse_502",
+    "type": "course",
+    "properties": {
+      "code": "CSE 502",
+      "full_text": "CSE 502—Introduction to Graduate Study in Computer Science II (Fall 2026, Fall 2025, Fall 2024)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_ifeoma_nwogu",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Ifeoma Nwogu",
+      "title": "",
+      "email": "inwogu@buffalo.edu",
+      "office": "Contact Information305 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-1588inwogu@buffalo.eduRelated LinksDr. Nwogu's WebsiteGoogle Scholar Profile",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/nwogu-ifeoma.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicshuman_behavior_modeling",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsHuman behavior modeling"
+    }
+  },
+  {
+    "id": "research_area_sign_language_understanding",
+    "type": "research_area",
+    "properties": {
+      "name": "sign language understanding"
+    }
+  },
+  {
+    "id": "research_area_probabilistic_modeling",
+    "type": "research_area",
+    "properties": {
+      "name": "probabilistic modeling"
+    }
+  },
+  {
+    "id": "faculty_phdphd_shamsad_parvin",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Shamsad Parvin",
+      "title": "",
+      "email": "shamsadp@buffalo.edu",
+      "office": "Contact Information351 Davis HallBuffalo NY, 14260Phone: (716) 645-4757shamsadp@buffalo.eduRelated LinksCurriculum VitaeDr. Parvin's WebsiteGoogle Scholar Profile",
+      "department": "Japan",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/parvin-shamsad.detail.html"
+    }
+  },
+  {
+    "id": "research_area_wireless_communications",
+    "type": "research_area",
+    "properties": {
+      "name": "wireless communications"
+    }
+  },
+  {
+    "id": "research_area_wireless_sensor_network",
+    "type": "research_area",
+    "properties": {
+      "name": "wireless sensor network"
+    }
+  },
+  {
+    "id": "research_area_routing_protocol",
+    "type": "research_area",
+    "properties": {
+      "name": "routing protocol"
+    }
+  },
+  {
+    "id": "research_area_cognitive_radio_network",
+    "type": "research_area",
+    "properties": {
+      "name": "cognitive radio network"
+    }
+  },
+  {
+    "id": "research_area_software_defined_radio",
+    "type": "research_area",
+    "properties": {
+      "name": "software-defined radio"
+    }
+  },
+  {
+    "id": "faculty_phdphd_chunming_qiao",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Chunming Qiao",
+      "title": "",
+      "email": "qiao@buffalo.edu",
+      "office": "Contact Information312 Davis HallBuffalo NY, 14260Phone: (716) 645-4751qiao@buffalo.eduRelated LinksDr. Qiao's WebsiteGoogle Scholar Profile",
+      "department": "University of Pittsburgh",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/qiao-chunming.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsfuture_generation_communication_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsFuture generation communication systems"
+    }
+  },
+  {
+    "id": "research_area_optical_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "optical networks"
+    }
+  },
+  {
+    "id": "research_area_survivable_resilient_protocols",
+    "type": "research_area",
+    "properties": {
+      "name": "survivable/resilient protocols"
+    }
+  },
+  {
+    "id": "research_area_wireless_and_mobile_networks_including_sensor_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "wireless and mobile networks (including sensor networks)"
+    }
+  },
+  {
+    "id": "course_cse_620",
+    "type": "course",
+    "properties": {
+      "code": "CSE 620",
+      "full_text": "CSE 620—Adv Network Concepts (Fall 2025, Fall 2024)"
+    }
+  },
+  {
+    "id": "course_cse_740",
+    "type": "course",
+    "properties": {
+      "code": "CSE 740",
+      "full_text": "CSE 740 Seminar: Connected and Autonomous Vehicles Chunming Qiao",
+      "name": "Seminar: Connected and Autonomous Vehicles"
+    }
+  },
+  {
+    "id": "faculty_phdphd_bina_ramamurthy",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Bina Ramamurthy",
+      "title": "",
+      "email": "bina@buffalo.edu",
+      "office": "",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/ramamurthy-bina.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicscloud_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsCloud computing"
+    }
+  },
+  {
+    "id": "research_area_computer_architecture",
+    "type": "research_area",
+    "properties": {
+      "name": "computer architecture"
+    }
+  },
+  {
+    "id": "research_area_parallel_processing",
+    "type": "research_area",
+    "properties": {
+      "name": "parallel processing"
+    }
+  },
+  {
+    "id": "course_cse_406",
+    "type": "course",
+    "properties": {
+      "code": "CSE 406",
+      "full_text": "CSE 406—Blockchain, Cryptocurrency and Decentralized Finance System (Spring 2026)"
+    }
+  },
+  {
+    "id": "course_cse_426",
+    "type": "course",
+    "properties": {
+      "code": "CSE 426",
+      "full_text": "CSE 426—Blockchain Application Development (Spring 2026, Spring 2025, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_526",
+    "type": "course",
+    "properties": {
+      "code": "CSE 526",
+      "full_text": "CSE 526—Blockchain Application Development (Spring 2026, Spring 2025, Fall 2023, Spring 2023, Fall 2022, Spring 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_eas_345_introduction_to_data_science_fall_2021",
+    "type": "course",
+    "properties": {
+      "full_text": "EAS 345—Introduction to Data Science (Fall 2021)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_nalini_ratha",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Nalini Ratha",
+      "title": "",
+      "email": "nratha@buffalo.edu",
+      "office": "Contact Information113K Davis HallBuffalo NY, 14260Phone: (716) 645-1564nratha@buffalo.eduRelated LinksGoogle Scholar Profile",
+      "department": "Michigan State University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ratha-nalini.detail.html"
+    }
+  },
+  {
+    "id": "research_area_biometrics_and_fairness",
+    "type": "research_area",
+    "properties": {
+      "name": "biometrics and fairness"
+    }
+  },
+  {
+    "id": "research_area_and_trust_in_ai",
+    "type": "research_area",
+    "properties": {
+      "name": "and trust in AI"
+    }
+  },
+  {
+    "id": "course_cse_428",
+    "type": "course",
+    "properties": {
+      "code": "CSE 428",
+      "full_text": "CSE 428—Introduction to Digital Image Processing (Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_528",
+    "type": "course",
+    "properties": {
+      "code": "CSE 528",
+      "full_text": "CSE 528—Introduction to Digital Image Processing (Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_666",
+    "type": "course",
+    "properties": {
+      "code": "CSE 666",
+      "full_text": "CSE 666—Biometrics Image Analysis (Fall 2026, Fall 2025, Fall 2024, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_ken_regan",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Ken Regan",
+      "title": "",
+      "email": "regan@buffalo.edu",
+      "office": "Contact Information326 Davis HallBuffalo NY, 14260Phone: (716) 645-4738regan@buffalo.eduRelated LinksGödel's Lost Letter and P=NPDr. Regan's WebsiteGoogle Scholar Profile",
+      "department": "Oxford University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/regan-ken.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsmathematical_logic",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsMathematical logic"
+    }
+  },
+  {
+    "id": "research_area_theoretical_computer_science",
+    "type": "research_area",
+    "properties": {
+      "name": "theoretical computer science"
+    }
+  },
+  {
+    "id": "course_cse_491",
+    "type": "course",
+    "properties": {
+      "code": "CSE 491",
+      "full_text": "CSE 491—Introduction to the Theory of Computation (Fall 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_596",
+    "type": "course",
+    "properties": {
+      "code": "CSE 596",
+      "full_text": "CSE 596 Theory of Computation Kenneth Regan",
+      "name": "Theory of Computation"
+    }
+  },
+  {
+    "id": "course_cse_707",
+    "type": "course",
+    "properties": {
+      "code": "CSE 707",
+      "full_text": "CSE 707—Seminars (Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_a_erdem_sariyuce",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD A. Erdem Sariyuce",
+      "title": "",
+      "email": "erdem@buffalo.edu",
+      "office": "Contact Information323 Davis HallBuffalo NY, 14260Phone: (716) 645-1592erdem@buffalo.eduRelated LinksDr. Sariyuce's WebsiteGoogle Scholar Profile",
+      "department": "The Ohio State University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/sariyuce-a-erdem.detail.html",
+      "rmp_rating": 3,
+      "rmp_difficulty": 3.2,
+      "rmp_would_take_again": 0,
+      "rmp_num_ratings": 5,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_topicsgraph_mining",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsGraph mining"
+    }
+  },
+  {
+    "id": "research_area_social_network_analysis",
+    "type": "research_area",
+    "properties": {
+      "name": "social network analysis"
+    }
+  },
+  {
+    "id": "research_area_network_science",
+    "type": "research_area",
+    "properties": {
+      "name": "network science"
+    }
+  },
+  {
+    "id": "research_area_temporal_network_analysis",
+    "type": "research_area",
+    "properties": {
+      "name": "temporal network analysis"
+    }
+  },
+  {
+    "id": "research_area_combinatorial_scientific_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "combinatorial scientific computing"
+    }
+  },
+  {
+    "id": "research_area_stream_processing",
+    "type": "research_area",
+    "properties": {
+      "name": "stream processing"
+    }
+  },
+  {
+    "id": "research_area_distributed_and_parallel_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "distributed and parallel computing"
+    }
+  },
+  {
+    "id": "course_cse_601",
+    "type": "course",
+    "properties": {
+      "code": "CSE 601",
+      "full_text": "CSE 601—Data Mining and Bioinformatics (Fall 2023, Fall 2022)"
+    }
+  },
+  {
+    "id": "course_cse_640",
+    "type": "course",
+    "properties": {
+      "code": "CSE 640",
+      "full_text": "CSE 640—Graph Mining and Management (Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_kris_schindler",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Kris Schindler",
+      "title": "",
+      "email": "kds@buffalo.edu",
+      "office": "Contact Information346 Davis HallBuffalo NY, 14260Phone: (716) 645-3185kds@buffalo.eduRelated TopicsDr. Schindler's Website",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/schindler-kris.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicscomputer_architecture",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsComputer architecture"
+    }
+  },
+  {
+    "id": "research_area_vlsi_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "VLSI systems"
+    }
+  },
+  {
+    "id": "course_cse_241",
+    "type": "course",
+    "properties": {
+      "code": "CSE 241",
+      "full_text": "CSE 241: Digital Systems"
+    }
+  },
+  {
+    "id": "course_cse_379",
+    "type": "course",
+    "properties": {
+      "code": "CSE 379",
+      "full_text": "CSE 379—Introduction to Microprocessors (Summer 2026, Spring 2026, Summer 2025, Spring 2025, Summer 2024, Spring 2024, Summer 2023, Spring 2023, Summer 2022, Spring 2022, Summer 2021)"
+    }
+  },
+  {
+    "id": "course_cse_450",
+    "type": "course",
+    "properties": {
+      "code": "CSE 450",
+      "full_text": "CSE 450—Hardware/Software Integrated Systems Design I (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_453",
+    "type": "course",
+    "properties": {
+      "code": "CSE 453",
+      "full_text": "CSE 453—Hardware/Software Integrated Systems Design 2 (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "course_eas_198_ub_seminar_spring_2026_spring_2025_fall",
+    "type": "course",
+    "properties": {
+      "full_text": "EAS 198—UB Seminar (Spring 2026, Spring 2025, Fall 2024, Fall 2023, Fall 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_ramalingam_sridhar",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Ramalingam Sridhar",
+      "title": "",
+      "email": "rsridhar@buffalo.edu",
+      "office": "Contact Information338K Davis HallBuffalo NY, 14260Phone: (716) 645-3186rsridhar@buffalo.eduRelated LinksDr. Sridhar's WebsiteGoogle Scholar ProfileHigh Performance VLSI Systems and Architecture Laboratory",
+      "department": "WA",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/sridhar-ramalingam.detail.html"
+    }
+  },
+  {
+    "id": "research_area_embedded_technologies",
+    "type": "research_area",
+    "properties": {
+      "name": "embedded technologies"
+    }
+  },
+  {
+    "id": "research_area_vlsi_circuits_and_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "VLSI circuits and systems"
+    }
+  },
+  {
+    "id": "research_area_wireless_networks_and_security",
+    "type": "research_area",
+    "properties": {
+      "name": "wireless networks and security"
+    }
+  },
+  {
+    "id": "course_cse_493",
+    "type": "course",
+    "properties": {
+      "code": "CSE 493",
+      "full_text": "CSE 493—Introduction to VLSI Electronics (Fall 2026, Fall 2025, Fall 2024, Fall 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_593",
+    "type": "course",
+    "properties": {
+      "code": "CSE 593",
+      "full_text": "CSE 593 Introduction to VLSI Electronics Ramalingam Sridhar",
+      "name": "Introduction to VLSI Electronics"
+    }
+  },
+  {
+    "id": "faculty_phdphd_rohini_srihari",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Rohini Srihari",
+      "title": "",
+      "email": "rohini@buffalo.edu",
+      "office": "Contact Information338C Davis HallBuffalo NY, 14260Phone: (716) 645-1602rohini@buffalo.eduRelated LinksDr. Srihari's WebsiteGoogle Scholar Profile",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/srihari-rohini.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsinformation_extraction",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsInformation extraction"
+    }
+  },
+  {
+    "id": "research_area_information_retrieval",
+    "type": "research_area",
+    "properties": {
+      "name": "information retrieval"
+    }
+  },
+  {
+    "id": "research_area_multimedia_information_retrieval",
+    "type": "research_area",
+    "properties": {
+      "name": "multimedia information retrieval"
+    }
+  },
+  {
+    "id": "research_area_text_mining",
+    "type": "research_area",
+    "properties": {
+      "name": "text mining"
+    }
+  },
+  {
+    "id": "course_cse_635",
+    "type": "course",
+    "properties": {
+      "code": "CSE 635",
+      "full_text": "CSE 635—Natural Language Processing and Text Mining (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_ryan_st_pierre",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Ryan St. Pierre",
+      "title": "",
+      "email": "ryans@buffalo.edu",
+      "office": "Contact Information244 Bell HallBuffalo NY, 14260Phone: (716) 645-1451ryans@buffalo.eduRelated LinksRobot Form and Function Lab WebsiteGoogle Scholar Profile",
+      "department": "University of Maryland",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/mechanical-aerospace/profiles/st-pierre-ryan.detail.html",
+      "rmp_rating": 2.9,
+      "rmp_difficulty": 3.6,
+      "rmp_would_take_again": 20,
+      "rmp_num_ratings": 44,
+      "rmp_tags": []
+    }
+  },
+  {
+    "id": "research_area_research_interestsmicrorobots_insect_biomechanics_and_mems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research InterestsMicrorobots, insect biomechanics, and MEMS"
+    }
+  },
+  {
+    "id": "course_mae_334_mechanical_and_aerospace_engineering_lab_i",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 334—Mechanical and Aerospace Engineering Lab I (Spring 2026, Spring 2025, Spring 2024, Spring 2023)"
+    }
+  },
+  {
+    "id": "course_mae_476_mechatronics_fall_2026_fall_2025_fall_2",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 476—Mechatronics (Fall 2026, Fall 2025, Fall 2024, Fall 2023)"
+    }
+  },
+  {
+    "id": "course_mae_500_special_topics_spring_2022",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 500—Special Topics (Spring 2022)"
+    }
+  },
+  {
+    "id": "course_mae_505_special_topics_fall_2022_fall_2021",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 505—Special Topics (Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_mae_576_mechatronics_fall_2026_fall_2025_fall_2",
+    "type": "course",
+    "properties": {
+      "full_text": "MAE 576—Mechatronics (Fall 2026, Fall 2025, Fall 2024, Fall 2023)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_satish_tripathi",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Satish Tripathi",
+      "title": "",
+      "email": "president@buffalo.edu",
+      "office": "Contact Information501 Capen HallBuffalo NY, 14260Phone: (716) 645-2901president@buffalo.eduRelated LinksGoogle Scholar Profile",
+      "department": "University of Toronto",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/tripathi-satish.detail.html"
+    }
+  },
+  {
+    "id": "faculty_phdphd_shambhu_upadhyaya",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Shambhu Upadhyaya",
+      "title": "",
+      "email": "shambhu@buffalo.edu",
+      "office": "Contact Information329 Davis HallBuffalo NY, 14260Phone: (716) 645-3183shambhu@buffalo.eduRelated LinksCurriculum VitaeDr. Upadhyaya's WebsiteGoogle Scholar ProfileCenter of Excellence in Information Systems Assurance and Research in Education (CEISARE)",
+      "department": "Australia",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/upadhyaya-shambhu.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsbehavioral_biometrics",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsBehavioral biometrics"
+    }
+  },
+  {
+    "id": "research_area_computer_security",
+    "type": "research_area",
+    "properties": {
+      "name": "computer security"
+    }
+  },
+  {
+    "id": "research_area_distributed_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "distributed systems"
+    }
+  },
+  {
+    "id": "research_area_fault_tolerant_computing_hardware_software",
+    "type": "research_area",
+    "properties": {
+      "name": "fault-tolerant computing (hardware/software)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_alina_vereshchaka",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Alina Vereshchaka",
+      "title": "",
+      "email": "avereshc@buffalo.edu",
+      "office": "Contact Information350 Davis HallBuffalo NY, 14260Phone: (716) 645-1586avereshc@buffalo.eduRelated LinksDr. Vereshchaka's WebsiteDr. Vereshchaka's dblp Computer Science Bibliography",
+      "department": "University at Buffalo",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/vereshchaka-alina.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsoptimal_control_in_complex_systems_including_social_behavior_modeling_deep_reinforcement_learning_multi_agent_settings_deep_learning_adversarial_machine_learning_transportation_and_large_scale_social_system_dynamics",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsOptimal control in complex systems, including social behavior modeling, deep reinforcement learning, multi-agent settings, deep learning, adversarial machine learning, transportation and large-scale social system dynamics"
+    }
+  },
+  {
+    "id": "course_cse_446",
+    "type": "course",
+    "properties": {
+      "code": "CSE 446",
+      "full_text": "CSE 446—Reinforcement Learning (Fall 2026, Spring 2026, Fall 2025, Spring 2025, Fall 2024, Spring 2024, Spring 2023, Fall 2022, Spring 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_546",
+    "type": "course",
+    "properties": {
+      "code": "CSE 546",
+      "full_text": "CSE 546 Reinforcement Learning Alina Vereshchaka",
+      "name": "Reinforcement Learning"
+    }
+  },
+  {
+    "id": "course_cse_616",
+    "type": "course",
+    "properties": {
+      "code": "CSE 616",
+      "full_text": "CSE 616—Multiagent Systems (Fall 2024, Fall 2022)"
+    }
+  },
+  {
+    "id": "course_eas_595_special_topics_fall_2021",
+    "type": "course",
+    "properties": {
+      "full_text": "EAS 595—Special Topics (Fall 2021)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_chen_wang",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Chen Wang",
+      "title": "",
+      "email": "cwx@buffalo.edu",
+      "office": "Contact Information304 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-0566cwx@buffalo.eduRelated LinksDr. Wang's WebsiteGoogle Scholar ProfileSpatial AI and Robotics Lab (SAIR Lab)",
+      "department": "Nanyang Technological University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/wang-chen.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsspatial_ai_and_robotics",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsSpatial AI and Robotics"
+    }
+  },
+  {
+    "id": "faculty_phdphd_yaxiong_xie",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Yaxiong Xie",
+      "title": "",
+      "email": "yaxiongx@buffalo.edu",
+      "office": "Contact Information321 Davis HallBuffalo NY, 14260-2500Phone: (716) 645-0216yaxiongx@buffalo.eduRelated LinksDr. Xie's WebsiteGoogle Scholar Profile",
+      "department": "Nanyang Technological University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/xie-yaxiong.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsnext_generation_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsNext-generation networks"
+    }
+  },
+  {
+    "id": "research_area_edge_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "edge computing"
+    }
+  },
+  {
+    "id": "research_area_artificial_intelligence_of_things",
+    "type": "research_area",
+    "properties": {
+      "name": "artificial intelligence of things"
+    }
+  },
+  {
+    "id": "faculty_phdphd_wenyao_xu",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Wenyao Xu",
+      "title": "",
+      "email": "wenyaoxu@buffalo.edu",
+      "office": "Contact Information330 Davis HallBuffalo NY, 14260Phone: (716) 645-4748wenyaoxu@buffalo.eduRelated LinksDr. Xu's WebsiteGoogle Scholar ProfileEmbedded Sensing and Computing (ESC) Lab",
+      "department": "Los Angeles",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/xu-wenyao.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsembedded_and_cyber_physical_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsEmbedded and cyber-physical systems"
+    }
+  },
+  {
+    "id": "research_area_body_sensor_networks",
+    "type": "research_area",
+    "properties": {
+      "name": "body sensor networks"
+    }
+  },
+  {
+    "id": "research_area_biomedical_signal_analytics",
+    "type": "research_area",
+    "properties": {
+      "name": "biomedical signal analytics"
+    }
+  },
+  {
+    "id": "research_area_telemedicine",
+    "type": "research_area",
+    "properties": {
+      "name": "telemedicine"
+    }
+  },
+  {
+    "id": "faculty_phdphd_qianchuan_ye",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Qianchuan Ye",
+      "title": "",
+      "email": "qcye@buffalo.edu",
+      "office": "Contact Information214B Capen HallBuffalo NY, 14260qcye@buffalo.eduRelated LinksCurriculum VitaeProf. Ye's websiteProf. Ye's Google Scholar page",
+      "department": "Purdue University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ye-qianchuan.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsinteractive_proof_assistants",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsInteractive proof assistants"
+    }
+  },
+  {
+    "id": "research_area_type_theory_and_programming_languages",
+    "type": "research_area",
+    "properties": {
+      "name": "type theory and programming languages"
+    }
+  },
+  {
+    "id": "research_area_program_verification_and_synthesis",
+    "type": "research_area",
+    "properties": {
+      "name": "program verification and synthesis"
+    }
+  },
+  {
+    "id": "faculty_phdphd_junsong_yuan",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Junsong Yuan",
+      "title": "",
+      "email": "jsyuan@buffalo.edu",
+      "office": "Contact Information338H Davis HallBuffalo NY, 14260Phone: (716) 645-0562jsyuan@buffalo.eduRelated LinksCurriculum VitaeDr. Yuan's WebsiteGoogle Scholar ProfileVisual Computing Lab",
+      "department": "Northwestern University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/yuan-junsong.detail.html"
+    }
+  },
+  {
+    "id": "research_area_video_analytics",
+    "type": "research_area",
+    "properties": {
+      "name": "video analytics"
+    }
+  },
+  {
+    "id": "faculty_phdphd_zhuoyue_zhao",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Zhuoyue Zhao",
+      "title": "",
+      "email": "zzhao35@buffalo.edu",
+      "office": "Contact Information338I Davis HallBuffalo NY, 14260Phone: (716) 645-4735zzhao35@buffalo.eduRelated LinksDr. Zhao's WebsiteGoogle Scholar Profile",
+      "department": "University of Utah",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/zhao-zhuoyue.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsdatabase_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsDatabase systems"
+    }
+  },
+  {
+    "id": "research_area_security",
+    "type": "research_area",
+    "properties": {
+      "name": "security"
+    }
+  },
+  {
+    "id": "course_cse_662",
+    "type": "course",
+    "properties": {
+      "code": "CSE 662",
+      "full_text": "CSE 662—Languages and Runtimes for Big Data (Fall 2024, Fall 2023)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_lukasz_luke_ziarek",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Lukasz (Luke) Ziarek",
+      "title": "",
+      "email": "lziarek@buffalo.edu",
+      "office": "Contact Information338E Davis HallBuffalo NY, 14260Phone: (716) 645-1596lziarek@buffalo.eduRelated LinksCurriculum VitaeDr. Ziarek's WebsiteGoogle Scholar Profile",
+      "department": "Purdue University",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ziarek-lukasz-luke.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsconcurrency_parallelism",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsConcurrency/parallelism"
+    }
+  },
+  {
+    "id": "research_area_real_time_java",
+    "type": "research_area",
+    "properties": {
+      "name": "real-time Java"
+    }
+  },
+  {
+    "id": "research_area_session_types_for_distributed_systems",
+    "type": "research_area",
+    "properties": {
+      "name": "session types for distributed systems"
+    }
+  },
+  {
+    "id": "research_area_visual_debugging",
+    "type": "research_area",
+    "properties": {
+      "name": "visual debugging"
+    }
+  },
+  {
+    "id": "course_cse_605",
+    "type": "course",
+    "properties": {
+      "code": "CSE 605",
+      "full_text": "CSE 605—Advanced Concepts in Programming Languages (Fall 2023, Fall 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "faculty_phdphd_jaroslaw_jaric_zola",
+    "type": "faculty",
+    "properties": {
+      "name": "PhDPhD Jaroslaw (Jaric) Zola",
+      "title": "",
+      "email": "jzola@buffalo.edu",
+      "office": "Contact Information209 Capen HallBuffalo NY, 14260Phone: (716) 645-3187jzola@buffalo.eduRelated LinksCurriculum VitaeDr. Zola's WebsiteGoogle Scholar ProfileScalable Computing Research (SCoRe) Group",
+      "department": "France",
+      "profile_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/zola-jaroslaw-jaric.detail.html"
+    }
+  },
+  {
+    "id": "research_area_research_topicsscalable_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "Research TopicsScalable computing"
+    }
+  },
+  {
+    "id": "research_area_high_performance_and_parallel_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "high performance and parallel computing"
+    }
+  },
+  {
+    "id": "research_area_data_driven_scientific_computing",
+    "type": "research_area",
+    "properties": {
+      "name": "data-driven scientific computing"
+    }
+  },
+  {
+    "id": "course_bmi_503_biomedical_informatics_fall_2021",
+    "type": "course",
+    "properties": {
+      "full_text": "BMI 503—Biomedical Informatics (Fall 2021)"
+    }
+  },
+  {
+    "id": "course_bmi_510_bmi_journal_club_seminars_and_research_pr",
+    "type": "course",
+    "properties": {
+      "full_text": "BMI 510—BMI Journal Club, Seminars and Research Practicum (Fall 2021)"
+    }
+  },
+  {
+    "id": "course_bmi_577_processing_of_strings_and_sequences_sprin",
+    "type": "course",
+    "properties": {
+      "full_text": "BMI 577—Processing of Strings and Sequences (Spring 2022)"
+    }
+  },
+  {
+    "id": "course_bmi_610_research_spring_2026_spring_2025_spring",
+    "type": "course",
+    "properties": {
+      "full_text": "BMI 610—Research (Spring 2026, Spring 2025, Spring 2024, Spring 2023, Spring 2022, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_bmi_710_mentored_research_rotation_fall_2021",
+    "type": "course",
+    "properties": {
+      "full_text": "BMI 710—Mentored Research Rotation (Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_470",
+    "type": "course",
+    "properties": {
+      "code": "CSE 470",
+      "full_text": "CSE 470—Introduction to Parallel and Distributed Processing (Fall 2024, Fall 2023, Fall 2021)"
+    }
+  },
+  {
+    "id": "course_cse_477",
+    "type": "course",
+    "properties": {
+      "code": "CSE 477",
+      "full_text": "CSE 477—Processing of Strings and Sequences (Spring 2026, Spring 2024)"
+    }
+  },
+  {
+    "id": "course_cse_570",
+    "type": "course",
+    "properties": {
+      "code": "CSE 570",
+      "full_text": "CSE 570 Introduction to Parallel and Distributed Processing Jaric Zola",
+      "name": "Introduction to Parallel and Distributed Processing"
+    }
+  },
+  {
+    "id": "course_cse_577",
+    "type": "course",
+    "properties": {
+      "code": "CSE 577",
+      "full_text": "CSE 577—Processing of Strings and Sequences (Spring 2022)"
+    }
+  },
+  {
+    "id": "course_cse_603",
+    "type": "course",
+    "properties": {
+      "code": "CSE 603",
+      "full_text": "CSE 603—Parallel and Distributed Processing (Spring 2024, Spring 2022)"
+    }
+  },
+  {
+    "id": "research_topic_research",
+    "type": "research_topic",
+    "properties": {
+      "name": "Research",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research.html",
+      "description": "Our faculty and students actively work on projects covering a broad range of exciting, cutting-edge topics including AI, big data, bioinformatics, cloud services, computing research, crypto-currency, cyber security, machine learning, Internet of Things, self-driving cars, smartphones, and 5G wireless."
+    }
+  },
+  {
+    "id": "research_topic_10_27_25research",
+    "type": "research_topic",
+    "properties": {
+      "name": "10/27/25Research",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research.html"
+    }
+  },
+  {
+    "id": "research_topic_research_areas",
+    "type": "research_topic",
+    "properties": {
+      "name": "Research Areas",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas.html",
+      "description": "Word cloud describing CSE research areas. The relative relative word sizes represent the number of faculty working in each area. Photo credit: Christian Miller\nArtificial Intelligence is transforming our world, and can help solve complex problems in health care, manufacturing education and countless other industries.\nOur researchers make systems work better, and enhance the performance of mobile computing, robotics, networks, high-performance computing and several other areas.\nComputer science a"
+    }
+  },
+  {
+    "id": "research_topic_research_centers_institutes_labs_and_groups",
+    "type": "research_topic",
+    "properties": {
+      "name": "Research Centers, Institutes, Labs and Groups",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-centers-institutes-labs-and-groups.html",
+      "description": "The CRA supports the CSRankings report because its evaluative criteria meet the 'GOTO' standard:\nGood data. Data have been cleaned and curated.\nOpen. Data available, regarding attributes measured, at least for verification.\nTransparent. Process and methodologies are entirely transparent.\nObjective. Based on measurable attributes.\nFor more details, see Department Rankings, by H.V. Jagadish."
+    }
+  },
+  {
+    "id": "research_topic_research_highlights",
+    "type": "research_topic",
+    "properties": {
+      "name": "Research Highlights",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-highlights.html",
+      "description": "The CRA supports the CSRankings report because its evaluative criteria meet the 'GOTO' standard:\nGood data. Data have been cleaned and curated.\nOpen. Data available, regarding attributes measured, at least for verification.\nTransparent. Process and methodologies are entirely transparent.\nObjective. Based on measurable attributes.\nFor more details, see Department Rankings, by H.V. Jagadish."
+    }
+  },
+  {
+    "id": "research_topic_research_policies",
+    "type": "research_topic",
+    "properties": {
+      "name": "Research Policies",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-policies.html",
+      "description": "The CRA supports the CSRankings report because its evaluative criteria meet the 'GOTO' standard:\nGood data. Data have been cleaned and curated.\nOpen. Data available, regarding attributes measured, at least for verification.\nTransparent. Process and methodologies are entirely transparent.\nObjective. Based on measurable attributes.\nFor more details, see Department Rankings, by H.V. Jagadish."
+    }
+  },
+  {
+    "id": "research_topic_research_tools",
+    "type": "research_topic",
+    "properties": {
+      "name": "Research Tools",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-tools.html",
+      "description": "The CRA supports the CSRankings report because its evaluative criteria meet the 'GOTO' standard:\nGood data. Data have been cleaned and curated.\nOpen. Data available, regarding attributes measured, at least for verification.\nTransparent. Process and methodologies are entirely transparent.\nObjective. Based on measurable attributes.\nFor more details, see Department Rankings, by H.V. Jagadish."
+    }
+  },
+  {
+    "id": "research_topic_technical_reports",
+    "type": "research_topic",
+    "properties": {
+      "name": "Technical Reports",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/technical-reports.html",
+      "description": "Departmental technical reports may include faculty research work, doctoral dissertations, master's theses, and other student research recommended by faculty for publication.\n| TR # | Technical Report |\n|---|---|\n| 2026-06 | Sivakumar, Krishna. An On-Disk Datalog Engine, January 30, 2026. |\n| 2026-05 | Huynh, Anthony. The Impact of Precision on Algebraic System Solvers, January 30, 2026. |\n| 2026-03 | Ranga, Tanvi . TOWARD MULTIMODAL DEEPFAKE DETECTION VIA PHONEME-TEMPORAL AND IDENTITY-DYNAMIC AN"
+    }
+  },
+  {
+    "id": "research_topic_artificial_intelligence",
+    "type": "research_topic",
+    "properties": {
+      "name": "Artificial Intelligence",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence.html",
+      "description": "The CRA supports the CSRankings report because its evaluative criteria meet the 'GOTO' standard:\nGood data. Data have been cleaned and curated.\nOpen. Data available, regarding attributes measured, at least for verification.\nTransparent. Process and methodologies are entirely transparent.\nObjective. Based on measurable attributes.\nFor more details, see Department Rankings, by H.V. Jagadish."
+    }
+  },
+  {
+    "id": "research_topic_artificial_intelligence_and_machine_learning_and_data_mining",
+    "type": "research_topic",
+    "properties": {
+      "name": "Artificial Intelligence and Machine Learning and Data Mining",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence/artificial-intelligence-and-machine-learning-and-data-mining.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Artificial Intelligence and Machine Learning and Data Mining research community expands the state of the art at these, the field's most prestigious and selective conferences:\nArtificial Intelligence (AI) researchers now predict that computers will be able to perform tasks that were once considered the prerogative of human beings.\nThey include tasks such as driving trucks, translating languages, writing high school essay"
+    }
+  },
+  {
+    "id": "research_topic_computer_vision",
+    "type": "research_topic",
+    "properties": {
+      "name": "Computer Vision",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence/computer-vision.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Computer Vision research community expands the state of the art at these, the field's most prestigious and selective conferences:\nAlgorithms for computer vision have a close relationship to methods of pattern recognition and machine learning."
+    }
+  },
+  {
+    "id": "research_topic_databases_and_data_science",
+    "type": "research_topic",
+    "properties": {
+      "name": "Databases and Data Science",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence/databases-and-data-science.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Databases and Data Science research community expands the state of the art at these, the field's most prestigious and selective conferences:\nACM Special Interest Groups on Management of Data (SIGMOD)\nThe Databases and Data Science Group enjoys getting out for annual nature hikes.\nWe find interesting destinations in Secret Places: Scenic Treasures of Western New York and Southern Ontario, written by the late Bruce Kershn"
+    }
+  },
+  {
+    "id": "research_topic_information_integrity",
+    "type": "research_topic",
+    "properties": {
+      "name": "Information Integrity",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence/information-integrity.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Information Integrity research community expands the state of the art at these, the field's most prestigious and selective conferences:\nOne of the biggest challenges we face in society today is ensuring that the information that we depend on in almost every facet of our lives is accurate and trustworthy. Wide-spread distortions of the truth, in the form of misinformation, disinformation, and malinformation, undermine pu"
+    }
+  },
+  {
+    "id": "research_topic_natural_language_processing",
+    "type": "research_topic",
+    "properties": {
+      "name": "Natural Language Processing",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence/natural-language-processing.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Natural Language Processing research community expands the state of the art at these, the field's most prestigious and selective conferences:\nFocuses on developing fundamental techniques, prototype systems and applications in natural language processing and information retrieval."
+    }
+  },
+  {
+    "id": "research_topic_systems",
+    "type": "research_topic",
+    "properties": {
+      "name": "Systems",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems.html",
+      "description": "The CRA supports the CSRankings report because its evaluative criteria meet the 'GOTO' standard:\nGood data. Data have been cleaned and curated.\nOpen. Data available, regarding attributes measured, at least for verification.\nTransparent. Process and methodologies are entirely transparent.\nObjective. Based on measurable attributes.\nFor more details, see Department Rankings, by H.V. Jagadish."
+    }
+  },
+  {
+    "id": "research_topic_computer_architecture_and_hardware",
+    "type": "research_topic",
+    "properties": {
+      "name": "Computer Architecture and Hardware",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/computer-architecture-and-hardware.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Computer Architecture and Hardware research community expands the state of the art at these, the field's most prestigious and selective conferences:\nHardware and software issues from the circuit to the system have three main foci: Very Large Scale Integration (VLSI) circuits and systems, computer architecture, and computer security.\nVLSI includes circuits and systems design, systems on chip, testing, computer-aided desi"
+    }
+  },
+  {
+    "id": "research_topic_distributed_systems_and_networks",
+    "type": "research_topic",
+    "properties": {
+      "name": "Distributed Systems and Networks",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/distributed-systems-and-networks.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Distributed Systems and Networks research community expands the state of the art at these, the field's most prestigious and selective conferences:\nACM Conference on emerging Networking EXperiments and Technologies (CoNEXT)\nACM Internet Measurement Conference (IMC)\nACM Special Interest Group on Data Communication (SIGCOMM)\nACM Symposium on Operating Systems Principles (SOSP)\nIEEE Conference on Computer Communications (IN"
+    }
+  },
+  {
+    "id": "research_topic_edge_computing_and_embedded_systems_and_robotics",
+    "type": "research_topic",
+    "properties": {
+      "name": "Edge Computing and Embedded Systems and Robotics",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/edge-computing-and-embedded-systems-and-robotics.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Edge Computing and Embedded Systems and Robotics research community expands the state of the art at these, the field's most prestigious and selective conferences:\nHardware and software co-design on embedded/ASIC computing performance optimization."
+    }
+  },
+  {
+    "id": "research_topic_high_performance_computing",
+    "type": "research_topic",
+    "properties": {
+      "name": "High-Performance Computing",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/high-performance-computing.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The High-Performance Computing research community expands the state of the art at these, the field's most prestigious and selective conferences:\nFocuses on efficient experimental and theoretical solutions to problems on state-of-the-art computational systems consisting of large numbers of computational elements, including clouds, clusters, grids, networks-of-workstations, massively parallel supercomputers, and GPU-based sys"
+    }
+  },
+  {
+    "id": "research_topic_mobile_computing",
+    "type": "research_topic",
+    "properties": {
+      "name": "Mobile Computing",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/mobile-computing.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Mobile Computing research community expands the state of the art at these, the field's most prestigious and selective conferences:\nACM Annual International Conference on Mobile Computing and Networking (MobiCom)\nACM Conference on Embedded Networked Sensor Systems (SenSys)\nACM International Conference on Mobile Systems, Applications, and Services (MobiSys)\nACM International Symposium on Mobile Ad Hoc Networking and Compu"
+    }
+  },
+  {
+    "id": "research_topic_operating_systems",
+    "type": "research_topic",
+    "properties": {
+      "name": "Operating Systems",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/operating-systems.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Operating Systems research community expands the state of the art at these, the field's most prestigious and selective conferences:\nFocuses on developing innovative system software and programming techniques to manage computer hardware, software resources, and common software-mediated services."
+    }
+  },
+  {
+    "id": "research_topic_programming_languages_and_software_engineering",
+    "type": "research_topic",
+    "properties": {
+      "name": "Programming Languages and Software Engineering",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/programming-languages-and-software-engineering.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Programming Languages and Software Engineering research community expands the state of the art at these, the field's most prestigious and selective conferences:\nProgramming Language research focuses on type systems, program logics, language-based and differential privacy and security; language, compiler, and run-time design for reliable systems; static and dynamic analyses for real-time Android; run-time visualization a"
+    }
+  },
+  {
+    "id": "research_topic_theory",
+    "type": "research_topic",
+    "properties": {
+      "name": "Theory",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/theory.html",
+      "description": "The CRA supports the CSRankings report because its evaluative criteria meet the 'GOTO' standard:\nGood data. Data have been cleaned and curated.\nOpen. Data available, regarding attributes measured, at least for verification.\nTransparent. Process and methodologies are entirely transparent.\nObjective. Based on measurable attributes.\nFor more details, see Department Rankings, by H.V. Jagadish."
+    }
+  },
+  {
+    "id": "research_topic_algorithms_and_complexity",
+    "type": "research_topic",
+    "properties": {
+      "name": "Algorithms and Complexity",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/theory/algorithms-and-complexity.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Algorithms and Complexity research community expands the state of the art at these, the field's most prestigious and selective conferences:\nEuropean Symposium on Algorithms (ESA)\nInternational Colloquium on Automata, Languages and Programming (ICALP)\nComputer science theory assesses which problems are possible and feasible to solve through theories of computability, undecidability, complexity, reducibility, and approxim"
+    }
+  },
+  {
+    "id": "research_topic_computer_security_and_cryptography",
+    "type": "research_topic",
+    "properties": {
+      "name": "Computer Security and Cryptography",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/theory/computer-security-and-cryptography.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Computer Security and Cryptography research community expands the state of the art at these, the field's most prestigious and selective conferences:\nACM Computers and Communications Security (CCS)\nEuropean Cryptology Conference (Eurocrypt)\nEuropean Symposium on Research in Computer Security (ESORICS)\nIEEE Symposium on Security and Privacy (Oakland)\nInternational Cryptology Conference (Crypto)\nFocuses on applied cryptogr"
+    }
+  },
+  {
+    "id": "research_topic_interdisciplinary",
+    "type": "research_topic",
+    "properties": {
+      "name": "Interdisciplinary",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/interdisciplinary.html",
+      "description": "Focuses on developing highly efficient algorithms and techniques for a wide range of problems (such as automatic analysis of biomedical images, computer-assisted diagnosis, treatment planning, protein-protein interaction network analysis, protein structure prediction, computational analysis and interpretation of Genomes, evolutionary studies of Genomic ORFans, and spatial positioning patterns of the cell nucleus) arising in smart hospital, smart healthcare, precision medicine, genomics, proteomi"
+    }
+  },
+  {
+    "id": "research_topic_computational_biology_and_bioinformatics",
+    "type": "research_topic",
+    "properties": {
+      "name": "Computational Biology and Bioinformatics",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/interdisciplinary/computational-biology-and-bioinformatics.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Computational Biology and Bioinformatics research community expands the state of the art at these, the field's most prestigious and selective conferences:\nFocuses on developing highly efficient algorithms and techniques for a wide range of problems (such as automatic analysis of biomedical images, computer-assisted diagnosis, treatment planning, protein-protein interaction network analysis, protein structure prediction,"
+    }
+  },
+  {
+    "id": "research_topic_computing_education",
+    "type": "research_topic",
+    "properties": {
+      "name": "Computing Education",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/interdisciplinary/computing-education.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Computing Education research community expands the state of the art at these, the field's most prestigious and selective conferences:\nACM Special Interest Group on Computer Science Education (SIGCSE)\nIEEE Integrated STEM Education Conference (ISEC)\nIEEE Transactions on Education\nKoli Calling International Conference on Computer Education Research\nFocuses on expanding approaches to teaching computing at all levels (K-12 "
+    }
+  },
+  {
+    "id": "research_topic_human_computer_interaction",
+    "type": "research_topic",
+    "properties": {
+      "name": "Human-Computer Interaction",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/interdisciplinary/human-computer-interaction.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Human-Computer Interaction research community expands the state of the art at these, the field's most prestigious and selective conferences:\nHuman-computer interaction (HCI) is a multidisciplinary field of study focusing on the design of computer technology, in particular, the interaction between humans (the users) and computers. HCI researchers observe the ways humans interact with computers and design technologies tha"
+    }
+  },
+  {
+    "id": "research_topic_society_and_computing",
+    "type": "research_topic",
+    "properties": {
+      "name": "Society and Computing",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/interdisciplinary/society-and-computing.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Society and Computing research community expands the state of the art at these, the field's most prestigious and selective conferences:\nComputing is ubiquitous in society today. Computing touches all aspects of our lives and sometimes in ways that are not beneficial (even though the intent of the developer is not to cause harm). What has become clear is that we cannot develop systems for society without meaningful and d"
+    }
+  },
+  {
+    "id": "research_topic_srirangaraj_ranga_setlur_ms",
+    "type": "research_topic",
+    "properties": {
+      "name": "Srirangaraj (Ranga) Setlur,MS",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence/information-integrity.host.html/content/shared/engineering/computer-science-engineering/profiles/research-scientists-post-docs/setlur-srirangaraj.html"
+    }
+  },
+  {
+    "id": "research_topic_center_for_analytics_research_and_applications_cara",
+    "type": "research_topic",
+    "properties": {
+      "name": "Center for Analytics Research and Applications (CARA)",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-centers-institutes-labs-and-groups/center-for-analytics-research-and-applications.html"
+    }
+  },
+  {
+    "id": "research_topic_center_for_unified_biometrics_and_sensors_cubs",
+    "type": "research_topic",
+    "properties": {
+      "name": "Center for Unified Biometrics and Sensors (CUBS)",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-centers-institutes-labs-and-groups/center-for-unified-biometrics-and-sensors.html"
+    }
+  },
+  {
+    "id": "research_topic_center_of_excellence_for_document_analysis_and_recognition_cedar",
+    "type": "research_topic",
+    "properties": {
+      "name": "Center of Excellence for Document Analysis and Recognition (CEDAR)",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-centers-institutes-labs-and-groups/center-of-excellence-for-document-analysis-and-recognition.html"
+    }
+  },
+  {
+    "id": "research_topic_center_of_excellence_in_information_systems_assurance_and_research_in_education_ceisare",
+    "type": "research_topic",
+    "properties": {
+      "name": "Center of Excellence in Information Systems Assurance and Research in Education (CEISARE)",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-centers-institutes-labs-and-groups/center-of-excellence-in-information-systems-assurance-and-research-in-education.html"
+    }
+  },
+  {
+    "id": "research_topic_computing_services_fee",
+    "type": "research_topic",
+    "properties": {
+      "name": "Computing Services Fee",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-policies/cse-computing-services-fee.html"
+    }
+  },
+  {
+    "id": "research_topic_research_server_management",
+    "type": "research_topic",
+    "properties": {
+      "name": "Research Server Management",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-policies/cse-research-server-management.html"
+    }
+  },
+  {
+    "id": "research_topic_library_and_bibliographic_resources",
+    "type": "research_topic",
+    "properties": {
+      "name": "Library and Bibliographic Resources",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-tools/library-and-bibliographic-resources.html"
+    }
+  },
+  {
+    "id": "research_topic_setlur_srirangaraj_ranga",
+    "type": "research_topic",
+    "properties": {
+      "name": "Setlur, Srirangaraj (Ranga)",
+      "url": "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/artificial-intelligence/information-integrity.host.html/content/shared/engineering/computer-science-engineering/profiles/research-scientists-post-docs/setlur-srirangaraj.html",
+      "description": "Computer scientists introduce innovative new work at annual conferences. The Information Integrity research community expands the state of the art at these, the field's most prestigious and selective conferences:\nOne of the biggest challenges we face in society today is ensuring that the information that we depend on in almost every facet of our lives is accurate and trustworthy. Wide-spread distortions of the truth, in the form of misinformation, disinformation, and malinformation, undermine pu"
+    }
+  }
+]
